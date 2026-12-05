@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 02:46:39 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:36:54 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Saturday 05 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-05/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Saturday, 05 December 2026. In this edition: BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission Appointments Act; In Absentia Trial Not Applicable To S.138 NI Act Case : Supreme Court Asks Judge To Attend Judicial Academy Training; In Extraordinary Move, Supreme Court Suspends Sentence Man Despite No Appeal, Notes He Wasn't Released Despite Two Bail Orders; Bilkis Bano Moves Supreme Court, Says Convicts Granted Bail Without Hearing Her; Delhi High Court: Female candidates entitled to consideration against unfilled male vacancies in armed forces; gender-based reservation violates Articles 14—16; Judicial review of delimitation: the law and the limits - Supreme Court Observer; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Saturday 05 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Saturday, 05 December 2026. In this edition: BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission Appointments Act; In Absentia Trial Not Applicable To S.138 NI Act Case : Supreme Court Asks Judge To Attend Judicial Academy Training; In Extraordinary Move, Supreme Court Suspends Sentence Man Despite No Appeal, Notes He Wasn't Released Despite Two Bail Orders; Bilkis Bano Moves Supreme Court, Says Convicts Granted Bail Without Hearing Her; Delhi High Court: Female candidates entitled to consideration against unfilled male vacancies in armed forces; gender-based reservation violates Articles 14—16; Judicial review of delimitation: the law and the limits - Supreme Court Observer; and 28 more stories.</itunes:summary>
+      <itunes:duration>44:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-05/brief.mp3" length="21186711" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Friday 04 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-04/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>39:55</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-11-21/brief.mp3" length="19160568" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Friday 20 November 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-11-20/</link>
-      <guid isPermaLink="false">morning-brief-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Friday, 20 November 2026. In this edition: Lender Does Not Hold Mortgage Security In Trust For Borrower: Supreme Court Quashes FIR Over Alleged Use Of Land As Cross-Collateral; Manager's Access To Airbnb Room Cannot Absolve Occupant: Supreme Court Cancels Bail Of Accused In Narcotics Case; Recovery Of Victim's Ornaments Alone Cannot Prove Murder: Supreme Court Acquits Man; Appreciating the scope and dimensions of “surcharge” in taxation laws: Implications of Supreme Court’s larger Bench exposition on “surcharge” and “cess”; Supreme Court Quashes Mining Land Acquisition In Tribal Area, Holds Gram Sabha Consent Mandatory; 'Go And Tell The Chief Justice To Mind His Own Business': When A Judge Allowed Sons To Appear Before Him; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Friday 20 November 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Friday, 20 November 2026. In this edition: Lender Does Not Hold Mortgage Security In Trust For Borrower: Supreme Court Quashes FIR Over Alleged Use Of Land As Cross-Collateral; Manager's Access To Airbnb Room Cannot Absolve Occupant: Supreme Court Cancels Bail Of Accused In Narcotics Case; Recovery Of Victim's Ornaments Alone Cannot Prove Murder: Supreme Court Acquits Man; Appreciating the scope and dimensions of “surcharge” in taxation laws: Implications of Supreme Court’s larger Bench exposition on “surcharge” and “cess”; Supreme Court Quashes Mining Land Acquisition In Tribal Area, Holds Gram Sabha Consent Mandatory; 'Go And Tell The Chief Justice To Mind His Own Business': When A Judge Allowed Sons To Appear Before Him; and 28 more stories.</itunes:summary>
-      <itunes:duration>38:49</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-11-20/brief.mp3" length="18633104" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
