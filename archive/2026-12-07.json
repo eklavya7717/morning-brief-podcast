@@ -1,0 +1,532 @@
+[
+{
+"id": "ef15c5172a4f",
+"source": "sccblog",
+"category": "supreme-court",
+"title": "2026 SCC Vol. 9 Part 3: Rehabilitative justice, air pollution, income tax, POCSO, and more",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "This volume of the Supreme Court Cases (SCC), Part 3 of Volume 9, carries key cases decided by the Supreme Court on issues such as rehabilitative justice in prisons, restriction/prohibition of firecrackers in NCR during Diwali, deductions under Chapter VI-A of Income Tax Act, FIR lodged after considerable delay, merit-based migration to open category, and.",
+"url": "https://www.scconline.com/blog/post/2026/12/06/2026-scc-vol-9-part-3-latest-supreme-court-cases/",
+"priority": 93,
+"topics": [
+"BNSS / CrPC",
+"Probation / JJ / POCSO / DV"
+],
+"note": {
+"Facts": "Prison overcrowding and inhuman living conditions were found to violate inmates’ right to life with dignity under Article 21 of the Constitution.",
+"Issue": "Whether the State must ensure humane treatment, meaningful engagement, adequate facilities and graded liberty for prisoners to uphold their Article 21 rights.",
+"Held": "The Supreme Court directed the concerned authorities to provide such humane treatment and reforms in prisons.",
+"Principle": "Prisoners are entitled to life with dignity under Article 21; the State must ensure humane conditions, meaningful engagement, adequate facilities and graded liberty in prisons.",
+"Provisions": "Article 21 Constitution; not stated – no statutory sections cited in the source.",
+"Exam angle": "Article 21 (Right to life and personal liberty); could be asked on the scope of “life with dignity” in prison jurisprudence and the State’s obligations under the Constitution."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Special criminal Acts"
+],
+"acts": [
+"BNSS / CrPC",
+"Probation / JJ / POCSO / DV"
+],
+"landmark": false,
+"boost": 13
+},
+"date": "2026-12-07"
+},
+{
+"id": "1b89207331dd",
+"source": "scobserver",
+"category": "supreme-court",
+"title": "Blink of an eye - Supreme Court Observer",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Home > Analysis > Blink of an eye Four months of pending petitions, and one constitutional amendment that cannot be undone. On 1 December 2026, Delhi’s calm winter was interrupted by heated debate in the Lok Sabha over the Constitution (132nd Amendment) Bill, 2026 . The amendment paves the way for delimitation and 33 percent.",
+"url": "https://www.scobserver.in/journal/blink-of-an-eye/",
+"priority": 92,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "A constitutional amendment (the Constitution (132nd Amendment) Bill, 2026) expanding the Lok Sabha to 850 seats and reserving 33 % for women was passed after several MPs switched parties or merged with other parties, prompting petitions challenging the validity of those “mergers” and the application of the anti-defection provisions.",
+"Issue": "Whether the “mergers” and cross-voting of MPs constitute disqualification under the Tenth Schedule of the Constitution, and whether the Speaker’s or Parliament’s decisions on such disqualifications can be judicially reviewed.",
+"Held": "The Supreme Court, via a three-judge bench, declined to entertain AAP’s last-minute petition, directing the party to approach the House; other petitions remain pending, and the amendment has already been enacted.",
+"Principle": "Judicial review of Speaker’s disqualification orders is limited; once a parliamentary vote is cast, the act is irrevocable and cannot be invalidated retrospectively, even if the member later becomes disqualified.",
+"Provisions": "Article 100(2); Tenth Schedule (anti-defection); 91st Constitutional Amendment Act, 2003; Article 329(a); cases: *Subhash Desai v. Principal Secretary, Governor of Maharashtra* (2023), *Shri Kihoto Hollohon v. Mr. Zachilhu* (1992).",
+"Exam angle": "Questions may test the anti-defection law under the Tenth Schedule and its interaction with Article 100(2) and Article 329(a), focusing on the scope of judicial review of Speaker’s disqualification decisions in the context of constitutional amendments."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-07"
+},
+{
+"id": "feb66c8992c3",
+"source": "sccblog",
+"category": "legislation",
+"title": "RBI raises repo rate by 50 bps to 6%; retains calibrated tightening stance",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "On 4 December 2026, the Reserve Bank of India (RBI) released the Monetary Policy Statement , 2026-27 following the 64 th meeting of the Monetary Policy Committee (MPC) held from 2 to 4 December 2026 under the chairmanship of RBI Governor Sanjay Malhotra. The decision follows the MPC’s assessment of evolving domestic and global macroeconomic.",
+"url": "https://www.scconline.com/blog/post/2026/12/05/rbi-monetary-policy-december-2026-repo-rate-6-percent/",
+"priority": 62,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-07"
+},
+{
+"id": "0e0b7fa0e937",
+"source": "livelaw",
+"category": "high-court",
+"title": "LiveLaw Calcutta High Court Monthly Digest: November 2026",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "1. Authorities Must Ensure Proper Implementation Of Subsisting Civil Court Status Quo Order: Calcutta High Court In Land Dispute CaseCase details: Ruma Chatterjee & Ors. v.",
+"url": "https://www.livelaw.in/high-court/calcutta-high-court/livelaw-calcutta-high-court-monthly-digest-november-2026-560735",
+"priority": 58,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-07"
+},
+{
+"id": "de432b18dd50",
+"source": "livelaw",
+"category": "high-court",
+"title": "Christian Cross On Government Land Is Encroachment, Authorities Not Taking Action Out Of Fear Of Offending Minority: Madras High Court",
+"court": "Madras High Court",
+"case_name": "Subramanian v. District Collector",
+"ratio": null,
+"summary": "The Madras High Court recently ordered the removal of a cross unauthorisedly put up on Lingamalai Hill in Pudukottai.",
+"url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-illegal-cross-government-land-authorities-no-action-fear-offending-minority-561300",
+"priority": 56,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-07"
+},
+{
+"id": "95be62c699de",
+"source": "livelaw",
+"category": "high-court",
+"title": "Telangana High Court Asks MLC To Approach Supreme Court To Bring Council Members Under MP/MLA Special Courts",
+"court": "Telangana High Court",
+"case_name": "Teen Maar Mallana v. State of Telangana & 2 others",
+"ratio": null,
+"summary": "The Telangana High Court granted liberty to a Member of Legislative Council to approach the Supreme Court for seeking inclusion of cases pertaining to MLCs before the existing designated Special.",
+"url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-dismisses-plea-special-courts-mlcs-petitioner-approach-supreme-court-561341",
+"priority": 54,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-07"
+},
+{
+"id": "73eef5ee154e",
+"source": "livelaw",
+"category": "high-court",
+"title": "MP High Court Quashes Successive Forest Offence Cases Against 'Wildlife SOS' Head Over Allegations Of Leopard Poaching",
+"court": "Madhya Pradesh High Court",
+"case_name": "Kartick Satyanarayan v. State of MP",
+"ratio": null,
+"summary": "The court noted that the State of UP had.",
+"url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-quashes-forest-offence-reports-under-wildlife-protection-act-against-wildlife-sos-ceo-kartick-satyanarayan-561366",
+"priority": 54,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-07"
+},
+{
+"id": "42da3393d9f9",
+"source": "livelaw",
+"category": "high-court",
+"title": "Telangana High Court Quashes Compulsory Retirement Of Power Company Staff Over Bringing Coconut-Cutting Knife To Work",
+"court": "Telangana High Court",
+"case_name": "D. Satyanarayana v. Telangana State Power Generation Company Limited",
+"ratio": null,
+"summary": "The Telangana High Court on Thursday (3 December) has set aside the compulsory retirement imposed on an employee of Telangana State Power Generation Corporation Limited (TSGENCO) over carrying a coconut cutting knife to his workplace, observing that the disciplinary authority disregarded his candid explanation for his actions. It further said that decision-making process was one-sided, bereft.",
+"url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-sets-aside-compulsory-retirement-tsgenco-employee-561361",
+"priority": 53,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-07"
+},
+{
+"id": "f99e8f6bcf62",
+"source": "livelaw",
+"category": "high-court",
+"title": "Lingamalai Not Mere Geographical Formation, Physical Representation Of Lord Shiva: Madras High Court Orders Removal Of Cross",
+"court": "Madras High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The bench of Justice GR Swaminathan and Justice MD Sumathi noted that Lingamalai was not a mere geographical formation but a sacred object, representing Lord Shiva. The court took note of the historical antiquity of the hill and the temples nearby.",
+"url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-lingamalai-representation-of-lord-shiva-remove-unuthorised-cross-561330",
+"priority": 51,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-07"
+},
+{
+"id": "6b19fdb78b65",
+"source": "livelaw",
+"category": "high-court",
+"title": "Bombay High Court Restrains Meta From Deleting, Suspending Instagram Handle Of World Hindu Congress",
+"court": "Bombay High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Bombay High Court in an interim order on Saturday (December 5) directed Meta not to suspend or delete Instagram handle of World Hindu Congress, an event which is scheduled to be held in Mumbai.",
+"url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-meta-restrains-world-hindu-congress-event-instagram-videos-561344",
+"priority": 51,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-07"
+},
+{
+"id": "0031a506057b",
+"source": "sccblog",
+"category": "judiciary",
+"title": "Cyril Amarchand Mangaldas advises Mr. P. V. Krishna Reddy on raising INR 6,700 crore through structured NCD financing to consolidate his ownership in MEIL",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Cyril Amarchand Mangaldas acted as legal counsel to Mr. P. V.",
+"url": "https://www.scconline.com/blog/post/2026/12/05/cyril-amarchand-mangaldas-pv-krishna-reddy-meil-6700-crore-ncd-financing/",
+"priority": 49,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-07"
+},
+{
+"id": "ff5cf4a19b56",
+"source": "telegram-pdf",
+"category": "national",
+"title": "safer for kids and teens",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "tg://-1002114906180/8565#0",
+"priority": 82,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "4db639357c70",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Shorts feed limit allows you to restrict the YouTube Shorts video feed, or switch it off entirely",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Preeti Shortsfeedlimit What theycanwatch.",
+"url": "tg://-1002114906180/8565#1",
+"priority": 79,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "7f82dc3b1bf6",
+"source": "thehindu",
+"category": "national",
+"title": "Activist arrested in Noida protest case can sit for law exams with police escorts: Supreme Court",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Eight activists were arrested by Uttar Pradesh Police alleging that they pre-planned and organised arson and vandalism that took place on April 13 during the workers’ protest at Noida.",
+"url": "https://www.thehindu.com/news/national/activist-arrested-in-noida-protest-case-can-sit-for-law-exams-with-police-escorts-supreme-court/article71783828.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "39e7045c266b",
+"source": "thehindu",
+"category": "national",
+"title": "Mamata Banerjee moves Supreme Court to join challenge against CEC appointment law",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Mamata Banerjee seeks SC intervention challenging 2023 ECI appointment law, arguing ECI independence is crucial for credible delimitation and free elections.",
+"url": "https://www.thehindu.com/news/national/mamata-banerjee-moves-supreme-court-to-join-challenge-against-cec-appointment-law/article71784700.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "74ee0cd3a8b3",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Shorts feed limit on YouTube lets you choose how much time your teens spend scrolling. Even zero.",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "tg://-1002114906180/8565#2",
+"priority": 76,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "987122b92187",
+"source": "thehindu",
+"category": "national",
+"title": "RJD instructs MLAs to vote against ratification of 132nd Amendment in Assembly",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The BJP-led NDA coalition will face no problems ratifying the Bill since it has 201 MLAs in the 243-strong House.",
+"url": "https://www.thehindu.com/news/national/bihar/rjd-mlas-meeting-at-tejashwis-house-special-assembly-session-on-132nd-amendment-ratification/article71783110.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "b0da3fa7d44d",
+"source": "thehindu",
+"category": "national",
+"title": "Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "More than the victory of the Congress, the election results showed that the region, otherwise split along Buddhist and Muslim identities, have unified and voted in one pattern.",
+"url": "https://www.thehindu.com/news/national/ladakh/ladakh-delivers-bold-message-at-ballot-boxonly-concrete-steps-not-cosmetics-will-work-in-union-territory/article71784617.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "d63e5253c531",
+"source": "thehindu",
+"category": "international",
+"title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Three hours before his mandate was set to expire, Mr. Eisenkot informed President Isaac Herzog that he would bring a government before parliament this week for approval to replace Mr. Netanyahu, Israel’s longest-serving Prime Minister.",
+"url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece/",
+"priority": 71,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "4e15bdaeb96d",
+"source": "thehindu",
+"category": "international",
+"title": "‘Who is boss?’ Zelenskyy questions Trump's resolve on Putin",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Kremlin had announced that Russian Foreign Minister Sergey Lavrov, not President Putin, would lead Moscow's delegation to the G20 leaders' summit, scheduled for December 14-15 in Miami.",
+"url": "https://www.thehindu.com/news/international/who-is-boss-zelenskyy-questions-trumps-resolve-on-putin/article71785630.ece/",
+"priority": 71,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "b2c1a7bc2d9a",
+"source": "thehindu",
+"category": "international",
+"title": "Taiwan detects Chinese military aircraft, ships as President vows to protect island's sovereignty",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Taiwan’s Armed forces monitored the activities and deployed combat air patrol aircraft, naval vessels and coastal missile systems in response, the Ministry said in its statement.",
+"url": "https://www.thehindu.com/news/international/taiwan-detects-chinese-military-aircraft-ships-as-president-vows-to-protect-islands-sovereignty/article71783915.ece/",
+"priority": 69,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "90f05ddcb303",
+"source": "thehindu",
+"category": "editorial",
+"title": "Covenant of water: On India, Bangladesh and the Ganga Water Treaty",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "India’s relations with Bangladesh face a new test as the three-decade-old Ganga Water Treaty appears set to lapse soon.",
+"url": "https://www.thehindu.com/opinion/editorial/covenant-of-water-on-india-bangladesh-and-the-ganga-water-treaty/article71783825.ece/",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "8fc4ce51e9f4",
+"source": "thehindu",
+"category": "editorial",
+"title": "ICJ genocide verdict puts refugee policy under scrutiny",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Rohingya ruling by the International Court of Justice puts India’s commitment to international law and its fading tradition of sheltering persecuted people under scrutiny.",
+"url": "https://www.thehindu.com/opinion/lead/icj-genocide-verdict-puts-refugee-policy-under-scrutiny/article71784461.ece/",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "f0d98097cdd5",
+"source": "thehindu",
+"category": "editorial",
+"title": "Beyond Naxalism: winning the peace",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Continued investment in infrastructure, education, and industry will be essential to transform these former “red zones” into growth zones which generate employment and connect local communities to wider markets.",
+"url": "https://www.thehindu.com/opinion/op-ed/beyond-naxalism-winning-the-peace/article71784696.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+},
+{
+"id": "ca352308a0ee",
+"source": "thehindu",
+"category": "editorial",
+"title": "Never about women; only delimitation",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The BJP showed the whole country how its majorities are made: with corporate money, captured agencies and broken parties.",
+"url": "https://www.thehindu.com/opinion/op-ed/never-about-women-only-delimitation/article71784691.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-07"
+}
+]
