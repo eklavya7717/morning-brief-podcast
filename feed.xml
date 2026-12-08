@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 08:06:44 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:45:03 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Tuesday 08 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-08/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Tuesday, 08 December 2026. In this edition: Property Inherited By Hindu Man Without Male Issues Isn't Ancestral; He Can Deal With It As Absolute Owner : Supreme Court; Order 39 Rule 2A CPC | Is Detention/Property Attachment Mandatory For Injunction Violation? Supreme Court Refers To Larger Bench; Sathish N Vaidya &amp; Ors. v. M.P. Noronha; Pure Civil Dispute : Supreme Court Quashes Cheating Case On Settlement; Presumption Of Innocence Ends Once Accused Is Held Guilty : Supreme Court Cancels Suspension Of Sentence In NDPS Case; Bail Proceedings Cannot Be Converted Into Recovery Proceedings : Supreme Court; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Tuesday 08 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Tuesday, 08 December 2026. In this edition: Property Inherited By Hindu Man Without Male Issues Isn't Ancestral; He Can Deal With It As Absolute Owner : Supreme Court; Order 39 Rule 2A CPC | Is Detention/Property Attachment Mandatory For Injunction Violation? Supreme Court Refers To Larger Bench; Sathish N Vaidya &amp; Ors. v. M.P. Noronha; Pure Civil Dispute : Supreme Court Quashes Cheating Case On Settlement; Presumption Of Innocence Ends Once Accused Is Held Guilty : Supreme Court Cancels Suspension Of Sentence In NDPS Case; Bail Proceedings Cannot Be Converted Into Recovery Proceedings : Supreme Court; and 28 more stories.</itunes:summary>
+      <itunes:duration>36:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-08/brief.mp3" length="17361254" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Monday 07 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-07/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>45:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-11-24/brief.mp3" length="21746149" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Monday 23 November 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-11-23/</link>
-      <guid isPermaLink="false">morning-brief-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Monday, 23 November 2026. In this edition: Justice’s Long Ascent - Supreme Court Observer; Court Must Assess Builder-Banker Nexus Before Directing Loan Recovery From Homebuyer : Supreme Court; Supreme Court To Examine Whether Former Mutawalli Can Represent Waqf As Sajjadanashin After Tenure Ends; 2026 SCC Vol. 9 Part 1: Key Supreme Court Case on online games; Delhi High Court Declines Death Penalty For Cop Convicted Of Double Murder, Says Breach Of Public Trust Alone Can't Justify Capital Punishment; Daughter-In-Law Can't Be Expected To Vacate Senior Citizen's House Without Assured Alternate Accommodation: Delhi High Court; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Monday 23 November 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Monday, 23 November 2026. In this edition: Justice’s Long Ascent - Supreme Court Observer; Court Must Assess Builder-Banker Nexus Before Directing Loan Recovery From Homebuyer : Supreme Court; Supreme Court To Examine Whether Former Mutawalli Can Represent Waqf As Sajjadanashin After Tenure Ends; 2026 SCC Vol. 9 Part 1: Key Supreme Court Case on online games; Delhi High Court Declines Death Penalty For Cop Convicted Of Double Murder, Says Breach Of Public Trust Alone Can't Justify Capital Punishment; Daughter-In-Law Can't Be Expected To Vacate Senior Citizen's House Without Assured Alternate Accommodation: Delhi High Court; and 28 more stories.</itunes:summary>
-      <itunes:duration>45:25</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-11-23/brief.mp3" length="21804787" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
