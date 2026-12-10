@@ -1,0 +1,789 @@
+[
+{
+"id": "7b3c9e885594",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Candidates Must Disclose Every Conviction In Election Nomination, Irrespective Of Sentence : Supreme Court Supreme Court Upholds Setting Aside Election Of MP Congress MLA Over Non-Disclosure Of",
+"court": "Supreme Court",
+"case_name": "Mukesh Malhotra v. Ramniwas Rawat & Ors",
+"ratio": "Candidates must not only declare pending criminal cases in their election nomination papers but also mention the charges framed.",
+"summary": "A bench of Justice JB Pardiwala and Justice K. Vinod Chandran observed while dismissing the appeal of Congress MLA Mukesh Malhotra, whose election from the Vijaypur Assembly Seat in Madhya Pradesh was set aside by the High Court upon the failure of Malhotra to disclose the pending cases in which charges were framed and another case in which he was convicted and sentenced till the rising of the Court.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1274-mukesh-malhotra-versus-ramniwas-rawat-ors-561869",
+"priority": 100,
+"topics": [
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "A bench of Justice JB Pardiwala and Justice K. Vinod Chandran observed while dismissing the appeal of Congress MLA Mukesh Malhotra, whose election from the Vijaypur Assembly Seat in Madhya Pradesh was set aside by the High Court upon the failure of Malhotra to disclose the pending cases in which charges were framed and another case in which he was convicted and sentenced till the rising of the Court.",
+"Held": "Candidates must not only declare pending criminal cases in their election nomination papers but also mention the charges framed.",
+"Principle": "Candidates must not only declare pending criminal cases in their election nomination papers but also mention the charges framed.",
+"Provisions": "Provision: Section 33A of the Representation of the People Act, 1951; Held that mere failure of Malhotra to disclose his conviction till the rising of the Court was not required to be disclosed under Section 33A of…"
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-10"
+},
+{
+"id": "24fccaf83cae",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "SC Direction On Assam Encounter Deaths Remains On Paper As State Human Rights Commission Posts Lie Vacant : Justice Bhuyan",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "Supreme Court Justice Ujjal Bhuyan criticised the Gauhati High Court and the Jammu and Kashmir High Court for their approach to petitions alleging custodial violence and extrajudicial killings, questioning their reluctance to order investigations despite serious allegations of human rights violations.",
+"url": "https://www.livelaw.in/top-stories/sc-direction-on-assam-encounter-deaths-remains-on-paper-as-state-human-rights-commission-posts-lie-vacant-justice-bhuyan-561905",
+"priority": 100,
+"topics": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "A PIL alleged that Assam Police carried out 80 fake encounters (May-Dec 2021) resulting in dozens of deaths and injuries; the State filed affidavits admitting 171 incidents with 4 custodial deaths, 52 deaths in police action and 139 injuries. The Gauhati High Court dismissed the PIL, relying on the State’s assurances and questioning the petitioner’s reliance on media reports. A separate case in J&K involved alleged torture and genital mutilation of a police constable in custody; the Jammu & Kashmir High Court refused to order an FIR or transfer the probe to the CBI.",
+"Issue": "Whether a High Court may decline to entertain a public-interest litigation on custodial violence and extrajudicial killings when the allegations are based on media reports and the State has admitted deaths, and whether it must order an FIR/CBI investigation in such cases.",
+"Held": "The Supreme Court, through Justice Ujjal Bhuyan’s observations, criticised the High Courts’ refusals and affirmed that courts must not dismiss PILs on the ground of “unverified media reports” when serious custodial-violence allegations are present; the Supreme Court intervened, directing inquiry by the Assam Human Rights Commission, ordering FIR registration, transferring investigation to the CBI, and granting interim compensation.",
+"Principle": "Courts must treat allegations of custodial violence and fake encounters as actionable matters of public interest, even if raised through media reports, and must order appropriate investigations (FIR, CBI probe) and safeguard mechanisms rather than dismiss them on technical grounds.",
+"Provisions": "- *Arif Mohammad Yasin Javadar v. State of Assam* (PIL on fake encounters) – Supreme Court intervention. - *Khurshid Ahmed Chauhan v. Union Territory of Jammu and Kashmir* (custodial torture) – Supreme Court ordered FIR, CBI probe, compensation. - *D.K. Basu v. State of West Bengal* (1997) – procedural safeguards in custodial cases (cited for contrast). - *Prithipal Singh v. State of Punjab* (2011) – warning against tolerance of police atrocities (cited). - No statutory sections or articles are quoted in the source.",
+"Exam angle": "Questions may focus on (i) the duty of courts to entertain PILs on custodial violence, (ii) procedural safeguards post-*D.K. Basu*, and (iii) the statutory obligations of Human Rights Commissions to investigate when directed by the Supreme Court."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"landmark": true,
+"boost": 20
+},
+"date": "2026-12-10"
+},
+{
+"id": "399d35bb50b7",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Pulls Up Rajasthan Over Apathy Towards Jojari River Pollution Remediation, Warns Of Environmental Compensation",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "A bench of Justice Vikram Nath and Justice Sandeep Mehta warned that it may entrust the entire task of ecological remediation and restoration of the affected riverine ecosystem to an independent agency.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-pulls-up-rajasthan-over-apathy-towards-jojari-river-pollution-remediation-warns-of-environmental-compensation-561951",
+"priority": 100,
+"topics": [
+"BNSS / CrPC",
+"Contract / Specific Relief",
+"Rajasthan laws"
+],
+"note": {
+"Facts": "The Supreme Court, hearing a suo-motu petition on pollution of the Jojari-Bandi-Luni river system, found Rajasthan’s government and its State Pollution Control Board failing to implement earlier court directions for pollution prevention and remediation.",
+"Issue": "Whether the State’s continued inaction and apathy in executing the Court’s directions on industrial wastewater treatment, zero-liquid-discharge (ZLD) implementation, illegal mining control, and river-restoration obliges the Court to impose environmental compensation or entrust remediation to an independent agency.",
+"Held": "The Court warned that further failure will compel it to impose environmental compensation on Rajasthan and may transfer the entire ecological remediation task to an independent agency, while directing time-bound measures for ZLD, water sourcing for Balotra, demarcation of flood lines, illegal-mining remediation, and commissioning of a 7 MLD CETP.",
+"Principle": "A State is constitutionally and statutorily bound to carry out court-directed environmental remediation; persistent neglect can attract judicially imposed environmental compensation and the delegation of remediation duties to an independent agency.",
+"Provisions": "not stated."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Obligations",
+"Personal, local and constitutional"
+],
+"acts": [
+"BNSS / CrPC",
+"Contract / Specific Relief",
+"Rajasthan laws",
+"Constitution"
+],
+"landmark": false,
+"boost": 14
+},
+"date": "2026-12-10"
+},
+{
+"id": "cca5366ef699",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Convicted Govt Employee Can't Claim Terminal Benefits During Pendency Of Appeal : Supreme Court",
+"court": "Supreme Court",
+"case_name": "SUGUNAN V. v. STATE OF KERALA AND OTHERS",
+"ratio": "An employee against whom cognisance of an offence was taken after his retirement, resulting in conviction…",
+"summary": "The Supreme Court has held that an employee against whom cognisance of an offence was taken after his retirement, resulting in conviction, would not be entitled to claim terminal benefits pending.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1275-sugunan-v-vs-state-of-kerala-and-others-561954",
+"priority": 100,
+"topics": [
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "The Supreme Court has held that an employee against whom cognisance of an offence was taken after his retirement, resulting in conviction, would not be entitled to claim terminal benefits pending.",
+"Held": "An employee against whom cognisance of an offence was taken after his retirement, resulting in conviction…",
+"Principle": "An employee against whom cognisance of an offence was taken after his retirement, resulting in conviction…"
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-10"
+},
+{
+"id": "0f58e780cfd1",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "'Investigation Messed Up' : Supreme Court Sets Aside Conviction For Destruction Of Evidence In Dowry Death Case",
+"court": "Supreme Court",
+"case_name": "Shri Ram Mishra & Anr. v. State of Chhattisgarh",
+"ratio": null,
+"summary": "The Supreme Court recently set aside the conviction of a man and his father (appellants) under Section 201 of the Indian Penal Code, 1860 (IPC, now Section 238 of the Bharatiya Nyaya Sanhita.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1270-shri-ram-mishra-anr-v-state-of-chhattisgarh-561776",
+"priority": 96,
+"topics": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "The Supreme Court recently set aside the conviction of a man and his father (appellants) under Section 201 of the Indian Penal Code, 1860 (IPC, now Section 238 of the Bharatiya Nyaya Sanhita.",
+"Held": "Bench: Justice Dipankar Datta, Justice Sheel Nagu"
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-10"
+},
+{
+"id": "27ec65931bf9",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Mere Mention Of Section 307 IPC No Bar To Quash Case On Settlement : Supreme Court",
+"court": "Supreme Court",
+"case_name": "Md Asif & Ors. v. State NCT of Delhi & Anr",
+"ratio": null,
+"summary": "The Supreme Court has recently held that an application to quash criminal proceedings on settlement between the parties (neighbours) should not be rejected merely because Section 307 of the Indian.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1271-md-asif-ors-v-state-nct-of-delhi-anr-561779",
+"priority": 96,
+"topics": [
+"BNS / IPC"
+],
+"note": {
+"Facts": "The Supreme Court has recently held that an application to quash criminal proceedings on settlement between the parties (neighbours) should not be rejected merely because Section 307 of the Indian.",
+"Held": "Bench: Justice Ujjal Bhuyan, Justice Atul S Chandurkar",
+"Provisions": "Provision: Section 307 of the Indian Penal Code, 1860; Held that Section 307 IPC could not be called merely ornamental, as the nature of the weapon used…"
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-10"
+},
+{
+"id": "5b225211d59d",
+"source": "sccblog",
+"category": "high-court",
+"title": "Chhattisgarh HC grants anticipatory bail in rape case; notes 9-month delay in FIR and absence of criminal antecedents",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Chhattisgarh High Court: In an application seeking anticipatory bail under Section 482 , Nagarik Suraksha Sanhita, 2023 (BNSS), in connection with a crime registered for offences punishable under Sections 332( b ) , 351(2) and 64 , Nyaya Sanhita, 2023 (BNS), a Single Judge Bench of Parth Prateem Sahu , J., considered the delay of.",
+"url": "https://www.scconline.com/blog/post/2026/12/10/chhattisgarh-hc-grants-anticipatory-bail-considering-9-month-delay-in-fir/",
+"priority": 85,
+"topics": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "Chhattisgarh High Court: In an application seeking anticipatory bail under Section 482 , Nagarik Suraksha Sanhita, 2023 (BNSS), in connection with a crime registered for offences punishable under Sections 332( b ) , 351(2) and 64 , Nyaya Sanhita, 2023 (BNS), a Single Judge Bench of Parth Prateem Sahu , J., considered the delay of."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-10"
+},
+{
+"id": "5de7ae2a2ac2",
+"source": "barandbench",
+"category": "high-court",
+"title": "Delhi High Court rejects judges' plea to defer Delhi Higher Judicial Service exam",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Delhi High Court on Wednesday dismissed a plea by a group of judicial officers seeking postponement of the Delhi Higher Judicial Service Limited Competitive Examination, 2026, scheduled to be held on December 12 and 13 for the recruitment of district judges [ Aakanksha & Ors v Honourable High Court of Delhi ]. A division.",
+"url": "https://www.barandbench.com/news/delhi-high-court-rejects-judges-plea-to-defer-delhi-higher-judicial-service-exam",
+"priority": 78,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "The Delhi High Court on Wednesday dismissed a plea by a group of judicial officers seeking postponement of the Delhi Higher Judicial Service Limited Competitive Examination, 2026, scheduled to be held on December 12 and 13 for the recruitment of district judges [ Aakanksha & Ors v Honourable High Court of Delhi ]. A division."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-10"
+},
+{
+"id": "b27df24682e1",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Imposes ₹10 Lakh Costs On Man For Making Scandalous Remarks Against Judges Who Passed Stray Dogs Order",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": "While the judiciary is not immune from fair and reasoned criticism, such criticism must remain within the bounds of propriety and restraint",
+"summary": "The Court noted that the application was filed with scandalous remarks against the judges, which cannot be regarded as fair criticism of the order.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-imposes-10-lakh-costs-on-man-for-making-scandalous-remarks-against-judges-who-passed-stray-dogs-order-561937",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-10"
+},
+{
+"id": "df729d05e464",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Asks ECI To Supply Post-SIR Electoral List To Karnataka SEC To Conduct Bengaluru Corporation Elections",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court today impressed upon the Election Commission of India to officially supply to the Karnataka State Election Commission the revised voter list prepared after Special Intensive.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-bengaluru-municipal-corporation-elections-karnataka-sec-plea-to-extend-time-eci-asked-to-supply-post-sir-electoral-list-561966",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-10"
+},
+{
+"id": "0e6c7e1835d2",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "BREAKING | Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Court clarified that the arrangement would be temporary and would not involve the erection of any permanent structure. The CRPF Commandant shall determine the number of participants who can attend the flag-hoisting ceremony.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-bars-thiruparankundram-dargah-from-hoisting-flag-at-tree-for-urs-festival-561947",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-10"
+},
+{
+"id": "a09057091497",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Ex-CJI BR Gavai Vacates Official Bungalow More Than A Year After Retirement",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "Former Chief Justice of India BR Gavai has vacated his official residence at 11, Tughlaq Road, New Delhi, more than a year after his retirement on November 23.",
+"url": "https://www.livelaw.in/top-stories/ex-cji-br-gavai-vacates-official-bungalow-more-than-a-year-after-retirement-561965",
+"priority": 76,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-10"
+},
+{
+"id": "792ae6f770f2",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Thiruparankundram Contempt Case : TN Chief Secretary Seeks Exemption From Personal Appearance In Supreme Court, Cites President's Visit",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The request follows the Supreme Court's earlier directions in the contempt matter arising from the non-compliance with its November 20, 2026 order . That order had permitted the lighting of the Karthigai Deepam at the disputed Deepathoon (stone pillar) atop Thiruparankundram hill in Madurai on November 24 as a one-time measure.",
+"url": "https://www.livelaw.in/top-stories/thiruparankundram-contempt-case-tn-chief-secretary-seeks-exemption-from-personal-appearance-in-supreme-court-cites-presidents-visit-561906",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-10"
+},
+{
+"id": "b04d05056526",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Indian Stamp Act | Photocopy Cannot Be Impounded, But Collector Can Recover Deficit Duty On Copy If Original Is Not Produced : Supreme Court",
+"court": "Supreme Court",
+"case_name": "Harbhajan Singh v. Commissioner, Moradabad Division & Anr",
+"ratio": null,
+"summary": "Supreme Court judgment in Harbhajan Singh v. Commissioner, Moradabad Division & Anr.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1268-harbhajan-singh-v-the-commissioner-moradabad-division-anr-561748",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-10"
+},
+{
+"id": "1cf31cfc58e3",
+"source": "scobserver",
+"category": "supreme-court",
+"title": "“Let’s move on”: The Supreme Court’s doctrine of bygones - Supreme Court Observer",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.scobserver.in/journal/lets-move-on-the-supreme-courts-doctrine-of-bygones/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-10"
+},
+{
+"id": "48051760717a",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "S. 50B Income Tax | Sale Of Entire Industrial Unit For Lump-Sum Consideration Attracts Capital Gains : Supreme Court",
+"court": "Supreme Court",
+"case_name": "M/s Accelarated Freeze Drying Co. Ltd. v. Commissioner of Income Tax",
+"ratio": null,
+"summary": "Supreme Court judgment in M/s Accelarated Freeze Drying Co. Ltd. v. Commissioner of Income Tax.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1271-ms-accelarated-freeze-drying-co-ltd-v-commissioner-of-income-tax-561791",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-10"
+},
+{
+"id": "d70dee9d1575",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Courts Can Compensate Assessee When Income Tax Department Delays Refund Interest : Supreme Court",
+"court": "Supreme Court",
+"case_name": "Union of India & Ors. v. Kanhaiya Lal & Ors",
+"ratio": null,
+"summary": "A bench of Justice JB Pardiwala and Justice K Vinod Chandran dismissed the appeal of the Union government against a judgment which had directed payment of interest along with compound interest under Section 244A of the Act. It also observed that the clarification made in Commissioner of Income Tax, Gujarat v Gujarat Fluoro Chemicals does not apply when the Revenue authorities' own stance held back statutory interest for almost two decades.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1273-union-of-india-ors-v-kanhaiya-lal-ors-561795",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-10"
+},
+{
+"id": "1cb6760ae321",
+"source": "sccblog",
+"category": "judiciary",
+"title": "Complainant or Victim? The Unsettled Right of Appeal in Section 138 Cases",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The article explores whether a complainant can invoke the independent appellate remedy available to a victim under Section 413 BNSS , the appropriate appellate forum, and its relationship with the specific remedy under Section 419(4) BNSS . Introduction The right of a victim to challenge an acquittal has undergone significant development in recent years. The.",
+"url": "https://www.scconline.com/blog/post/2026/12/10/section-138-complainant-victim-right-of-appeal-bnss/",
+"priority": 72,
+"topics": [
+"BNSS / CrPC",
+"NI Act s.138"
+],
+"note": null,
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Special criminal Acts"
+],
+"acts": [
+"BNSS / CrPC",
+"NI Act s.138"
+],
+"landmark": false,
+"boost": 13
+},
+"date": "2026-12-10"
+},
+{
+"id": "1034b6d1212c",
+"source": "telegram-pdf",
+"category": "national",
+"title": "vote in Knesset today",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Reuters Centre-right Eisenkot was December9 tapped to form a government aftertheinconclusiveOctober27 ISRAEL'S EX-MILITARY chief electionin whichneitherhe and Gadi Eisenkot appeared set to his allies in the so-called oust PMBenjaminNetanyahuin “Change Bloc”of left, centrist a key vote in parliament this and right-wing parties, nor Net- weel after clinching a coalition.",
+"url": "tg://-1002114906180/8597#1",
+"priority": 83,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "a2916c5393a0",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Crowdfunding warships over app: How North Koreans arepayingfor Kim's projects",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "head ofthe Education Support Hyung-Jin Kim though it's unclear how much the global intemet and intema- semi-regular mandatory con- would voluntarily take part in Seoul,December9 these donation campaigns, money the programs can raise. Fund said workers, housewives tional calls is blocked. tributions that citizens must \"Crowdfunding warships and children were among the.",
+"url": "tg://-1002114906180/8597#0",
+"priority": 82,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "6501955243f8",
+"source": "thehindu",
+"category": "international",
+"title": "Dhaka calls for new Ganga pact with old water clause",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Three days before the lapse of the 1996 Ganga Water Treaty, Bangladesh has said it has sought a new treaty with India to govern the sharing of the Ganga’s water resources.",
+"url": "https://www.thehindu.com/todays-paper/2026-12-10/th_chennai/articleGECGTNKAU-17600803.ece/",
+"priority": 82,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "93c681a1f8d2",
+"source": "thehindu",
+"category": "other",
+"title": "SC to allow dargah festival at Thirupparankundram",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court on Wednesday assured the Sikkandar Badhusha dargah management permission for the uroos festival to be held on Thirupparankundram Hill in Tamil Nadu. The dargah management said objections over the ceremonial flag-hoisting, which heralds the December 10 festivities, were a “ruse to cause friction” in a town that has lived in inter-faith peace for decades.",
+"url": "https://www.thehindu.com/todays-paper/2026-12-10/th_chennai/articleGECGTNKB4-17600798.ece/",
+"priority": 80,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "691984c6e2e6",
+"source": "thehindu",
+"category": "national",
+"title": "State Ministers discuss proposed Secretariat at Foreshore Estate with fishermen",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Minister for Rural Development and Water Resources N. Anand, Minister for Public Works and Sports Development Aadhav Arjuna, Minister for Finance, Planning and Development N. Marie Wilson, Minister for Food and Civil Supplies P. Venkataramanan, and Minister for Fisheries and Fishermen Welfare A. Srinath were among other Ministers who met fishermen of nine coastal hamlets located on the Marina Loop…",
+"url": "https://www.thehindu.com/todays-paper/2026-12-10/th_chennai/articleGLRGTN72T-17600805.ece/",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "401d7dfac48f",
+"source": "thehindu",
+"category": "national",
+"title": "Supreme Court to hear pleas challenging CAPF Act from January 11",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The case, Sanjay Prakash and Others v. Union of India, questions the Act’s allocation of 50% IPS posts for IG and 67% for ADG, and maintains that top CAPF posts are reserved for IPS officers amid ongoing cadre reviews and scrutiny of government compliance.",
+"url": "https://www.thehindu.com/news/national/supreme-court-to-hear-pleas-challenging-capf-act-from-january-11/article71795272.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "28c9f79b9d4b",
+"source": "thehindu",
+"category": "national",
+"title": "Thirupparankundram dargah hearing highlights: Supreme Court allows Uroos, but bars flag hoisting outside dargah premises",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Supreme Court hears the relisted case of flag hoisting at Sikandar Badusah Dargah, atop Thirupparankudram Hill, on Dec 10.",
+"url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-on-sikandar-badusah-dargah-dispute-on-decemeber-10-thirupparankundram/article71798412.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "ef64158b2d7a",
+"source": "thehindu",
+"category": "national",
+"title": "Supreme Court flags Delhi safety gaps: 99.8% of parks lack CCTV, over 2,500 police cameras defunct",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "According to data presented to the top court by the authorities, safety audits of 9,264 km of roads across the city identified 23,580 dark spots, of which 13,341 have been rectified and 10,239 remain unaddressed.",
+"url": "https://www.thehindu.com/news/national/supreme-court-flags-delhi-safety-gaps-998-of-parks-lack-cctv-over-2500-police-cameras-defunct/article71799002.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "9e98eccfe59a",
+"source": "thehindu",
+"category": "national",
+"title": "Supreme Court permits preparations for Uroos, but disallows flag-hoisting at ‘disputed spot’ on Thirupparankundram Hill",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "After the Bench passed the order, senior advocate Huzefa Ahmadi told the Supreme Court that the Sikandar Badushah Dargah did not want to hoist the flag at all during its annual Uroos and Sandanakoodu festivities.",
+"url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-allows-urs-bars-flag-hoisting/article71798859.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "3962592c16e8",
+"source": "telegram-pdf",
+"category": "national",
+"title": "NZfinds defectsin Airbus jetswitch that can kill engine mid-fligl",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "that theeffortsbythe aerospace \"The checks of these downs were identified world- parts and replacethem. Over13K aircraft firmandEuropeanregulatorsto Those measures were man- wideoverthepast10years,chief switches need to occur with re- dated for aircraft carrying the specttoallofthose fleets, which find damaged mechanisms investigator Louise Cook said. haven't gone far enough.",
+"url": "tg://-1002114906180/8597#2",
+"priority": 76,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "58f137f2276c",
+"source": "thehindu",
+"category": "economy",
+"title": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Mr. Warsh said that he did not see inflation in the United States worsening, despite data showing that prices have been rising.",
+"url": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "e9c11ad95e6b",
+"source": "thehindu",
+"category": "economy",
+"title": "Rupee rises 12 paise to 92.46 against U.S. dollar in early trade",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Forex traders said while the U.S. Fed maintained a hawkish outlook on persistent inflation, the greenback saw muted follow-through because markets had already priced in the move.",
+"url": "https://www.thehindu.com/business/markets/rupee-rises-12-paise-to-9246-against-us-dollar-in-early-trade/article71798448.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "dee8701c783c",
+"source": "thehindu",
+"category": "economy",
+"title": "Q-SAFE: India’s bid to build quantum-safe financial infrastructure ahead of global peers",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "A survey of 80 financial institutions by an RBI committee revealed substantial preparedness gaps. The stark findings suggest that India’s financial sector has scaled up digital banking far faster than its ability to anticipate next-generation technological threats.",
+"url": "https://www.thehindu.com/business/q-safe-indias-bid-to-build-quantum-safe-financial-infrastructure-ahead-of-global-peers/article71798400.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "070161294f9d",
+"source": "thehindu",
+"category": "editorial",
+"title": "High and dry: On gig workers, social security",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Social security for gig workers needs urgent reforms to ensure accessibility, protection, and fair treatment in the evolving labor landscape.",
+"url": "https://www.thehindu.com/opinion/editorial/high-and-dry-on-gig-workers-social-security/article70470838.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "08e512f4ff44",
+"source": "thehindu",
+"category": "editorial",
+"title": "A new start: on forming the next government in Israel",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Gadi Eisenkot and his allies should demonstrate the courage to go beyond the conventional barriers of Israel’s mainstream politics and form a stable Arab-Zionist unity government.",
+"url": "https://www.thehindu.com/opinion/editorial/a-new-start-on-forming-the-next-government-in-israel/article71795769.ece/",
+"priority": 72,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+},
+{
+"id": "ea6a3c543281",
+"source": "thehindu",
+"category": "editorial",
+"title": "Stop the spread: on the Nipah cases in Telangana",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The sporadicity of new human cases of the Nipah virus should neither breed complacency nor give way to fears of a wider epidemic in States in India.",
+"url": "https://www.thehindu.com/opinion/editorial/stop-the-spread-on-the-nipah-cases-in-telangana/article71795751.ece/",
+"priority": 72,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-10"
+}
+]

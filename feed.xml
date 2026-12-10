@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 11:19:33 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:12:11 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Thursday 10 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-10/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Thursday, 10 December 2026. In this edition: SC Direction On Assam Encounter Deaths Remains On Paper As State Human Rights Commission Posts Lie Vacant : Justice Bhuyan; Candidates Must Disclose Every Conviction In Election Nomination, Irrespective Of Sentence : Supreme Court Supreme Court Upholds Setting Aside Election Of MP Congress MLA Over Non-Disclosure Of; Supreme Court Pulls Up Rajasthan Over Apathy Towards Jojari River Pollution Remediation, Warns Of Environmental Compensation; Convicted Govt Employee Can't Claim Terminal Benefits During Pendency Of Appeal : Supreme Court; 'Investigation Messed Up' : Supreme Court Sets Aside Conviction For Destruction Of Evidence In Dowry Death Case; Mere Mention Of Section 307 IPC No Bar To Quash Case On Settlement : Supreme Court; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Thursday 10 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Thursday, 10 December 2026. In this edition: SC Direction On Assam Encounter Deaths Remains On Paper As State Human Rights Commission Posts Lie Vacant : Justice Bhuyan; Candidates Must Disclose Every Conviction In Election Nomination, Irrespective Of Sentence : Supreme Court Supreme Court Upholds Setting Aside Election Of MP Congress MLA Over Non-Disclosure Of; Supreme Court Pulls Up Rajasthan Over Apathy Towards Jojari River Pollution Remediation, Warns Of Environmental Compensation; Convicted Govt Employee Can't Claim Terminal Benefits During Pendency Of Appeal : Supreme Court; 'Investigation Messed Up' : Supreme Court Sets Aside Conviction For Destruction Of Evidence In Dowry Death Case; Mere Mention Of Section 307 IPC No Bar To Quash Case On Settlement : Supreme Court; and 28 more stories.</itunes:summary>
+      <itunes:duration>41:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-10/brief.mp3" length="19857724" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Wednesday 09 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-09/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>42:40</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-11-26/brief.mp3" length="20478884" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Wednesday 25 November 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-11-25/</link>
-      <guid isPermaLink="false">morning-brief-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Wednesday, 25 November 2026. In this edition: Can Govt Job Be Denied To Selected Candidate Solely Due To Pending Criminal Case? Rajasthan High Court Refers To Larger Bench; Delay In Trial No Ground For Bail When Accused Has Criminal Antecedents, Previous Conviction: Supreme Court; JJ Act Amendment Mandating Trial By Children's Courts Has Retrospective Effect: Delhi High Court; Motor Accident Claims | Compensation Can't Be Increased Compositely Without Examining Each Individual Head : Supreme Court; Person Named In Suicide Note Can't Be Charged With Abetment Solely On Allegations Of Harassment: Rajasthan High Court; TN Govt Moves Madras High Court Against Former Minister K Ponmudi's Acquittal In Alleged Red Sand Mining Case; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Wednesday 25 November 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Wednesday, 25 November 2026. In this edition: Can Govt Job Be Denied To Selected Candidate Solely Due To Pending Criminal Case? Rajasthan High Court Refers To Larger Bench; Delay In Trial No Ground For Bail When Accused Has Criminal Antecedents, Previous Conviction: Supreme Court; JJ Act Amendment Mandating Trial By Children's Courts Has Retrospective Effect: Delhi High Court; Motor Accident Claims | Compensation Can't Be Increased Compositely Without Examining Each Individual Head : Supreme Court; Person Named In Suicide Note Can't Be Charged With Abetment Solely On Allegations Of Harassment: Rajasthan High Court; TN Govt Moves Madras High Court Against Former Minister K Ponmudi's Acquittal In Alleged Red Sand Mining Case; and 28 more stories.</itunes:summary>
-      <itunes:duration>34:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-11-25/brief.mp3" length="16616675" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
