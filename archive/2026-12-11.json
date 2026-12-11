@@ -1,0 +1,801 @@
+[
+{
+"id": "ee8218459600",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "'Giving Photocopy Of Demand Draft Does Not Constitute Payment' : Supreme Court Rescinds Specific Performance Decree",
+"court": "Supreme Court",
+"case_name": "Pritam Lal Yadav v. Qiyamuddin Ahmed",
+"ratio": "A decree holder cannot rely on a moonshine assurance of having tendered the decretal amount while in reality he merely forwarded a photocopy of a…",
+"summary": "The Supreme Court has recently observed that a decree holder cannot rely on a moonshine assurance of having tendered the decretal amount while in reality he merely forwarded a photocopy of a demand.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1281-pritam-lal-yadav-v-qiyamuddin-ahmed-562170",
+"priority": 100,
+"topics": [
+"CPC",
+"Contract / Specific Relief"
+],
+"note": {
+"Facts": "The Supreme Court has recently observed that a decree holder cannot rely on a moonshine assurance of having tendered the decretal amount while in reality he merely forwarded a photocopy of a demand.",
+"Held": "A decree holder cannot rely on a moonshine assurance of having tendered the decretal amount while in reality he merely forwarded a photocopy of a…",
+"Principle": "A decree holder cannot rely on a moonshine assurance of having tendered the decretal amount while in reality he merely forwarded a photocopy of a…",
+"Provisions": "Provision: Section 28 of the Specific Relief Act, 1963"
+},
+"syllabus": {
+"clusters": [
+"Civil procedure",
+"Obligations"
+],
+"acts": [
+"CPC",
+"Contract / Specific Relief"
+],
+"landmark": false,
+"boost": 13
+},
+"date": "2026-12-11"
+},
+{
+"id": "a2e78d2cfdff",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "SARFAESI | Supreme Court Refuses To Interfere With Bombay HC Ruling Allowing Property Secured Bank To Be Handed Over To ARC",
+"court": "Supreme Court",
+"case_name": "Himmatlal Agrawal v. Collector and District Magistrate & Ors",
+"ratio": null,
+"summary": "The Supreme Court has recently dismissed a Special Leave Petition (SLP) filed against a Bombay High Court judgment that allowed a District Magistrate to direct that possession of a mortgaged.",
+"url": "https://www.livelaw.in/supreme-court/supreme-court-refuses-interfere-bombay-hc-ruling-handing-possession-asset-reconstruction-company-562107",
+"priority": 96,
+"topics": [
+"Transfer of Property"
+],
+"note": {
+"Facts": "A proprietorship firm borrowed from HDFC Bank secured by property; the loan became NPA and the bank obtained a possession order under Sec 14 of the SARFAESI Act. The bank later assigned the loan to Pegasus ARC (2025). In 2026 the District Magistrate, instead of handing possession to the bank, directed it to be handed over to the ARC. The borrower and mortgagor challenged this order before the Nagpur Bench of the Bombay High Court.",
+"Issue": "Whether, under the SARFAESI Act, a District Magistrate can lawfully direct possession of a secured asset to an Asset Reconstruction Company without a formal substitution of the creditor’s name as required by Sec 5(5).",
+"Held": "The Bombay High Court dismissed the challenge, holding that Sec 14 authorises the DM to take possession on behalf of the secured creditor and that the lack of a formal substitution under Sec 5(5) does not render the DM’s order illegal. The Supreme Court, dismissing the SLP, declined to interfere and allowed the petitioner to raise objections before the appellate authority.",
+"Principle": "The SARFAESI Act permits the District Magistrate to take possession of a secured asset on behalf of the secured creditor; a formal substitution of the creditor’s name under Sec 5(5) is not a condition precedent for the DM’s order to be valid.",
+"Provisions": "Sec 14(1) & (2) SARFAESI Act; Sec 5(5) SARFAESI Act; Bombay High Court Division Bench judgment; Supreme Court order dismissing SLP.",
+"Exam angle": "SARFAESI Act – test the scope of Sec 14 (possession) and Sec 5(5) (substitution of creditor) – could be asked as “whether an ARC can be handed possession directly under Sec 14 without a formal substitution under Sec 5(5)”."
+},
+"syllabus": {
+"clusters": [
+"Property"
+],
+"acts": [
+"Transfer of Property"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-11"
+},
+{
+"id": "4a73c853f44f",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "High Court Not Precluded From Dismissing Writ Petition For Delay Merely Because It Earlier Sought Factual Clarifications : Supreme Court",
+"court": "Supreme Court",
+"case_name": "M/s. Grand Tower Private Ltd. & Ors. v. State of Haryana & Ors",
+"ratio": null,
+"summary": "The Supreme Court held that a High Court does not lose its discretion to dismiss a writ petition for delay merely because it earlier passed an interim order directing the authorities to place.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1280-ms-grand-tower-private-ltd-ors-v-state-of-haryana-ors-562166",
+"priority": 96,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "The Supreme Court held that a High Court does not lose its discretion to dismiss a writ petition for delay merely because it earlier passed an interim order directing the authorities to place.",
+"Held": "Bench: Justice Ujjal Bhuyan, Justice Atul S. Chandurkar, Justice Chandurkar"
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-11"
+},
+{
+"id": "fdf600a6a635",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Votes Secured Through Corrupt Practice Must Be Excluded, Runner-Up Can Be Declared Winner Without Fresh Poll : Supreme Court",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court has held that where the election of a returned candidate is set aside on the ground of corrupt electoral practices, the election petitioner or another candidate can be declared duly elected without conducting a fresh election, provided the Court is satisfied that, but for the votes obtained by the returned candidate through corrupt practices, the other candidate would have secured a majority of valid votes.",
+"url": "https://www.livelaw.in/supreme-court/votes-secured-through-corrupt-practice-must-be-excluded-runner-up-can-be-declared-winner-without-fresh-poll-supreme-court-561988",
+"priority": 95,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "The Madhya Pradesh High Court set aside the election of Mukesh Malhotra (Vijaypur, 2024) for making false declarations in Form 26 about pending criminal cases and directed that petitioner Ramniwas Rawat be declared elected.",
+"Issue": "Whether, when a returned candidate’s election is voided on the ground of corrupt practice, the court must call a fresh poll or can declare the runner-up elected.",
+"Held": "The Supreme Court affirmed that the runner-up can be declared elected without a fresh poll if, after excluding the votes obtained by the returned candidate through corrupt practice, the runner-up would have secured a majority of valid votes.",
+"Principle": "Under Section 101(b) of the Representation of the People Act, 1951, votes secured by a candidate through corrupt practice are treated as tainted and excluded; if the opponent would have obtained a majority of the remaining valid votes, the court may declare that opponent duly elected, and no fresh election is required.",
+"Provisions": "Section 101(a) and Section 101(b), Representation of the People Act, 1951; Viswanatha Reddy v. Konappa Rudrappa Nadgouda (1968) (Constitution Bench).",
+"Exam angle": "R-P Act 1951 – distinction between disqualification (Sec 101(a)) and corrupt practice (Sec 101(b)); possible question on “when can a court declare the runner-up elected without fresh poll?” requiring articulation of the statutory test and the Viswanatha Reddy precedent."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": true,
+"boost": 16
+},
+"date": "2026-12-11"
+},
+{
+"id": "70d1ae2f4798",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "PMLA | Limitation For Appeal Under S.42 Starts From Communication Of Tribunal Order, Not Pronouncement : Supreme Court",
+"court": "Supreme Court",
+"case_name": "Union of India v. Mansukh Shah HUF & Ors",
+"ratio": "Where an order is sent by registered post with acknowledgement due, it is deemed to have been communicated on the date of its dispatch…",
+"summary": "A bench of Justice Joymalya Bagchi and Justice V. Mohana clarified that where an order is sent by registered post with acknowledgement due, it is deemed to have been communicated on the date of its dispatch, irrespective of when the party actually receives it.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1276-union-of-india-v-mansukh-shah-huf-ors-561980",
+"priority": 94,
+"topics": [
+"Limitation / Registration"
+],
+"note": {
+"Facts": "A bench of Justice Joymalya Bagchi and Justice V. Mohana clarified that where an order is sent by registered post with acknowledgement due, it is deemed to have been communicated on the date of its dispatch, irrespective of when the party actually receives it.",
+"Held": "Where an order is sent by registered post with acknowledgement due, it is deemed to have been communicated on the date of its dispatch…",
+"Principle": "Where an order is sent by registered post with acknowledgement due, it is deemed to have been communicated on the date of its dispatch…",
+"Provisions": "Provision: Section 42 of the Prevention of Money Laundering Act"
+},
+"syllabus": {
+"clusters": [
+"Property"
+],
+"acts": [
+"Limitation / Registration"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-11"
+},
+{
+"id": "e7024e7bcaaa",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Rejects PIL Seeking 'Mixed Democracy Model' Allowing Voters To Directly Choose Prime Minister & Chief Ministers",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court today refused to entertain a PIL seeking a 'mixed model of democracy' and a transferable vote system, whereby a person can cast two votes simultaneously - one for the preferred.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-rejects-pil-seeking-mixed-democracy-model-allowing-voters-to-directly-choose-prime-minister-chief-ministers-562143",
+"priority": 94,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "A public-interest litigation filed by Atul Khanna sought to replace the constitutional scheme for appointing the Prime Minister and Chief Ministers (Articles 75 and 164) with a “mixed model of democracy” involving a transferable-vote system where voters cast two votes – one for a representative and one for a leader.",
+"Issue": "Whether the Supreme Court can entertain a petition that essentially demands amendment of constitutional provisions governing the selection of the Prime Minister and Chief Ministers.",
+"Held": "The Court refused to entertain the petition, holding that such a change can only be effected by a constitutional amendment and not by judicial intervention; the petition was dismissed as withdrawn.",
+"Principle": "The judiciary cannot alter the constitutional architecture of the parliamentary-party system; any modification of Articles 75 (1) and 164 (1) requires a constitutional amendment by Parliament, not a judicial decree.",
+"Provisions": "Articles 75 (1) and 164 (1) of the Constitution; the Court referred to Article 142, Articles 82-83 and the Representation of the People Act; the PUCL case (introducing NOTA) was distinguished.",
+"Exam angle": "Constitutional Law – amendment of Articles 75 and 164; question may test the limits of judicial review versus parliamentary power to amend the Constitution, or the procedural route under the Representation of the People Act for electoral reforms."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-11"
+},
+{
+"id": "f6043b624ab3",
+"source": "barandbench",
+"category": "supreme-court",
+"title": "805 of 1,953 judicial posts vacant in Uttar Pradesh: Supreme Court expresses concern",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.barandbench.com/news/litigation/805-of-1953-judicial-posts-vacant-in-uttar-pradesh-supreme-court-expresses-concern",
+"priority": 90,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "Serving judicial officers in Uttar Pradesh were excluded from the Higher Judicial Service (HJS) selection process because they had not completed five years of service by the prescribed cut-off date; the State’s district judiciary has 805 of 1,953 sanctioned posts vacant.",
+"Issue": "Whether the exclusion of these officers from the HJS selection process is lawful and what remedy the Court should grant given the acute vacancy crisis.",
+"Held": "The Supreme Court issued notice to the matter and adjourned the case for further hearing on 17 December, expressing concern over the vacancies.",
+"Principle": "The Court may intervene when administrative exclusion of judicial officers exacerbates a severe shortage of judges, and it highlighted the need for a uniform All-India Judicial Service (AIJS) recruitment mechanism, subject to State consent.",
+"Provisions": "not stated.",
+"Exam angle": "Questions may test the applicability of the recruitment and service rules under the Uttar Pradesh Judicial Service regulations and the constitutional mandate for an AIJS, focusing on eligibility criteria and the Court’s power to issue notices in matters of judicial vacancies."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-11"
+},
+{
+"id": "1fce447c9633",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Mere Presence At Second Marriage Not Enough To Prosecute Relatives For Bigamy : Supreme Court",
+"court": "Supreme Court",
+"case_name": "Chandraprakash Kailas Chavan & Ors. v. State of Maharashtra & Anr",
+"ratio": null,
+"summary": "The Supreme Court has held that merely being present at a person's alleged second marriage, without any specific allegation of abetting or facilitating the marriage.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1279-chandraprakash-kailas-chavan-ors-v-state-of-maharashtra-anr-562078",
+"priority": 90,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-11"
+},
+{
+"id": "b5ab766b10d4",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "'Temporary Status Cannot Justify Indefinite Exploitation', Supreme Court Orders Regularisation Of Daily-Wage Workers Who Served For Decades",
+"court": "Supreme Court",
+"case_name": "Secretary State of Karnataka and Others v. Umadevi",
+"ratio": "The Umadevi judgment shouldn't be interpreted to deny regularisation benefit to those employees who had secured employment through irregular channels subject to satisfaction of conditions…",
+"summary": "A bench of Justice Prashant Kumar Mishra and Justice Shree Chandrashekhar set aside the Gujarat High Court's judgment which denied regularisation benefit to the Appellants-employees relying on Secretary, State of Karnataka and Others v. Umadevi (3) and Others (2006) to hold that since there was no material on record to show that the Appellants were appointed through a regular selection process, they cannot claim the benefit of regularisation merely because they continued in service for a time beyond the term of their appointment.",
+"url": "https://www.livelaw.in/supreme-court/temporary-status-cannot-justify-indefinite-exploitation-supreme-court-orders-regularisation-of-daily-wage-workers-who-served-for-decades-562072",
+"priority": 88,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": true,
+"boost": -2
+},
+"date": "2026-12-11"
+},
+{
+"id": "7fae7cbb6ba8",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "'Old Vacancy, Old Rule' Dictum Has Been Overruled: Supreme Court",
+"court": "Supreme Court",
+"case_name": "Vijay Kumar v. State of Haryana & Ors",
+"ratio": null,
+"summary": "Supreme Court judgment in Vijay Kumar v. State of Haryana & Ors.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1277-vijay-kumar-v-state-of-haryana-ors-with-rajinder-parshad-ors-v-state-of-haryana-ors-562050",
+"priority": 84,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": true,
+"boost": -2
+},
+"date": "2026-12-11"
+},
+{
+"id": "4c7439cc1bfe",
+"source": "sccblog",
+"category": "high-court",
+"title": "Rules count leaves availed in service, not children: Rajasthan HC allows second maternity leave for third child as first was born before service",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Rajasthan High Court: While considering 3 connected writ petitions filed by women government employees challenging the denial of their applications for second maternity leave under Rule 103, Rajasthan Service Rules, 1951 (Rajasthan Rules), a Single Judge Bench of Anoop Kumar Dhand, J., held that a woman government employee is entitled to a second maternity leave.",
+"url": "https://www.scconline.com/blog/post/2026/12/11/raj-hc-grants-second-maternity-leave-for-third-child/",
+"priority": 78,
+"topics": [
+"Rajasthan laws",
+"Constitution"
+],
+"note": {
+"Facts": "Three women government employees were denied second maternity leave for their third child under Rule 103 of the Rajasthan Service Rules, 1951.",
+"Issue": "Whether a woman employee is entitled to a second maternity leave of 180 days for her third biological child when the first child was born before she joined government service and she has taken maternity leave only once during her service.",
+"Held": "The Rajasthan High Court held that the employee is entitled to the second maternity leave, because entitlement is measured by the number of occasions leave was availed during service, not by the total number of biological children.",
+"Principle": "Maternity leave under the Rajasthan Service Rules is granted based on the count of leave availed during government service, not on the count of surviving or biological children.",
+"Provisions": "Rule 103, Rajasthan Service Rules, 1951 (Rajasthan Rules); no other statutes or cases cited.",
+"Exam angle": "Service Rules – maternity leave entitlement; could be asked on the interpretation of Rule 103 (criteria for second maternity leave) and the distinction between leave occasions versus number of children."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Rajasthan laws",
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-11"
+},
+{
+"id": "1d5e2cf03905",
+"source": "barandbench",
+"category": "high-court",
+"title": "Delhi High Court releases Jaish-e-Mohammad convict on 3 weeks furlough",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Delhi High Court on Friday allowed one Faiyaz Ahmed Lone, convicted in a Jaish-e-Mohammad terror case, to be released on furlough for three weeks. Justice Anup Jairam Bhambhani held that Rule 1224 (i) of the Delhi Prison Rules, 2018, which makes prisoners \"convicted under sedition, terrorist activities and NDPS Act\" ineligible for furlough, does.",
+"url": "https://www.barandbench.com/news/delhi-high-court-releases-jaish-e-mohammad-convict-on-3-weeks-furlough",
+"priority": 78,
+"topics": [
+"NDPS / SC-ST / PC / others"
+],
+"note": {
+"Facts": "The Delhi High Court on Friday allowed one Faiyaz Ahmed Lone, convicted in a Jaish-e-Mohammad terror case, to be released on furlough for three weeks. Justice Anup Jairam Bhambhani held that Rule 1224 (i) of the Delhi Prison Rules, 2018, which makes prisoners \"convicted under sedition, terrorist activities and NDPS Act\" ineligible for furlough, does."
+},
+"syllabus": {
+"clusters": [
+"Special criminal Acts"
+],
+"acts": [
+"NDPS / SC-ST / PC / others"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-11"
+},
+{
+"id": "8ae0d9919898",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Customs Act | Supreme Court Orders Release Of Seized Gold During Pendency Of Custom Department's Appeal In High Court",
+"court": "Supreme Court",
+"case_name": "Abhishek Mundhra & Ors v. Commissioner of Customs",
+"ratio": null,
+"summary": "The Supreme Court on Tuesday (December 8) has directed the release of seized gold strips to one of the appellants, subject to a bond and an undertaking not to sell, transfer.",
+"url": "https://www.livelaw.in/supreme-court/supreme-court-orders-release-seized-gold-despite-custom-department-appeal-pending-562172",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-11"
+},
+{
+"id": "f29dd93b1c5a",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "'Worried How UP District Judiciary Is Functioning' : Supreme Court Questions Allahabad HC Over Low Recruitments",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court today expressed grave concern about the state of district judiciary in Uttar Pradesh, upon being repeatedly informed about low statistics of direct recruitment therein despite.",
+"url": "https://www.livelaw.in/top-stories/worried-how-up-judiciary-is-functioning-supreme-court-questions-allahabad-hc-over-low-recruitments-562175",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-11"
+},
+{
+"id": "7128346baed6",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Reliance Agrees To Pay Centre In Settlement Of KG Basin Claims, Supreme Court Lauds Mediation",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "As per the settlement terms, the payment by RIL is not based on any admission of wrongdoing or liability.",
+"url": "https://www.livelaw.in/top-stories/reliance-agrees-to-pay-centre-in-settlement-of-kg-basin-claims-supreme-court-lauds-mediation-562090",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-11"
+},
+{
+"id": "e850fe822c1e",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Sohrabuddin Encounter Case: Supreme Court Questions CBI Over 92 Witnesses Turning Hostile, Says Credibility Of Justice System At Stake",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court on Monday expressed serious concerns over 92 prosecution witnesses turning hostile in the 2005 Sohrabuddin Shaikh encounter case, telling the Central Bureau of Investigation that the matter called for serious introspection.",
+"url": "https://www.livelaw.in/top-stories/sohrabuddin-encounter-case-supreme-court-questions-cbi-over-92-witnesses-turning-hostile-says-credibility-of-justice-system-at-stake-562119",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-11"
+},
+{
+"id": "bcc9430e0e9d",
+"source": "livelaw",
+"category": "legislation",
+"title": "Karnataka Assembly Passes Bill Mandating Prior Permission For Gatherings Of Over 20 Persons On Govt Property",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "State also passed another Bill mandating registration of Associations with over 100 members.",
+"url": "https://www.livelaw.in/news-updates/bills-passed-regulating-use-govt-premises-public-property-compulsory-registration-associations-562125",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-11"
+},
+{
+"id": "296bba184cb6",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Banks That Were IBA Members In 1993 Obliged To Update Retirees' Pensions On Lines Of Scheme For RBI Pensioners : Supreme Court",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court today directed banks that were members of the Indian Banks' Association in 1993 to revise the pensions of eligible retired employees on the lines of the pension updation.",
+"url": "https://www.livelaw.in/top-stories/banks-that-were-iba-members-in-1993-obliged-to-update-retirees-pensions-on-lines-of-scheme-for-rbi-pensioners-supreme-court-562108",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-11"
+},
+{
+"id": "6fa0951a3899",
+"source": "barandbench",
+"category": "supreme-court",
+"title": "AgustaWestland case: Supreme Court adjourns Christian Michel's plea for 10th time in 7 months",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court on Friday deferred the hearing in a plea filed by AgustaWestland VVIP helicopter scam accused Christian Michel James challenging his continued detention [ Christian Michel James v. Union of India & Ors ]. This was the tenth such adjournment in the last seven months.",
+"url": "https://www.barandbench.com/news/litigation/agustawestland-case-supreme-court-adjourns-christian-michels-plea-for-10th-time-in-7-months",
+"priority": 72,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-11"
+},
+{
+"id": "ed2dc3b71c2e",
+"source": "telegram-pdf",
+"category": "national",
+"title": "SC bars dargah from hoisting flag on tree near",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "dargahrefusestohoistflagelsewhere Ananthakrishnan G New Delhi,December 10 INSIDE PAGE6 STALIN, TVK CLASH Givingthego-ahead forthe an- OVER TN'SSTANDINSC nual Urs on the Thiruparan- kundram hill in Tamil Nadu's flag can be raised inside the Madurai district, the Supreme Court Thursday barred the Si- dargah premises. It also pro-.",
+"url": "tg://-1002114906180/8607#0",
+"priority": 84,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "64c8dcaf68b1",
+"source": "telegram-pdf",
+"category": "national",
+"title": "of JD(U)'s return to",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Santosh Singh Kumar, now a Rajya Sabha MP, Patna,December10 insisting that Jha succeed him as full-fledged president. JANATA DAL (UNITED) na- Jha has been the party's working chief since June 2024. tional working president and Asfor Nishant,Jhahasbeensay- Rajya Sabha MP Sanjay Kumar Jha is all set to take over asthe ingat all publicforathat Nishant party's national president.",
+"url": "tg://-1002114906180/8607#2",
+"priority": 80,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "4de38de11a0b",
+"source": "thehindu",
+"category": "national",
+"title": "Twisha Sharma death case: Supreme Court grants bail to mother-in-law, transfers trial to Delhi",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court shifted the trial to the “neutral” national capital while granting bail to Giribala Singh, a former district judge.",
+"url": "https://www.thehindu.com/news/national/twisha-sharma-death-case-supreme-court-grants-bail-to-mother-in-law-transfers-trial-to-delhi-from-bhopal/article71803278.ece/",
+"priority": 80,
+"topics": [
+"BNSS / CrPC",
+"Constitution"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "69304fb326d9",
+"source": "telegram-pdf",
+"category": "national",
+"title": "H-SIF Equity Ex-Top 100 Long-ShortFund",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "tg://-1002114906180/8607#1",
+"priority": 79,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "dc80fb21bdb5",
+"source": "telegram-pdf",
+"category": "national",
+"title": "NDA, set to lead party",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Santosh Singh Kumar, now a Rajya Sabha MP, Patna,December10 insisting that Jha succeed him as full-fledged president. JANATA DAL (UNITED) na- Jha has been the party's working chief since June 2024. tional working president and Asfor Nishant,Jhahasbeensay- Rajya Sabha MP Sanjay Kumar Jha is all set to take over asthe ingat all publicforathat Nishant party's national president.",
+"url": "tg://-1002114906180/8607#3",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "68078735a58b",
+"source": "thehindu",
+"category": "national",
+"title": "Supreme Court agrees to consider T.N. Chief Secretary’s plea for exemption from appearance in Thirupparankundram contempt case",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Chief Secretary M. Sai Kumar and DGP Mahesh Kumar Aggarwal say they must be in Tamil Nadu for President Droupadi Murmu’s visit from December 16 to 18, a day after they were asked to appear.",
+"url": "https://www.thehindu.com/news/national/tamil-nadu/sc-agrees-to-consider-tn-chief-secretarys-plea-for-exemption-from-appearance-in-thirupparankundram-contempt-case/article71802978.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "ad87277d83a2",
+"source": "thehindu",
+"category": "national",
+"title": "Supreme Court questions CBI probe in Sohrabuddin Shaikh encounter case, reserves judgment on appeal",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.thehindu.com/news/national/supreme-court-questions-cbi-probe-in-sohrabuddin-shaikh-encounter-case-reserves-judgment-on-appeal/article71803322.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "75942fde2a39",
+"source": "thehindu",
+"category": "economy",
+"title": "Rupee rises 8 paise to 92.65 against US dollar in early trade",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "It is said that rupee may find further boost by the RBI’s 50-bps rate hike, softer Brent crude prices and record November FPI equity inflows of $16.69 billion, easing import-related pressures and improving currency sentiment.",
+"url": "https://www.thehindu.com/business/markets/rupee-rises-8-paise-to-9265-against-us-dollar-in-early-trade/article71802755.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "382b0263d732",
+"source": "thehindu",
+"category": "national",
+"title": "RJD’s conduct on Delimitation Bill created unease within INDIA bloc: Chirag Paswan",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Union Minister accused RJD MPs of “double standards” for opposing the Bill publicly and then voting for it in the Lok Sabha, and also commented on the SP, Jan Suraaj and the Bihar Urdu schools holiday row.",
+"url": "https://www.thehindu.com/news/national/rjds-conduct-on-delimitation-bill-created-unease-within-india-bloc-chirag-paswan/article71803036.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "f275743c40b9",
+"source": "thehindu",
+"category": "economy",
+"title": "Tata Sons submits listing plan schedule to RBI, says will comply with directive in 180 days post AGM nod",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The company said the resolution of the board approving the implementation plan and its submission to RBI are subject to the outcome of the suit pending before the Bombay High Court, and approval of its shareholders in the Annual General Meeting (AGM).",
+"url": "https://www.thehindu.com/business/Industry/tata-sons-submits-listing-plan-schedule-to-rbisays-to-comply-with-directive-in-180-days-post-agm-nod/article71803409.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "71cee60babe4",
+"source": "thehindu",
+"category": "national",
+"title": "BJP alleges Karnataka Congress of trying to ‘remove obstacle for cow slaughter’ by seeking to punish vigilantism; CM says new law protects cows and farmers",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The BJP members maintained that the Bill would only encourage cow slaughter and their illegal transportation, Chief Minister insisted the new law protects cows as well as farmers.",
+"url": "https://www.thehindu.com/news/national/karnataka/bjp-alleges-karnataka-congress-of-trying-to-remove-obstacle-for-cow-slaughter-by-seeking-to-punish-vigilantism-cm-says-new-law-protects-cows-and-farmers/article71803340.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "d4c74f7bd307",
+"source": "thehindu",
+"category": "national",
+"title": "Nagaland CM moves resolution to ratify Constitution Amendment Bill",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The resolution sought the Assembly’s ratification of the proposed amendments to the Constitution falling within the purview of the proviso to Article 368(2), as required for their adoption.",
+"url": "https://www.thehindu.com/news/national/nagaland/nagaland-cm-moves-resolution-to-ratify-constitution-amendment-bill/article71803022.ece/",
+"priority": 75,
+"topics": [
+"Constitution"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "2dbe3c2b71aa",
+"source": "thehindu",
+"category": "economy",
+"title": "NCLT asks Subhash Chandra to disclose assets held at time of furnishing personal guarantees",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "A five-member special bench of the NCLT, headed by its President, Justice Anupinder Singh Grewal, has directed Chandra to file an affidavit disclosing details of all his movable and immovable assets along with their present status and details of any transfer or alienation of such assets, if any.",
+"url": "https://www.thehindu.com/business/nclt-asks-subhash-chandra-to-disclose-assets-held-at-time-of-furnishing-personal-guarantees/article71801274.ece/",
+"priority": 73,
+"topics": [
+"Contract / Specific Relief"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "8e1ab9574053",
+"source": "thehindu",
+"category": "editorial",
+"title": "Industry must capitalise on the FTA momentum",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "India aspires to be a developed economy by 2047 and the FTAs have opened a once in a generation window.",
+"url": "https://www.thehindu.com/opinion/op-ed/industry-must-capitalise-on-the-fta-momentum/article71801048.ece/",
+"priority": 72,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+},
+{
+"id": "861b233cb950",
+"source": "thehindu",
+"category": "editorial",
+"title": "Turbulent skies: On the SpiceJet crisis",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "There are several ways that the Directorate General of Civil Aviation can mitigate disruptions caused by an airline’s financial woes.",
+"url": "https://www.thehindu.com/opinion/editorial/turbulent-skies-on-the-spicejet-crisis/article71800073.ece/",
+"priority": 72,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-11"
+}
+]
