@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 21:05:41 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:13:41 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Wednesday 16 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-16/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Wednesday, 16 December 2026. In this edition: 'Not Fit To Sit In Family Court Even For A Day': Supreme Court Criticises Judge For 'Nasty Remarks' On Wife's 'Pious Duties'; Section 105 CrPC Doesn't Mandate Diplomatic Service Of Notice On Foreign Complainant In Criminal Revision Proceedings: Supreme Court; Umar Khalid, Sharjeel Imam Bail Pleas: Supreme Court To Hear Arguments On January 8; Declines To Consider Interim Bail; UP Govt Moves Supreme Court Challenging High Court Judgment Quashing NSA Detention Of Journalist Satyam Verma; Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea To Stall Release Of Netflix Documentary; TET Not Mandatory For Special Educators With RCI Qualifications : Supreme Court; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Wednesday 16 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Wednesday, 16 December 2026. In this edition: 'Not Fit To Sit In Family Court Even For A Day': Supreme Court Criticises Judge For 'Nasty Remarks' On Wife's 'Pious Duties'; Section 105 CrPC Doesn't Mandate Diplomatic Service Of Notice On Foreign Complainant In Criminal Revision Proceedings: Supreme Court; Umar Khalid, Sharjeel Imam Bail Pleas: Supreme Court To Hear Arguments On January 8; Declines To Consider Interim Bail; UP Govt Moves Supreme Court Challenging High Court Judgment Quashing NSA Detention Of Journalist Satyam Verma; Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea To Stall Release Of Netflix Documentary; TET Not Mandatory For Special Educators With RCI Qualifications : Supreme Court; and 28 more stories.</itunes:summary>
+      <itunes:duration>43:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-16/brief.mp3" length="21099006" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Tuesday 15 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-15/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>37:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-02/brief.mp3" length="18043994" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Tuesday 01 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-01/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Tuesday, 01 December 2026. In this edition: Order VI Rule 17 CPC | Party Cannot Replace Admitted Facts With Entirely Different Case Through Amendment In Pleadings: Supreme Court; 'Issue Of Seminal Importance': Supreme Court Asks Union To Consider Plea To Curb Cognitive Manipulation By Social Media Algorithms; Central Excise | Interest Not Payable From Date Of CENVAT Credit Reversal If Refund Is Granted Within 3-Month Period : Supreme Court; When Delay Is Condoned For Reasons Other Than Explanation, It Falls Outside Section 5 Limitation Act : Supreme Court; Article 32 Being Misused In Recent Times, Publicity Interest Litigations, Political Interest Litigations Being Filed : Supreme Court; MV Act | When Can Article 142 Be Invoked To Pass 'Pay &amp; Recover' Directions Against Insurer? Supreme Court Explains; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Tuesday 01 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Tuesday, 01 December 2026. In this edition: Order VI Rule 17 CPC | Party Cannot Replace Admitted Facts With Entirely Different Case Through Amendment In Pleadings: Supreme Court; 'Issue Of Seminal Importance': Supreme Court Asks Union To Consider Plea To Curb Cognitive Manipulation By Social Media Algorithms; Central Excise | Interest Not Payable From Date Of CENVAT Credit Reversal If Refund Is Granted Within 3-Month Period : Supreme Court; When Delay Is Condoned For Reasons Other Than Explanation, It Falls Outside Section 5 Limitation Act : Supreme Court; Article 32 Being Misused In Recent Times, Publicity Interest Litigations, Political Interest Litigations Being Filed : Supreme Court; MV Act | When Can Article 142 Be Invoked To Pass 'Pay &amp; Recover' Directions Against Insurer? Supreme Court Explains; and 28 more stories.</itunes:summary>
-      <itunes:duration>49:31</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-01/brief.mp3" length="23770582" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
