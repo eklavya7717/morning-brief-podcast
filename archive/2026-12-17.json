@@ -1,0 +1,720 @@
+[
+{
+"id": "50a455c74c96",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Stricter The Law, Stricter The Requirement To Adhere To Procedure : Supreme Court",
+"court": "Supreme Court",
+"case_name": "Totu v. State of Himachal Pradesh",
+"ratio": "Safeguards must be strictly enforced when a stringent law is implemented so as to prevent abuse or arbitrary use by the authorities.",
+"summary": "The Supreme Court has recently set aside Himachal Pradesh High Court's finding that reversed the acquittal under Punjab Excise Act, 1914 case, finding discrepancies in the seized illicit liquor.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1303-totu-v-state-of-himachal-pradesh-562845",
+"priority": 100,
+"topics": [
+"BNSS / CrPC",
+"NDPS / SC-ST / PC / others"
+],
+"note": {
+"Facts": "The Supreme Court has recently set aside Himachal Pradesh High Court's finding that reversed the acquittal under Punjab Excise Act, 1914 case, finding discrepancies in the seized illicit liquor.",
+"Held": "Safeguards must be strictly enforced when a stringent law is implemented so as to prevent abuse or arbitrary use by the authorities.",
+"Principle": "Safeguards must be strictly enforced when a stringent law is implemented so as to prevent abuse or arbitrary use by the authorities."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Special criminal Acts"
+],
+"acts": [
+"BNSS / CrPC",
+"NDPS / SC-ST / PC / others"
+],
+"landmark": false,
+"boost": 13
+},
+"date": "2026-12-17"
+},
+{
+"id": "6d4c5a1f3bec",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Section 195(1)(b)(ii) CrPC Doesn't Bar Section 340 Proceedings For Forgery Committed Before Production In Court: Supreme Court",
+"court": "Supreme Court",
+"case_name": "Gurkirpal Singh Chawla (D) & Ors. v. Deepa Duggal & Anr",
+"ratio": null,
+"summary": "The Supreme Court has held that the bar under Section 195(1)(b)(ii) of the Code of Criminal Procedure (CrPC) does not prevent a court from initiating proceedings under Section 340 CrPC for forgery.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1304-gurkirpal-singh-chawla-d-ors-v-deepa-duggal-anr-562855",
+"priority": 100,
+"topics": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "The Supreme Court has held that the bar under Section 195(1)(b)(ii) of the Code of Criminal Procedure (CrPC) does not prevent a court from initiating proceedings under Section 340 CrPC for forgery.",
+"Held": "Bench: Justice JB Pardiwala, Justice K Vinod Chandran",
+"Provisions": "Directed the trial court to initiate proceedings under Section 340 CrPC against the purchasers for the alleged use and production of forged documents"
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"landmark": true,
+"boost": 20
+},
+"date": "2026-12-17"
+},
+{
+"id": "1deffbb9178f",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Directors Not Liable For Cheque Dishonour Taking Place After IRP Took Over Company : Supreme Court Quashes S.138 NI Act Case",
+"court": "Supreme Court",
+"case_name": "Sri Ravindra Banthia & Anr. v. M/s Sree Minerals",
+"ratio": "The statutory period for payment expired when the company's management had vested in the Interim Resolution Professional (IRP)…",
+"summary": "The Supreme Court on Monday (December 14) has quashed a cheque bounce case filed against two directors of a company that was already in the Corporate Insolvency Resolution Process (CIRP) when its.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1302-sri-ravindra-banthia-anr-v-ms-sree-minerals-562842",
+"priority": 99,
+"topics": [
+"NI Act s.138"
+],
+"note": {
+"Facts": "The Supreme Court on Monday (December 14) has quashed a cheque bounce case filed against two directors of a company that was already in the Corporate Insolvency Resolution Process (CIRP) when its.",
+"Held": "The statutory period for payment expired when the company's management had vested in the Interim Resolution Professional (IRP)…",
+"Principle": "The statutory period for payment expired when the company's management had vested in the Interim Resolution Professional (IRP)…",
+"Provisions": "Provision: Section 141 of the Negotiable Instruments Act, 1881; Clarified that the offence under Section 138 of NI Act is completed only when the drawer fails to pay within the 15 days allowed after the…"
+},
+"syllabus": {
+"clusters": [
+"Special criminal Acts"
+],
+"acts": [
+"NI Act s.138"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-17"
+},
+{
+"id": "22a30897caa8",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "'What Kind Of Police Is This?' Supreme Court Grills MP Cops Over Medical Records Mismatch In Murder Case",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court today (December 16) warned that it may hand over a murder investigation in Madhya Pradesh to the Central Bureau of Investigation (CBI), including an investigation into the role of police officers, after finding serious discrepancies in medical records relied upon by the prosecution.",
+"url": "https://www.livelaw.in/top-stories/what-kind-of-police-is-this-supreme-court-grills-mp-cops-over-medical-records-mismatch-in-murder-case-562892",
+"priority": 98,
+"topics": [
+"BNS / IPC"
+],
+"note": {
+"Facts": "In a Madhya Pradesh murder case, the medico-legal report (MLR) relied upon by the prosecution was later found to be a medical record from a different year and not belonging to the injured complainant, despite the complainant repeatedly asserting this over four months in trial-court testimony.",
+"Issue": "Whether the investigating officer and senior police supervisors can be held liable for the inclusion of a spurious medical document, and whether the investigation should be transferred to the CBI.",
+"Held": "The Supreme Court held that the supervising police officers failed to detect and rectify the discrepancy, rejected the claim of an “inadvertent mistake,” and warned that the investigation may be handed over to the CBI, with senior officers potentially liable.",
+"Principle": "Supervisory police officers must exercise effective control over investigating officers and ensure the accuracy of evidence; gross negligence or dereliction of duty in handling crucial forensic documents can justify transfer of the investigation to the CBI and disciplinary action against the officers.",
+"Provisions": "not stated."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-17"
+},
+{
+"id": "f252c4e5822a",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "S.138 NI Act | Prosecution Of Premature Complaint Won't Save Limitation For Fresh Complaint : Supreme Court",
+"court": "Supreme Court",
+"case_name": "Ghulam Nabi Kaboo v. Sheikh Abdul Rehman",
+"ratio": null,
+"summary": "The Supreme Court has recently set aside an order allowing a complainant to file a fresh complaint for cheques dishonoured in 2019, holding that limitation for the fresh complaint began when the first, premature complaint was dismissed, and that the complainant could not save it by pursuing futile litigation.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1305-ghulam-nabi-kaboo-v-sheikh-abdul-rehman-562864",
+"priority": 95,
+"topics": [
+"Limitation / Registration",
+"NI Act s.138"
+],
+"note": {
+"Facts": "The Supreme Court has recently set aside an order allowing a complainant to file a fresh complaint for cheques dishonoured in 2019, holding that limitation for the fresh complaint began when the first, premature complaint was dismissed, and that the complainant could not save it by pursuing futile litigation.",
+"Held": "Bench: Justice JB Pardiwala, Justice K Vinod Chandran",
+"Provisions": "Provision: Section 138 of the Negotiable Instruments Act, 1881"
+},
+"syllabus": {
+"clusters": [
+"Property",
+"Special criminal Acts"
+],
+"acts": [
+"Limitation / Registration",
+"NI Act s.138"
+],
+"landmark": false,
+"boost": 9
+},
+"date": "2026-12-17"
+},
+{
+"id": "8a533acc2e3a",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Stays Kerala HC Order Allowing Setting Up Of Kiosks At Kochi's Queen's Walkway",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": "The Goshree Islands Development Authority (GIDA) is entitled to set up commercial kiosks at the Queen's Walkway in Kochi",
+"summary": "The Supreme Court recently stayed the Kerala High Court's order, which held that the Goshree Islands Development Authority (GIDA) is entitled to set up commercial kiosks at the Queen's Walkway in Kochi.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-stays-kerala-hc-order-allowing-setting-up-of-kiosks-at-kochis-queens-walkway-562880",
+"priority": 94,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "Tritvam Apartment Owners Association challenged GIDA’s plan to set up 20 commercial kiosks on the Queen’s Walkway, alleging obstruction of pedestrians, change of residential character, and safety risks; the Kerala High Court had stayed a single-judge order that barred the kiosks.",
+"Issue": "Whether GIDA has the authority to construct commercial kiosks on the Queen’s Walkway and whether such construction infringes the fundamental right of pedestrians to an unobstructed walkway.",
+"Held": "The Supreme Court stayed the Kerala High Court’s order allowing the kiosks, issuing notice to GIDA and the successful tenderer.",
+"Principle": "A development authority, even though a “State” under Article 12, must not encroach upon the fundamental right of pedestrians to an obstruction-free walkway; the court may stay lower-court orders pending determination of the authority’s statutory jurisdiction and rights over the land.",
+"Provisions": "Article 12 of the Constitution of India; extant Town and Country Planning Act (as referenced by the High Court).",
+"Exam angle": "Questions may test the interplay between the Town and Country Planning Act and Article 12 (state liability) – e.g., “Discuss how a development authority’s statutory powers are limited by fundamental rights of pedestrians under Article 12.”"
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-17"
+},
+{
+"id": "c75d5fbe6b83",
+"source": "sccblog",
+"category": "supreme-court",
+"title": "Can specialised investigative agencies’ officers file chargesheet under Section 173(2) CrPC? Supreme Court examines",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Supreme Court: In a batch of criminal appeals and a writ petition concerning the filing of final reports under Section 173(2) CrPC by specialised investigative agencies, the Division Bench of Vikram Nath and Sandeep Mehta* , JJ., held that a report filed by an officer other than the officer-in-charge of the jurisdictional police station or.",
+"url": "https://www.scconline.com/blog/post/2026/12/16/chargesheet-by-cid-ccb-sit-officers-section-173-2-crpc-section-465/",
+"priority": 93,
+"topics": [
+"BNSS / CrPC",
+"Constitution"
+],
+"note": {
+"Facts": "Specialized agencies (CID, CCB, SIT) submitted final reports under Section 173(2) CrPC in Karnataka cases, though the officers were neither officers-in-charge of the jurisdictional police stations nor appointed under Section 36 CrPC.",
+"Issue": "Whether a final report filed by such an officer invalidates the proceedings or is merely a curable procedural defect.",
+"Held": "The defect does not invalidate the proceedings; it is a procedural irregularity curable under Section 465 CrPC, provided there is no prejudice or failure of justice.",
+"Principle": "A final report under Section 173(2) CrPC may be forwarded by a superior officer appointed under Section 36 CrPC, but if the officer is not so appointed, the defect is merely procedural and does not vitiate cognizance unless it causes miscarriage of justice, and can be remedied under Section 465 CrPC.",
+"Provisions": "Sections 2(o), 2(s), 36, 172, 173(2), 190(1)(b), 462, 465, 397, 401 CrPC; H.N. Rishbud v. State of Delhi (precedent).",
+"Exam angle": "Criminal Procedure Code – test the validity of a Section 173(2) report when filed by non-officer-in-charge; focus on Section 36 (appointment of superior officer) and remedial scope of Section 465 (procedural irregularities)."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Personal, local and constitutional"
+],
+"acts": [
+"BNSS / CrPC",
+"Constitution"
+],
+"landmark": false,
+"boost": 13
+},
+"date": "2026-12-17"
+},
+{
+"id": "d9ccbab11e4b",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Take Steps To Simplify eKYC Process For Visually Challenged Persons : Supreme Court Tells Centre",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court today remarked that the authorities must take a humane approach in making the digital Know-Your-Customer (KYC) norms accessible to visually impaired persons to facilitate banking.",
+"url": "https://www.livelaw.in/top-stories/take-steps-to-simplify-ekyc-process-for-visually-challenged-persons-supreme-court-tells-centre-562878",
+"priority": 91,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "100% blind petitioner Amar Jain complained that e-KYC processes force visually impaired persons to visit banks because there is no accessible digital identification method.",
+"Issue": "Whether the Union must devise a mechanism to make e-KYC (and related digital services such as Aadhaar verification) accessible to visually impaired persons.",
+"Held": "The Supreme Court directed the Union to formulate a simple, accessible e-KYC mechanism for visually impaired persons and to ensure all related websites are usable, with compliance to be reported in January.",
+"Principle": "The right to access digital services, including e-KYC, is part of the right to life and personal liberty under Article 21; therefore, the State must adopt humane, disability-friendly procedures.",
+"Provisions": "Article 21 of the Constitution; directions to RBI, IRDAI, SEBI (and earlier to TRAI) to frame rules for accessible digital KYC; affidavit to be filed in OCR format.",
+"Exam angle": "Questions may test the applicability of Article 21 to digital services under the Rights of Persons with Disabilities Act, asking to frame the “accessibility” requirement as an ingredient of the right to life or to outline the duty of regulators (RBI, SEBI, IRDAI) to issue disability-sensitive KYC rules."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-17"
+},
+{
+"id": "ea73706abc11",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "'How To Deal With Sexual Assault By Man On Man?': Supreme Court Asks Centre On Plea For Gender-Neutral Rape Law",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court on Wednesday (December 16) questioned the Union Government on how sexual assaults committed by one man against another would be dealt with under the Bharatiya Nyaya Sanhita (BNS), observing that the new penal law does not appear to adequately address such situations.",
+"url": "https://www.livelaw.in/top-stories/how-to-deal-with-sexual-assault-by-man-on-man-supreme-court-asks-centre-on-plea-for-gender-neutral-rape-law-562836",
+"priority": 90,
+"topics": [
+"BNS / IPC"
+],
+"note": {
+"Facts": "A writ petition challenged Section 63 of the Bharatiya Nyaya Sanhita (BNS) for defining rape only as a man-to-woman offence, arguing that it does not cover sexual assault of a man by another man.",
+"Issue": "Whether the BNS, as presently worded, can be interpreted to criminalise sexual assault committed by one man against another man, or whether a gender-neutral amendment is required.",
+"Held": "The Supreme Court questioned the Union Government on the matter, observing that the present language appears inadequate and that a clear, gender-neutral provision is needed, leaving the final amendment to Parliament.",
+"Principle": "When statutory language expressly limits the victim to a woman, courts may interpret “person” expansively, but such interpretation is uncertain; a definitive, gender-neutral law is preferable to ensure uniform application.",
+"Provisions": "Section 63 BNS (definition of rape), Chapter V BNS (subsequent rape provisions), reference to the deletion of IPC Section 377, Navtej Singh Johar v. Union of India (reading down of 377).",
+"Exam angle": "Bharatiya Nyaya Sanhita – gender-neutral rape law; could be asked on the need for legislative amendment versus judicial interpretation, focusing on Section 63 and the principle of statutory construction for sexual offences."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-17"
+},
+{
+"id": "1269c5374780",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Refuses To Stay Azam Khan's Conviction In Dual PAN Card Case",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "A bench of Justice MM Sundresh and Justice PB Varale dismissed Azam Khan's plea seeking a stay on his conviction and challenging the Allahabad High Court's order suspending his sentence but refusing to stay his conviction.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-stay-azam-khans-conviction-in-dual-pan-card-case-562838",
+"priority": 90,
+"topics": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "Former UP Minister Azam Khan and his son Abdullah were convicted for forging a PAN card to meet the age requirement for the 2017 Assembly elections; the Supreme Court was asked to stay the conviction.",
+"Issue": "Whether the Supreme Court should grant a stay of conviction pending revision of the criminal case.",
+"Held": "The Supreme Court refused to stay the conviction but directed the Allahabad High Court to hear the revision promptly, aiming for a decision by the third week of January.",
+"Principle": "A stay of conviction is not automatic; the Court may decline a stay while directing speedy disposal of the pending revision.",
+"Provisions": "Sections 120B, 420, 467, 468, 471 IPC; Supreme Court order; Allahabad High Court order (October 29 2026).",
+"Exam angle": "Criminal Procedure (CrPC) – stay of conviction and revision petitions; could be asked as “whether a conviction can be stayed pending appeal/revision” and the factors the Court may consider."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-17"
+},
+{
+"id": "f0785dddc1ef",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Hotels Must Obtain Separate Copyright Licence To Play Music In Guest Rooms Through TVs : Supreme Court",
+"court": "Supreme Court",
+"case_name": "Hotel Appolo & Tours Private Limited v. Indian Performing Right Society Limited",
+"ratio": null,
+"summary": "The Supreme Court today (December 16) refused to interfere with a Calcutta High Court order by which it granted the Indian Performing Right Society Limited (IPRS) an interim injunction against a hotel restraining it from playing songs from IPRS's repertoire through the TV in its guest rooms. The refusal was made holding that neither the hotel nor its cable operator had a licence from IPRS, and that the broadcaster's licence did not help the hotel because it expressly excluded communication to the public at hotels.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1306-hotel-appolo-tours-private-limited-v-the-indian-performing-right-society-limited-562870",
+"priority": 88,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-17"
+},
+{
+"id": "97e10ddf7381",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "SCAORA Urges CJI To Consider More Advocates For Senior Designation, Seeks Weightage For 25-Year AORs & Women",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court Advocates-on-Record Association (SCAORA) has written to Chief Justice of India Surya Kant seeking a wider and more inclusive approach to the designation of Senior Advocates.",
+"url": "https://www.livelaw.in/top-stories/scaora-urges-cji-to-consider-more-advocates-for-senior-designation-seeks-weightage-for-25-year-aors-women-562839",
+"priority": 68,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-17"
+},
+{
+"id": "85949f26e917",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Maharashtra Local Body Elections | Supreme Court Extends Deadline Till April 30, 2027",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "A bench comprising Chief Justice of India Surya Kant, Justice Joymalya Bagchi and Justice V Mohana passed the order while considering an application filed by the Maharashtra Government seeking more time to conduct the pending elections. The State had sought an extension until June 2027, citing administrative constraints arising from multiple ongoing exercises.",
+"url": "https://www.livelaw.in/top-stories/maharashtra-local-body-elections-supreme-court-extends-deadline-till-april-30-2027-562852",
+"priority": 68,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-17"
+},
+{
+"id": "8e5df0248037",
+"source": "sccblog",
+"category": "legislation",
+"title": "Foreign law degree holders take note: BCI announces 25th Qualifying Examination from 18 January 2027; applications close on 5 January",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Bar Council of India (BCI) has announced the schedule and application deadlines for the 25th Qualifying Examination for Indian Nationals Holding Foreign Law Degrees, to be conducted from 18 to 23 January 2027 at its premises in New Delhi. The notification also specifies the examination timetable, permitted study materials, minimum passing marks and requirements.",
+"url": "https://www.scconline.com/blog/post/2026/12/16/bci-foreign-law-degree-qualifying-examination-2027/",
+"priority": 64,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-17"
+},
+{
+"id": "e3305762d22f",
+"source": "livelaw",
+"category": "high-court",
+"title": "LiveLaw Andhra Pradesh High Court Weekly Round-Up: December 7 - December 13, 2026",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Citation: 2026 LiveLaw (AP) 301– 2026 LiveLaw (AP) 308Nominal IndexB. Lokanadha Reddy v. State of Andhra Pradesh and Others, 2026 LiveLaw (AP) 301Union of India & Others v.",
+"url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/andhra-pradesh-high-court-weekly-roundup-562579",
+"priority": 58,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-17"
+},
+{
+"id": "071ec37f2102",
+"source": "sccblog",
+"category": "judiciary",
+"title": "S&R Associates advises selling shareholders on ₹9.75 billion IPO and pre-IPO secondary sale of Milestone Gears Limited",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.scconline.com/blog/post/2026/12/16/sr-associates-advises-selling-shareholders-milestone-gears-ipo/",
+"priority": 51,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-17"
+},
+{
+"id": "276b7b6aa0b5",
+"source": "sccblog",
+"category": "judiciary",
+"title": "Shardul Amarchand Mangaldas & Co advises Motilal Oswal, Jefferies and J.P. Morgan on ₹6,000 crore Qualified Institutions Placement by AU Small Finance Bank Ltd.",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.scconline.com/blog/post/2026/12/16/shardul-amarchand-mangaldas-advises-on-au-small-finance-bank-6000-crore-qip/",
+"priority": 47,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-17"
+},
+{
+"id": "558133de09fe",
+"source": "thehindu",
+"category": "national",
+"title": "Supreme Court asks ECI to examine if new ID cards endanger welfare benefits of re-enrolled voters in Delhi",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "SC asks ECI to verify if Delhi voters’ new EPICs affect welfare benefits and voter history amid extended revision deadlines.",
+"url": "https://www.thehindu.com/news/national/supreme-court-asks-eci-to-examine-if-new-id-cards-endanger-welfare-benefits-of-re-enrolled-voters-in-delhi/article71823898.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "828fc859022b",
+"source": "thehindu",
+"category": "national",
+"title": "LDF steps up criticism against Keralam govt. over alleged lapses in handling Cheranalloor accident case",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "CPI(M) leader P. Rajeeve accuses the government of adopting double standards by claiming to stand with the victim’s family while allegedly aiding the interests of the accused; CPI leader Binoy Viswam demands the removal of the State’s standing counsel in the Supreme Court for downplaying the gravity of the case.",
+"url": "https://www.thehindu.com/news/national/kerala/ldf-steps-up-criticism-against-keralam-govt-over-alleged-lapses-in-handling-cheranalloor-accident-case/article71822667.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "4c3d51ec0bf1",
+"source": "thehindu",
+"category": "national",
+"title": "Expulsion of 2 inductees within 24 hours exposes discord in Haryana BJP",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Showing the door to leaders welcomed by the CM raises questions over who calls the shots in the party unit; State BJP president constitutes two panels in a bid to streamline the induction process.",
+"url": "https://www.thehindu.com/news/national/haryana/expulsion-of-2-inductees-within-24-hours-exposes-discord-in-haryana-bjp/article71823480.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "ce820b048ffc",
+"source": "thehindu",
+"category": "national",
+"title": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Deal will cover about two billion people and a quarter of global GDP; India joins €93.5 billion Horizon Europe programme; PM Modi says India and Europe working to bring world together.",
+"url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "ce672ae4d6b5",
+"source": "thehindu",
+"category": "national",
+"title": "Ahead of Chandigarh municipal election, Manish Tewari pledges ₹1 crore per underdeveloped ward",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Congress MP Manish Tewari pledges ₹1 crore per underdeveloped ward via MPLADS, unveils a development roadmap and a 2.5-year report card for Chandigarh.",
+"url": "https://www.thehindu.com/news/national/haryana/ahead-of-chandigarh-municipal-election-manish-tewari-pledges-1-crore-per-underdeveloped-ward/article71822208.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "aa19644e47ff",
+"source": "thehindu",
+"category": "national",
+"title": "Tamil Nadu played a crucial role in delimitation issue: J.P. Nadda",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Tamil Nadu’s pivotal role in delimitation and women’s representation highlighted by J.P. Nadda; Congress opposition criticized.",
+"url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-played-a-crucial-role-in-delimitation-issue-jp-nadda/article71824273.ece/",
+"priority": 71,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "c1cbbcd17be7",
+"source": "thehindu",
+"category": "international",
+"title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean-Eric Paquet.",
+"url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece/",
+"priority": 69,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "e7e507a5a061",
+"source": "thehindu",
+"category": "economy",
+"title": "Sensex tanks 923 points; Nifty falls to 25,666 as IT, banking stocks drag",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Sensex plunged 922.59 points and the Nifty fell to 25,666.70 as IT and banking stocks declined amid weak global cues and trade deal uncertainty.",
+"url": "https://www.thehindu.com/business/sensex-tanks-923-points-nifty-falls-to-25666-as-it-banking-stocks-drag/article71822295.ece/",
+"priority": 69,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "dc77a2a53c64",
+"source": "thehindu",
+"category": "international",
+"title": "Four U.S. states sue American, Chinese AI giants, demand independent safety oversight",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Four U.S. states sue AI giants for independent safety oversight, seeking court injunctions to curb high-risk AI development.",
+"url": "https://www.thehindu.com/news/international/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/article71823432.ece/",
+"priority": 67,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "f0618554e168",
+"source": "thehindu",
+"category": "international",
+"title": "U.K. plans to charge every household to fund BBC",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "UK to fund the BBC via universal home levy, cutting the license fee by 20% to 150 pounds while coverage details to follow.",
+"url": "https://www.thehindu.com/news/international/uk-plans-to-charge-every-household-to-fund-bbc/article71822005.ece/",
+"priority": 65,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "ede46139411d",
+"source": "thehindu",
+"category": "editorial",
+"title": "Collective failure: on the Donald Trump-hosted G-20 summit",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The United States turned the multilateral G-20 summit in Miami into a show of unilateral and brute force.",
+"url": "https://www.thehindu.com/opinion/editorial/collective-failure-on-the-donald-trump-hosted-g-20-summit/article71823383.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+},
+{
+"id": "3ba41006bfff",
+"source": "thehindu",
+"category": "editorial",
+"title": "Bad blood: on Chhattisgarh’s Adivasi protests",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Chhattisgarh must address the long-pending rehabilitation of displaced Adivasis.",
+"url": "https://www.thehindu.com/opinion/editorial/bad-blood-on-chhattisgarhs-adivasi-protests/article71823242.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-17"
+}
+]

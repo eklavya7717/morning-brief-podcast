@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 15:13:41 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:29:14 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Thursday 17 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-17/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Thursday, 17 December 2026. In this edition: Stricter The Law, Stricter The Requirement To Adhere To Procedure : Supreme Court; Section 195(1)(b)(ii) CrPC Doesn't Bar Section 340 Proceedings For Forgery Committed Before Production In Court: Supreme Court; Directors Not Liable For Cheque Dishonour Taking Place After IRP Took Over Company : Supreme Court Quashes S.138 NI Act Case; 'What Kind Of Police Is This?' Supreme Court Grills MP Cops Over Medical Records Mismatch In Murder Case; S.138 NI Act | Prosecution Of Premature Complaint Won't Save Limitation For Fresh Complaint : Supreme Court; Supreme Court Stays Kerala HC Order Allowing Setting Up Of Kiosks At Kochi's Queen's Walkway; and 23 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Thursday 17 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Thursday, 17 December 2026. In this edition: Stricter The Law, Stricter The Requirement To Adhere To Procedure : Supreme Court; Section 195(1)(b)(ii) CrPC Doesn't Bar Section 340 Proceedings For Forgery Committed Before Production In Court: Supreme Court; Directors Not Liable For Cheque Dishonour Taking Place After IRP Took Over Company : Supreme Court Quashes S.138 NI Act Case; 'What Kind Of Police Is This?' Supreme Court Grills MP Cops Over Medical Records Mismatch In Murder Case; S.138 NI Act | Prosecution Of Premature Complaint Won't Save Limitation For Fresh Complaint : Supreme Court; Supreme Court Stays Kerala HC Order Allowing Setting Up Of Kiosks At Kochi's Queen's Walkway; and 23 more stories.</itunes:summary>
+      <itunes:duration>39:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-17/brief.mp3" length="18731690" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Wednesday 16 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-16/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>43:04</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-04/brief.mp3" length="20674071" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Wednesday 02 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-02/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Wednesday, 02 December 2026. In this edition: Medical Examination &amp; DNA Profiling Of Accused Significant In Sexual Assault Cases: Supreme Court Alters Rape Conviction To Rape Attempt; FIR Can't Be Quashed Merely Because Investigation Was Carried Out By Unauthorised Police Officer : Supreme Court; FIR Registration Not Pre-Condition For SFIO Probe: Supreme Court; 'Foreigner Also Entitled To Fundamental Right To Travel Abroad' : Supreme Court Relaxes Bail Condition Of Singapore Accused; Constitutional Democracy Can Be Weakened Gradually By Measures That Appear Lawful But Erode Institutions : Justice Vikram Nath; Supreme Court Refuses To Interfere With Rajasthan HC Bar Association Elections; Lauds Proposal To Link Voter Eligibility To Court Appearances; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Wednesday 02 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Wednesday, 02 December 2026. In this edition: Medical Examination &amp; DNA Profiling Of Accused Significant In Sexual Assault Cases: Supreme Court Alters Rape Conviction To Rape Attempt; FIR Can't Be Quashed Merely Because Investigation Was Carried Out By Unauthorised Police Officer : Supreme Court; FIR Registration Not Pre-Condition For SFIO Probe: Supreme Court; 'Foreigner Also Entitled To Fundamental Right To Travel Abroad' : Supreme Court Relaxes Bail Condition Of Singapore Accused; Constitutional Democracy Can Be Weakened Gradually By Measures That Appear Lawful But Erode Institutions : Justice Vikram Nath; Supreme Court Refuses To Interfere With Rajasthan HC Bar Association Elections; Lauds Proposal To Link Voter Eligibility To Court Appearances; and 28 more stories.</itunes:summary>
-      <itunes:duration>37:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-02/brief.mp3" length="18043994" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
