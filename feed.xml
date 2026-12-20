@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 06:04:56 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:34:34 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Sunday 20 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-20/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Sunday, 20 December 2026. In this edition: S. 125 CrPC | Married Woman In Relationship With Married Man Not Entitled To Maintenance As 'Wife': Supreme Court; Non-Disclosure Of Income By Husband Invites Adverse Inference In Maintenance Proceedings : Supreme Court; Transgender Amendment Act, 2026: Feminist Groups Move Supreme Court Challenging Removal Of Right To Self-Perceived Gender Identity; “Seen Cases In Delhi Where Accident-Causing Cars Became Buses &amp; Trucks Overnight Due To Police Manipulation”: Justice Manmohan; Delhi High Court Holds Wife Guilty Of Contempt For Not Returning ₹10 Lakh After Backing Out Of Mutual Divorce Settlement; Length Of Service And Continued Discharge Of Duties Can't Cure Fundamental Illegality In Selection: Allahabad High Court; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Sunday 20 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Sunday, 20 December 2026. In this edition: S. 125 CrPC | Married Woman In Relationship With Married Man Not Entitled To Maintenance As 'Wife': Supreme Court; Non-Disclosure Of Income By Husband Invites Adverse Inference In Maintenance Proceedings : Supreme Court; Transgender Amendment Act, 2026: Feminist Groups Move Supreme Court Challenging Removal Of Right To Self-Perceived Gender Identity; “Seen Cases In Delhi Where Accident-Causing Cars Became Buses &amp; Trucks Overnight Due To Police Manipulation”: Justice Manmohan; Delhi High Court Holds Wife Guilty Of Contempt For Not Returning ₹10 Lakh After Backing Out Of Mutual Divorce Settlement; Length Of Service And Continued Discharge Of Duties Can't Cure Fundamental Illegality In Selection: Allahabad High Court; and 28 more stories.</itunes:summary>
+      <itunes:duration>53:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-20/brief.mp3" length="25596227" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Saturday 19 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-19/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>28:05</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-07/brief.mp3" length="13477468" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Sunday 06 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-06/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Sunday, 06 December 2026. In this edition: Rajasthan High Court Full Bench Rejects 2016 Reference By Division Bench Citing Absence Of Specific Question Of Law; Supreme Court Refuses To Reopen SIT Clean Chit To Vantara, Refers Wildlife Import Law Question To Larger Bench; Karanartham Viramah Foundation v Union of India &amp; Ors; Supreme Court Dismisses Plea Against Award Of Dharavi Redevelopment Project To Adani GroupModification Of Tender Conditions Can't Be Presumed To Be Malicious Per Se : Supreme Court; Absolute Immunity From Eviction Can't Be Read Into Statute; Perpetual Occupancy Must Be Expressly Granted In Lease Deed : Supreme Court; Supreme Court Rejects Claim Of Company In Liquidation For Perpetual Lease Rights Through Unregistered Assignment Deed; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Sunday 06 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Sunday, 06 December 2026. In this edition: Rajasthan High Court Full Bench Rejects 2016 Reference By Division Bench Citing Absence Of Specific Question Of Law; Supreme Court Refuses To Reopen SIT Clean Chit To Vantara, Refers Wildlife Import Law Question To Larger Bench; Karanartham Viramah Foundation v Union of India &amp; Ors; Supreme Court Dismisses Plea Against Award Of Dharavi Redevelopment Project To Adani GroupModification Of Tender Conditions Can't Be Presumed To Be Malicious Per Se : Supreme Court; Absolute Immunity From Eviction Can't Be Read Into Statute; Perpetual Occupancy Must Be Expressly Granted In Lease Deed : Supreme Court; Supreme Court Rejects Claim Of Company In Liquidation For Perpetual Lease Rights Through Unregistered Assignment Deed; and 28 more stories.</itunes:summary>
-      <itunes:duration>50:23</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-06/brief.mp3" length="24183734" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
