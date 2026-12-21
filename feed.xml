@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 05:34:34 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:01:34 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Monday 21 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-21/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Monday, 21 December 2026. In this edition: Sealed paradox - Supreme Court Observer; IBC | Company Cannot Relocate Registered Office While Appeal Against Resolution Plan Is Pending: Supreme Court; MPSLSA Conducts 40-Hour Mediation Training Programme For Advocates In Jabalpur And Indore; 2026 SCC Vol. 9 Part 4: Supreme Court rulings on cooperative banks, consumer protection, foreign decrees, and more; Bus hit scooter from behind on narrow road: SC holds driver 100 per cent negligent, overtaking alone is not contributory negligence; LiveLaw Gauhati High Court Monthly Digest: November 2026; and 23 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Monday 21 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Monday, 21 December 2026. In this edition: Sealed paradox - Supreme Court Observer; IBC | Company Cannot Relocate Registered Office While Appeal Against Resolution Plan Is Pending: Supreme Court; MPSLSA Conducts 40-Hour Mediation Training Programme For Advocates In Jabalpur And Indore; 2026 SCC Vol. 9 Part 4: Supreme Court rulings on cooperative banks, consumer protection, foreign decrees, and more; Bus hit scooter from behind on narrow road: SC holds driver 100 per cent negligent, overtaking alone is not contributory negligence; LiveLaw Gauhati High Court Monthly Digest: November 2026; and 23 more stories.</itunes:summary>
+      <itunes:duration>31:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-21/brief.mp3" length="14958910" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Sunday 20 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-20/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>36:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-08/brief.mp3" length="17361254" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Monday 07 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-07/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Monday, 07 December 2026. In this edition: 2026 SCC Vol. 9 Part 3: Rehabilitative justice, air pollution, income tax, POCSO, and more; Blink of an eye - Supreme Court Observer; RBI raises repo rate by 50 bps to 6%; retains calibrated tightening stance; LiveLaw Calcutta High Court Monthly Digest: November 2026; Christian Cross On Government Land Is Encroachment, Authorities Not Taking Action Out Of Fear Of Offending Minority: Madras High Court; Telangana High Court Asks MLC To Approach Supreme Court To Bring Council Members Under MP/MLA Special Courts; and 19 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Monday 07 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Monday, 07 December 2026. In this edition: 2026 SCC Vol. 9 Part 3: Rehabilitative justice, air pollution, income tax, POCSO, and more; Blink of an eye - Supreme Court Observer; RBI raises repo rate by 50 bps to 6%; retains calibrated tightening stance; LiveLaw Calcutta High Court Monthly Digest: November 2026; Christian Cross On Government Land Is Encroachment, Authorities Not Taking Action Out Of Fear Of Offending Minority: Madras High Court; Telangana High Court Asks MLC To Approach Supreme Court To Bring Council Members Under MP/MLA Special Courts; and 19 more stories.</itunes:summary>
-      <itunes:duration>28:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-07/brief.mp3" length="13477468" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
