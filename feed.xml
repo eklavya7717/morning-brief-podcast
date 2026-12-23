@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 08:24:43 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:55:20 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Wednesday 23 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-23/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Wednesday, 23 December 2026. In this edition: Exceeding Right Of Private Defence By One Accused Doesn't Make Others Vicariously Liable For Unlawful Assembly: Supreme Court; Railway Service Rules | Under Sixth Pay Commission, 1.86 Multiplier Applies To Existing Basic Pay, Not Revised Pay Scale : Supreme Court; 'Expression Of Protest': Kerala High Court Quashes Case Against Rahul Easwar Over Remarks Opposing Women's Entry Into Sabarimala; Chemist Can't Be Booked For Cheating Without Allegation Of Knowingly Selling Spurious Medicine: P&amp;H High Court; Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing Employments; Bombay HC quashes CIDCO’s cancellation of plot allotments; directs execution of 60-years lease deed; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Wednesday 23 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Wednesday, 23 December 2026. In this edition: Exceeding Right Of Private Defence By One Accused Doesn't Make Others Vicariously Liable For Unlawful Assembly: Supreme Court; Railway Service Rules | Under Sixth Pay Commission, 1.86 Multiplier Applies To Existing Basic Pay, Not Revised Pay Scale : Supreme Court; 'Expression Of Protest': Kerala High Court Quashes Case Against Rahul Easwar Over Remarks Opposing Women's Entry Into Sabarimala; Chemist Can't Be Booked For Cheating Without Allegation Of Knowingly Selling Spurious Medicine: P&amp;H High Court; Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing Employments; Bombay HC quashes CIDCO’s cancellation of plot allotments; directs execution of 60-years lease deed; and 28 more stories.</itunes:summary>
+      <itunes:duration>21:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-23/brief.mp3" length="10354895" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Tuesday 22 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-22/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>41:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-10/brief.mp3" length="19857724" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Wednesday 09 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-09/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Wednesday, 09 December 2026. In this edition: EWS Reservation Must Be Carved Out From 50% General Category, Not From Classes Covered By SC/ST/OBC Quota: Supreme Court; Accused Who Otherwise Deserves Bail Can't Be Denied It For Non-Disclosure Of Criminal Antecedents : Supreme Court; Supreme Court Quashes Gang-Rape Case Against Husband And 5 Others; Wife Says FIR Was Filed By Uncle Opposing Their Marriage; Order XLVII Rule 8 CPC | How To Pass Composite Order Of Granting Review &amp; Rehearing Case? Supreme Court Explains; DNA Evidence Alone Cannot Sustain Conviction Without Corroboration, Supreme Court Acquits Man In Child Rape-Murder Case; Akram &amp; Ors v State of Haryana &amp; Ors; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Wednesday 09 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Wednesday, 09 December 2026. In this edition: EWS Reservation Must Be Carved Out From 50% General Category, Not From Classes Covered By SC/ST/OBC Quota: Supreme Court; Accused Who Otherwise Deserves Bail Can't Be Denied It For Non-Disclosure Of Criminal Antecedents : Supreme Court; Supreme Court Quashes Gang-Rape Case Against Husband And 5 Others; Wife Says FIR Was Filed By Uncle Opposing Their Marriage; Order XLVII Rule 8 CPC | How To Pass Composite Order Of Granting Review &amp; Rehearing Case? Supreme Court Explains; DNA Evidence Alone Cannot Sustain Conviction Without Corroboration, Supreme Court Acquits Man In Child Rape-Murder Case; Akram &amp; Ors v State of Haryana &amp; Ors; and 28 more stories.</itunes:summary>
-      <itunes:duration>35:02</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-09/brief.mp3" length="16817850" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
