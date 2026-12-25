@@ -1,0 +1,820 @@
+[
+{
+"id": "d61d0d74febf",
+"source": "scobserver",
+"category": "supreme-court",
+"title": "SCO Review 2026: Constitution Bench Decisions - Supreme Court Observer",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.scobserver.in/journal/sco-review-2026-constitution-bench-decisions/",
+"priority": 100,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "The Tamil Nadu Assembly passed a resolution ordering the arrest of editorial staff of *The Hindu* after an editorial criticised the Chief Minister; the resolution was withdrawn in 2004.",
+"Held": "The seven-judge Bench declared the reference infructuous because the resolution had been withdrawn, and therefore dismissed the petition without deciding the substantive conflict.",
+"Principle": "When a legislative resolution is withdrawn, a pending reference on the interplay of Articles 194, 19(1)(a) and 21 becomes infructuous; the substantive question on the limits of legislative privilege versus press freedom remains for adjudication on the merits.",
+"Provisions": "Articles 194(3), 19(1)(a), 21 of the Constitution (as cited in the source).",
+"Exam angle": "Test-level question on the Constitution – analyse the conflict between legislative privilege (Art 194) and fundamental rights (Arts 19(1)(a) & 21); discuss how the Court’s declaration of infructuity affects the adjudication of such conflicts."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": true,
+"boost": 16
+},
+"date": "2026-12-25"
+},
+{
+"id": "4c9a52e199b4",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Allows Woman With 7 Year Experience As Trademark Examiner To Be District Judge, Invokes Article 142 Powers",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "A bench comprising Justice MM Sundresh and Justice Vijay Bishnoi considered that the woman has a stellar academic career, which is reflected in the fact that she qualified for UPSC but chose to become a judicial officer, and her belief was bona fide that her services rendered will have to be reckoned while calculating the 7 years of continuous practice. Her belief was also supported by the Bar Council of Delhi.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-allows-woman-with-7-year-experience-as-trademark-examiner-to-be-district-judge-invokes-article-142-powers-563902",
+"priority": 99,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "Bindu, a SC-woman and former Examiner of Trademarks, applied for entry-level District Judge under the 2022 Delhi Higher Judicial Service (DHJS) direct recruitment quota. She satisfied the written, oral and interview stages but was rejected because her trademark-examiner service was not counted towards the 7-year continuous practice required by Rule 9(2) of the Delhi Higher Judicial Services Rules, 1970. After the Delhi High Court dismissed her writ (relying on *Dheeraj Mor*), she appealed to the Supreme Court.",
+"Issue": "Whether the Supreme Court can, invoking Article 142, direct the appointment of a candidate who does not satisfy the statutory 7-year continuous-practice requirement for District Judge under Rule 9(2).",
+"Held": "The Supreme Court set aside the High Court’s order and, by exercising its inherent power under Article 142, directed the respondent to appoint Bindu as an entry-level District Judge, subject to no seniority or monetary benefit and mandatory training.",
+"Principle": "While the statutory qualification of 7 years continuous practice under Rule 9(2) remains mandatory, the Court may, under Article 142, issue a bespoke direction for appointment in a specific case, without creating binding precedent.",
+"Provisions": "Article 142 of the Constitution of India; Rule 9(2) of the Delhi Higher Judicial Services Rules, 1970; *Dheeraj Mor* (overruled by a Constitution Bench in 2025).",
+"Exam angle": "Questions may test the interplay between the Delhi Higher Judicial Service Act/Rules (qualification criteria) and the Supreme Court’s extraordinary jurisdiction under Article 142—e.g., “Discuss how Article 142 can be invoked to override statutory eligibility requirements in judicial appointments.”"
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": true,
+"boost": 16
+},
+"date": "2026-12-25"
+},
+{
+"id": "caeb1afbf2a4",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "PIL Jurisprudence Was Supreme Court's Attempt To Redeem Its Reputation & Moral Authority Lost During Emergency: Justice Nagarathna",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "Justice Nagarathna recalled that Krishna Iyer's jurisprudence was concerned with making Constitutional protections effective in situations of unequal power.",
+"url": "https://www.livelaw.in/top-stories/pil-jurisprudence-was-supreme-courts-attempt-to-redeem-its-reputation-moral-authority-lost-during-emergency-justice-nagarathna-563901",
+"priority": 89,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "The Supreme Court, after its perceived failure during the Emergency (ADM Jabalpur), sought to restore its reputation by expanding public-interest litigation, chiefly through the relaxed standing rules championed by Justices V.R. Krishna Iyer and P.N. Bhagwati.",
+"Issue": "Whether the Court’s liberalisation of locus standi and its expansive interpretation of fundamental rights constitute a valid doctrinal shift in PIL jurisprudence.",
+"Held": "The Court affirmed that the liberalised standing and the “functional” test for “industry” (Bangalore Water Supply (1978)) remain good law, rejecting any need to revisit the triple test.",
+"Principle": "PIL may be invoked by any person or group not directly injured when a public duty is breached; standing is determined by the functional character of the activity rather than its commercial label, and constitutional guarantees must be made effective against unequal power.",
+"Provisions": "Articles 32, 39A, 21, 14, 19, 20(3); Cases ADM Jabalpur, Bangalore Water Supply (1978), Jai Bir Singh, Hoskot (1978), Sunil Batra (1978), Ratlam (1980), Maneka Gandhi (1978), Gobind (1975), KS Puttaswamy (2017), Nandini Satpathy (1978).",
+"Exam angle": "PIL under Article 32 – test of standing and the “functional” test for “industry” (Industrial Disputes Act 1947) – could be asked as a question on the evolution of judicial activism or as an ingredient-based query on when a litigant may file a PIL."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-25"
+},
+{
+"id": "a4125a067000",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Immoral Trafficking Prevention Act | Primacy Must Be Given To Adult Rescued Woman's Choice: Supreme Court Asks NJA To Revise Guidelines",
+"court": "Supreme Court",
+"case_name": "Prajwala v. Union of India",
+"ratio": "The guidelines must remain confined to the threshold inquiry contemplated under paragraphs 362(d)(xii) to 362(d)(xvii) of its judgment…",
+"summary": "The Supreme Court has directed the National Judicial Academy (NJA) to revise its draft guidelines for Magistrates conducting the threshold inquiry under Section 17 of the Immoral Traffic (Prevention) Act, 1956 (ITPA), observing that the proposed protocol goes beyond the scope of the inquiry and does not adequately recognise the primacy of the rescued woman's choice.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1340-prajwala-v-union-of-india-563897",
+"priority": 86,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": true,
+"boost": -2
+},
+"date": "2026-12-25"
+},
+{
+"id": "6b419ffa0f76",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "BINDU V THE HONBLE HIGH COURT OF DELHI",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1342-bindu-v-the-honble-high-court-of-delhi-563903",
+"priority": 86,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-25"
+},
+{
+"id": "38bc4b6f7254",
+"source": "sccblog",
+"category": "high-court",
+"title": "Husband fails to explain wife’s death at matrimonial home: Jharkhand HC upholds murder conviction amid dowry discord",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Jharkhand High Court: The present appeal concerned the conviction of appellant-accused under Sections 302 and 498-A , Penal Code, 1860 (Penal Code) for the death of his wife, Punam Devi, at their matrimonial home. The Division Bench of Pradeep Kumar Srivastava * and Ananda Sen, JJ. considered the medical evidence, prior dowry-related discord and deceased’s.",
+"url": "https://www.scconline.com/blog/post/2026/12/24/jharkhand-hc-upholds-husbands-murder-conviction-dowry-related-death/",
+"priority": 80,
+"topics": [
+"BSA / Evidence",
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "The appellant-husband was convicted for murdering his wife, Punam Devi, at their matrimonial home. Prior to her death there were persistent dowry demands (₹2 lakhs and a motorcycle) and marital discord, culminating in her being ousted from the house. Post-mortem showed fatal head injuries; the prosecution proved the circumstances through circumstantial evidence.",
+"Issue": "Whether the conviction and sentence under Sections 302 and 498-A IPC are liable to be set aside on any error of law, given the appellant’s failure to explain the death.",
+"Held": "The Jharkhand High Court dismissed the appeal, upheld the conviction and life-imprisonment (with concurrent rigorous imprisonment for the dowry-related offence), finding no serious illegality or infirmity in the trial court’s judgment.",
+"Principle": "When the prosecution establishes foundational facts (e.g., residence of the deceased with the accused, homicidal nature of death, prior dowry dispute), the accused must explain circumstances within his knowledge; failure to do so permits an inference of guilt, and Section 106 CrPC does not relieve the prosecution of proving guilt beyond reasonable doubt.",
+"Provisions": "IPC §§ 302, 498-A, 34; CrPC §§ 313, 106; cited cases: *State of M.P. v. Balveer Singh* (2025), *Tulsiram Sahadu Suryawanshi v. State of Maharashtra* (2012), *State of W.B. v. Mir Mohammad Omar* (2000), *Trimukh Maroti Kirkan v. State of Maharashtra* (2006).",
+"Exam angle": "Test the application of Sections 302 and 498-A IPC together with the evidentiary principle under Section 106 CrPC; ask how circumstantial evidence and the accused’s duty to explain facts within his knowledge can sustain a murder conviction in dowry-related cases."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BSA / Evidence",
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-25"
+},
+{
+"id": "67cf2772df05",
+"source": "sccblog",
+"category": "high-court",
+"title": "Final decree can follow Partition Commissioner’s report where division preserves declared shares: Calcutta HC",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Calcutta High Court: The dispute concerned the final division of property, following a preliminary decree declaring the parties’ respective shares. After valuation and survey, the Partition Commissioner proposed 2 allotments. The Single Judge Bench of Ananya Bandyopadhyay, J.",
+"url": "https://www.scconline.com/blog/post/2026/12/24/consent-valuation-and-demarcation-calcutta-hc-concludes-a-long-pending-partition-dispute/",
+"priority": 80,
+"topics": [
+"CPC"
+],
+"note": {
+"Facts": "A partition suit concerning immovable property in Kolkata resulted in a preliminary decree declaring the parties’ respective shares. After valuation and a survey, the Partition Commissioner proposed two separate allotments (Lot A and Lot B) matching those shares, which both parties jointly accepted in an affidavit.",
+"Issue": "Whether the court may confirm the Partition Commissioner’s report and pass a final decree effecting the division into separate parcels when the division preserves the shares declared in the preliminary decree.",
+"Held": "The Calcutta High Court affirmed the Commissioner’s report and passed a final decree granting exclusive possession of Lot A to the plaintiff and Lot B to the defendant, directing that the parcels be held as separate, demarcated parcels.",
+"Principle": "Where a preliminary decree has declared the parties’ shares in immovable property, the court may, under Order 20 Rule 18(2) and Order 26 Rule 14(3) CPC, confirm the Partition Commissioner’s report and pass a final decree effecting a division that preserves those declared shares.",
+"Provisions": "Order 20 Rule 18(2) CPC; Order 26 Rule 14(3) CPC; *Woodland Manufacturer Ltd. v. Sankar Prosad Garga*, IA No. GA/13/2020.",
+"Exam angle": "CPC – Partition proceedings (Order 20 Rule 18(2) & Order 26 Rule 14(3)); could be asked on the steps from preliminary decree to final decree, or on the court’s power to confirm a Commissioner’s report when parties consent."
+},
+"syllabus": {
+"clusters": [
+"Civil procedure"
+],
+"acts": [
+"CPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-25"
+},
+{
+"id": "b5577227c0ae",
+"source": "livelaw",
+"category": "high-court",
+"title": "Civil Dispute No Ground To Quash FIR When Allegations Prima Facie Disclose Cognizable Offence: Allahabad High Court",
+"court": "Allahabad High Court",
+"case_name": "Chattra Pal v. State Of U.P",
+"ratio": "The High Court cannot ordinarily undertake an appreciation of the defence of the accused or for determining the correctness or otherwise of the allegations at…",
+"summary": "A Bench of Justice Shekhar B Saraf and Justice Rajeev Bharti observed that the High Court cannot ordinarily undertake an appreciation of the defence of the accused or for determining the correctness or otherwise of the allegations at a stage when the investigation is still in progress.",
+"url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-civil-dispute-no-ground-quash-fir-cognizable-offence-563951",
+"priority": 80,
+"topics": [
+"BNSS / CrPC",
+"Constitution"
+],
+"note": {
+"Facts": "The petitioner sought quashing of an FIR (registered 13-Nov-2026) under §§ 127(2) & 105 B.N.S. alleging that he and his wife detained the complainant’s son, forced excessive liquor on him and caused his death; the petitioner claimed the matter was a civil dispute over land money.",
+"Issue": "Whether an FIR that, on its face, discloses a cognizable offence can be quashed on the ground that the underlying dispute is civil.",
+"Held": "The writ petition was dismissed; the FIR was not quashed.",
+"Principle": "Where the allegations in an FIR prima facie disclose a cognizable offence, the High Court’s power to quash criminal proceedings is to be exercised sparingly and cannot be invoked merely because the dispute is civil; the court must not pre-empt the investigation.",
+"Provisions": "§§ 127(2), 105 B.N.S.; Supreme Court precedents *State of Haryana v. Bhajan Lal* and *Niharika Infrastructure Pvt. Ltd. v. State of Maharashtra*.",
+"Exam angle": "Criminal Procedure Code (or Bharatiya Nyaya Sanhita) – test the scope of the High Court’s extraordinary jurisdiction to quash FIRs; focus on the “prima facie cognizable offence” test and the limitation on judicial interference during investigation."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Personal, local and constitutional"
+],
+"acts": [
+"BNSS / CrPC",
+"Constitution"
+],
+"landmark": false,
+"boost": 13
+},
+"date": "2026-12-25"
+},
+{
+"id": "74574e2c8685",
+"source": "livelaw",
+"category": "high-court",
+"title": "Karnataka High Court Quashes Cheating FIR Against NoBroker For Revoking Service Contract After Discovering User Was Real-Estate Broker",
+"court": "Karnataka High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Karnataka High Court has quashed a cheating and identity theft case registered against online real estate market place portal NoBroker Technologies Solutions Private Limited, after it revoked a service agreement on discovering that the complainant was himself a real-estate broker and was ineligible to use the online platform.",
+"url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-subsequent-failure-perform-contractual-obligation-constitute-cheating-563960",
+"priority": 80,
+"topics": [
+"BNS / IPC",
+"BNSS / CrPC",
+"Contract / Specific Relief"
+],
+"note": {
+"Facts": "The petitioner, a real-estate broker, registered on NoBroker’s portal and paid a subscription fee; the company later terminated the service agreement upon discovering the petitioner’s ineligibility and refunded the amount.",
+"Issue": "Whether the termination and refund of the service agreement constitute cheating under § 420 IPC or identity-theft/personation offences under §§ 66C, 66D IT Act.",
+"Held": "The Karnataka High Court quashed the FIR, holding that the essential ingredients of cheating and of identity-theft/personation were not established.",
+"Principle": "Cheating under § 420 IPC requires a dishonest intention at the time of the representation; a later failure to perform a contractual obligation, even with a refund, does not satisfy this element, and no allegation of identity theft or personation under §§ 66C, 66D IT Act was made.",
+"Provisions": "IPC § 420; IT Act, 2008 §§ 66C, 66D (no other statutes or cases cited).",
+"Exam angle": "Test on the IPC’s cheating provision and the IT Act’s identity-theft/personation offences – focus on the requirement of dishonest intention at the time of the inducement and the distinction between civil breach and criminal cheating."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Obligations",
+"Special criminal Acts"
+],
+"acts": [
+"BNS / IPC",
+"BNSS / CrPC",
+"Contract / Specific Relief",
+"NDPS / SC-ST / PC / others"
+],
+"landmark": false,
+"boost": 14
+},
+"date": "2026-12-25"
+},
+{
+"id": "f8806f711bf0",
+"source": "livelaw",
+"category": "high-court",
+"title": "Kerala High Court Directs State To Seek ₹50 Lakh From Centre To Help Poor Prisoners Furnish Bail",
+"court": "Kerala High Court",
+"case_name": null,
+"ratio": "Adequate funds must be readily available under the scheme as seeking fresh allocations on a case-by-case basis would defeat its very purpose.",
+"summary": "The Kerala High Court has directed the State Government to seek a lump sum allocation of ₹50 lakh from the Centre under its Support to Poor Prisoners Scheme to help financially disadvantaged.",
+"url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-state-seek-50-lakh-from-support-to-poor-prisoners-scheme-563961",
+"priority": 80,
+"topics": [
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "The Kerala High Court, hearing a suo motu petition under a 2023 Supreme Court order, found that 21 under-trial prisoners were languishing in jail because the Central Nodal Agency lacked sufficient funds under the Support to Poor Prisoners Scheme. The State had sought only a modest additional allocation of ₹6.45 lakh, but the Court noted that ad-hoc requests would defeat the scheme’s purpose.",
+"Issue": "Whether the State Government must obtain a lump-sum allocation from the Centre to ensure prompt financial assistance for poor prisoners seeking bail, rather than seeking fresh funds case-by-case.",
+"Held": "The Court directed the Additional Chief Secretary to obtain a lump-sum sanction of ₹50 lakh from the Centre under the Support to Poor Prisoners Scheme, so that adequate funds are always available for eligible prisoners.",
+"Principle": "When a statutory assistance scheme is intended to provide timely relief, the administering authority must ensure a standing pool of funds rather than requiring repetitive, case-by-case sanctions, lest procedural delays defeat the scheme’s objective.",
+"Provisions": "not stated.",
+"Exam angle": "Could be asked under the Support to Poor Prisoners Scheme (central scheme) and the Supreme Court’s 2023 guidelines on release of under-trial prisoners; focus on the requirement of a lump-sum allocation versus incremental requests."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-25"
+},
+{
+"id": "d00b340c408b",
+"source": "livelaw",
+"category": "high-court",
+"title": "Judges Must Read Judgments In Full Before Relying On Precedents, Editorial Headnotes Only A Research Aid: Allahabad High Court",
+"court": "Allahabad High Court",
+"case_name": "Deceased) and another v. Smt Shyada Begum and 11 others",
+"ratio": "A court cannot rest its decision on propositions taken from the editorial headnotes of reported judgments without examining the judgments themselves",
+"summary": "The Allahabad High Court has held that a court cannot rest its decision on propositions taken from the editorial headnotes of reported judgments without examining the judgments themselves.",
+"url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-editorial-headnotes-treated-law-declared-court-563999",
+"priority": 78,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "A commercial shop in Mainpuri, claimed to be Waqf-Alal-Aulad property, was the subject of an eviction suit filed in 2000 before the Small Causes Court. In 2021 an heir contested the court’s jurisdiction, invoking the 2013 amendment to Section 83 of the Waqf Act, 1995, which purportedly vested exclusive jurisdiction in the Waqf Tribunal. The trial court rejected the objection, relying on earlier case law. On revision, the Additional District Judge relied solely on the editorial headnotes of *Waqf Nawab Amjad Ali Khan* and set aside the trial court’s order. The Allahabad High Court was approached under Article 227.",
+"Issue": "Whether a revisional court can base its decision on propositions taken only from editorial headnotes of reported judgments, and whether the 2013 amendment to Section 83 of the Waqf Act, 1995 displaces the jurisdiction of the Small Causes Court in an ordinary eviction suit.",
+"Held": "The High Court set aside the revisional judgment, affirmed the trial court’s order, and directed the trial judge to dispose of the suit within six months. It held that headnotes are editorial material without precedential force and cannot substitute for the actual judgments. Moreover, the 2013 amendment does not remove the Small Causes Court’s jurisdiction over ordinary eviction proceedings; Section 83 does not confer a blanket jurisdiction on the Waqf Tribunal.",
+"Principle": "A headnote or reporter’s summary is not part of the judicial record and carries no precedential authority; the binding ratio of a decision must be extracted from the judgment itself. Jurisdiction under Section 83 of the Waqf Act, 1995 (as amended) is limited to matters expressly assigned to the Waqf Tribunal (e.g., removal of encroachers under Section 54); it does not automatically bar ordinary civil suits in regular courts.",
+"Provisions": "Section 83, Section 54, Section 85 of the Waqf Act, 1995 (as amended by the Waqf (Amendment) Act, 2013); Article 227 of the Constitution; cases cited – *Ramesh Gobindram (Dead) through LRs. v. Sugra Humayun Mirza Waqf*, *Punjab Wakf Board v. Sham Singh Harike*, *Waqf Nawab Amjad Ali Khan v. Waqf Tribunal at Lucknow*, *Habib Alladin and Others v. Mohammed Ahmed*, and the present Allahabad High Court decision.",
+"Exam angle": "Questions may test the applicability of the Waqf Act, 1995 (amended) – specifically the scope of Section 83 and the distinction between matters for the Waqf Tribunal versus ordinary civil courts – and the principle that headnotes are not law, often framed as a supervisory (Article 227) issue on the correct method of judicial reasoning and precedent."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-25"
+},
+{
+"id": "91114a3f18a9",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Restores Hyderabad Methodist Church Bishop Till HC Division Bench Decides Appeal",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court today restored the operation of a Telangana High Court single judge's judgment setting aside the Methodist Church of India's resolutions suspending Bishop A Simeon of the Hyderabad Episcopal Area.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-restores-hyderabad-methodist-church-bishop-till-hc-division-bench-decides-appeal-563934",
+"priority": 73,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-25"
+},
+{
+"id": "2fc957a21ee7",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "No Religious Guru 'Vijay' Or Chief Minister Accompanied CJI Surya Kant During Tirupati Visit : Supreme Court Rebuts Reports",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court rejected these reports, reiterating that the CJI's visit was accompanied only by his wife and the judicial and temple authorities mentioned in the press release.",
+"url": "https://www.livelaw.in/top-stories/no-religious-guru-vijay-or-chief-minister-accompanied-cji-surya-kant-during-tirupati-visit-supreme-court-rebuts-reports-563935",
+"priority": 71,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-25"
+},
+{
+"id": "832960ca839e",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Gives UP Police One Week to Trace Child Missing Since 2024 In Hospital Trafficking Case",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Supreme Court has granted the Uttar Pradesh Police one week to trace a child allegedly trafficked from a Varanasi hospital in December 2024, expressing serious concern that the child's.",
+"url": "https://www.livelaw.in/top-stories/supreme-court-up-police-one-week-trace-child-missing2024-alleged-hospital-trafficking-case-563940",
+"priority": 71,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-25"
+},
+{
+"id": "04c0b662819a",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Human Trafficking: Supreme Court Warns States Of Contempt Action Against Chief Secretaries For Non-Compliance With Victim Protection Directions",
+"court": "Supreme Court",
+"case_name": "Prajwala v. Union of India",
+"ratio": null,
+"summary": "The Supreme Court has warned that it may initiate contempt proceedings against the Chief Secretaries of States and Union Territories that fail to comply with its directions on implementing the Victim Protection Plan for survivors of human trafficking.",
+"url": "https://www.livelaw.in/top-stories/human-trafficking-supreme-court-warns-states-of-contempt-action-against-chief-secretaries-for-non-compliance-with-victim-protection-directions-563898",
+"priority": 70,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-25"
+},
+{
+"id": "36d650411c90",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Lakhs Of Girl Students Studying In Schools Without Basic Menstrual Hygiene Facilities, Supreme Court Flags Gaps Across States",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Court noted that Uttar Pradesh and Madhya Pradesh have not given any data on sanitary napkin distribution in over 1.91 lakh schools.",
+"url": "https://www.livelaw.in/top-stories/lakhs-of-girl-students-studying-in-schools-without-basic-menstrual-hygiene-facilities-supreme-court-flags-gaps-across-states-563899",
+"priority": 70,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-25"
+},
+{
+"id": "608c27d1a1bd",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Dr Jaya Thakur v. Union of India [Menstrual Hygiene ]",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Court noted that UP and MP have not given any data on sanitary napkin distribution in over 1.91 lakh schools.",
+"url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1341-dr-jaya-thakur-v-union-of-india-menstrual-hygiene--563900",
+"priority": 70,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-25"
+},
+{
+"id": "fd4d6d355417",
+"source": "sccblog",
+"category": "judiciary",
+"title": "Carrying cost on approved Change in Law events payable at LPS rate with monthly compounding: APTEL",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Appellate Tribunal for Electricity: Allowing the appeals filed by Adani Power Ltd. (APL), the Bench comprising Seema Gupta, Officiating Chairperson, and Virender Bhat, Judicial Member, held that the Rajasthan Electricity Regulatory Commission (RERC) had acted beyond the scope of the limited remands made to it. Relying on binding Supreme Court precedents, the Tribunal held that.",
+"url": "https://www.scconline.com/blog/post/2026/12/24/aptel-adani-power-carrying-cost-lps-rate-monthly-compounding-limited-remand-rerc/",
+"priority": 69,
+"topics": [
+"Rajasthan laws"
+],
+"note": null,
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Rajasthan laws"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-25"
+},
+{
+"id": "84e585c2c221",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Govtagrees to debate on tribal affairs next week",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "INSIDE SIR discussion PAGE3 only during Budget Liz Mathew New Delhi, December 22 INDIAN ECONOMY BUOYANTDESPITE CONCEDING ONE of the key INFLATIONARY demandsofthe Opposition,the government‘Tuesclay agreedl to PRESSURES:FM a discussion on tribal affairs in.",
+"url": "tg://-1002114906180/8731#0",
+"priority": 82,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "4983820e484a",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Tharoor slams Pak inaction on terror, says both sides ‘cannot not talk forever'",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Divya A Tharoorsaid while responding position frankly that I do Advocating “a little more *..tlhe Government's viewis New Delhi,December22 to questions at the Express give on things like cultural ex- we won't tallk peace with these understand because we have Adda in New Delhi. changes\", Tharoor said, “The guys even if they say they are actually tried everything else.",
+"url": "tg://-1002114906180/8731#1",
+"priority": 81,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "31cba0db8a49",
+"source": "thehindu",
+"category": "national",
+"title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26.",
+"url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece/",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "9bc06c08440a",
+"source": "thehindu",
+"category": "economy",
+"title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.",
+"url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "7d8af9240893",
+"source": "thehindu",
+"category": "economy",
+"title": "Food inflation broadens as price pressures spread across states: RBI",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.",
+"url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "254046619250",
+"source": "thehindu",
+"category": "national",
+"title": "DMK MP P. Wilson introduces Bill to allow States to opt out of NEET, NExT",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Private Member’s Bill seeks to amend medical education laws to give States greater control over admissions, examinations and licensing.",
+"url": "https://www.thehindu.com/news/national/dmk-mp-p-wilson-introduces-bill-to-allow-states-to-opt-out-of-neet-next/article71853983.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "0c03d18116fe",
+"source": "thehindu",
+"category": "national",
+"title": "BJP MP Baijayant Panda introduces Bills on AI deepfakes, children’s online safety",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Protection of Personality Likeness from AI Misuse Bill seeks to prohibit the creation, publication or distribution of AI-generated imitations of an individual’s likeness without prior consent.",
+"url": "https://www.thehindu.com/news/national/bjp-mp-baijayant-panda-introduces-bills-on-ai-deepfakes-childrens-online-safety/article71853234.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "4f4ec664aa3f",
+"source": "thehindu",
+"category": "national",
+"title": "PM Modi hails Cabinet's approval of railway projects in Odisha, highways expansion in Andhra Pradesh, Telangana",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "He also lauded the approval of the six-laning of a highway between Hyderabad and Vijayawada, and said it will facilitate faster and more convenient travel between the two cities.",
+"url": "https://www.thehindu.com/news/national/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/article71854359.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "2d65ff169a6a",
+"source": "thehindu",
+"category": "national",
+"title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress.",
+"url": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece/",
+"priority": 75,
+"topics": [
+"Contract / Specific Relief"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "b54f94df3d13",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Probe: IP addresses used in cyberattack on Bank ofMaharashtra werered-flagged a month ago",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "press has learnt. Mahender Singh Manral Therisingthreat ofArtificial withthethreat, whichcouldlead banking financial companies &MohamedThaver Sharing details oftheinves- (NBFCs) and the Indian Com- to a complete overhaul oftheir Intelligence (AI) agents run by New Delhi, Mumbai, tigation,sourcessaidthe IPad puter Emergency Response foreign handlers being used to.",
+"url": "tg://-1002114906180/8731#2",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "1dbc2b38012f",
+"source": "thehindu",
+"category": "economy",
+"title": "U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1%",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "“Hotter-than-expected U.S. inflation data released in the previous session weighed on global investor sentiment, keeping concerns over a prolonged restrictive monetary policy outlook elevated.”.",
+"url": "https://www.thehindu.com/business/markets/us-inflation-fears-trigger-sell-off-in-indian-equities-nifty-falls-1/article71852554.ece/",
+"priority": 73,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "fff5abae077f",
+"source": "thehindu",
+"category": "national",
+"title": "India, Nepal committed to taking ties to new heights: Modi",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "India and Nepal vow to deepen “special bonds,” advancing the vision document and border talks after Modi-Shah phone exchange.",
+"url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece/",
+"priority": 71,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "6ea76550e705",
+"source": "thehindu",
+"category": "editorial",
+"title": "A tiger’s escape offers lessons in preparedness",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The T37 Vandalur tiger escape and recapture episode should serve as an impetus for a comprehensive reassessment of wildlife rescue and rehabilitation infrastructure across India.",
+"url": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "da80d7f4d34e",
+"source": "thehindu",
+"category": "editorial",
+"title": "Delimitation and the risk of erasing a political voice",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "By tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051, the new delimitation law risks leaving marginalised communities underrepresented.",
+"url": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "0e37a62a7cdd",
+"source": "thehindu",
+"category": "editorial",
+"title": "Lebanon on the brink: On the protests by Hezbollah",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Hezbollah and the Lebanese authorities should focus on securing Israel’s withdrawal from Lebanon and resettling the thousands of people displaced by Israeli bombing.",
+"url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+},
+{
+"id": "b8848ddc232e",
+"source": "thehindu",
+"category": "editorial",
+"title": "Silent killer: On the Odisha asphyxiation deaths",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Odisha’s asphyxiation deaths highlight the deadly consequences of operating generators in enclosed spaces.",
+"url": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-25"
+}
+]

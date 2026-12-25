@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 07:04:41 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:00:07 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Friday 25 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-25/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Friday, 25 December 2026. In this edition: SCO Review 2026: Constitution Bench Decisions - Supreme Court Observer; Supreme Court Allows Woman With 7 Year Experience As Trademark Examiner To Be District Judge, Invokes Article 142 Powers; PIL Jurisprudence Was Supreme Court's Attempt To Redeem Its Reputation &amp; Moral Authority Lost During Emergency: Justice Nagarathna; Immoral Trafficking Prevention Act | Primacy Must Be Given To Adult Rescued Woman's Choice: Supreme Court Asks NJA To Revise Guidelines; BINDU V THE HONBLE HIGH COURT OF DELHI; Husband fails to explain wife’s death at matrimonial home: Jharkhand HC upholds murder conviction amid dowry discord; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Friday 25 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Friday, 25 December 2026. In this edition: SCO Review 2026: Constitution Bench Decisions - Supreme Court Observer; Supreme Court Allows Woman With 7 Year Experience As Trademark Examiner To Be District Judge, Invokes Article 142 Powers; PIL Jurisprudence Was Supreme Court's Attempt To Redeem Its Reputation &amp; Moral Authority Lost During Emergency: Justice Nagarathna; Immoral Trafficking Prevention Act | Primacy Must Be Given To Adult Rescued Woman's Choice: Supreme Court Asks NJA To Revise Guidelines; BINDU V THE HONBLE HIGH COURT OF DELHI; Husband fails to explain wife’s death at matrimonial home: Jharkhand HC upholds murder conviction amid dowry discord; and 28 more stories.</itunes:summary>
+      <itunes:duration>44:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-25/brief.mp3" length="21448268" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Thursday 24 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-24/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>47:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-12/brief.mp3" length="22631525" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Friday 11 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-11/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Friday, 11 December 2026. In this edition: 'Giving Photocopy Of Demand Draft Does Not Constitute Payment' : Supreme Court Rescinds Specific Performance Decree; SARFAESI | Supreme Court Refuses To Interfere With Bombay HC Ruling Allowing Property Secured Bank To Be Handed Over To ARC; High Court Not Precluded From Dismissing Writ Petition For Delay Merely Because It Earlier Sought Factual Clarifications : Supreme Court; Votes Secured Through Corrupt Practice Must Be Excluded, Runner-Up Can Be Declared Winner Without Fresh Poll : Supreme Court; PMLA | Limitation For Appeal Under S.42 Starts From Communication Of Tribunal Order, Not Pronouncement : Supreme Court; Supreme Court Rejects PIL Seeking 'Mixed Democracy Model' Allowing Voters To Directly Choose Prime Minister &amp; Chief Ministers; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Friday 11 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Friday, 11 December 2026. In this edition: 'Giving Photocopy Of Demand Draft Does Not Constitute Payment' : Supreme Court Rescinds Specific Performance Decree; SARFAESI | Supreme Court Refuses To Interfere With Bombay HC Ruling Allowing Property Secured Bank To Be Handed Over To ARC; High Court Not Precluded From Dismissing Writ Petition For Delay Merely Because It Earlier Sought Factual Clarifications : Supreme Court; Votes Secured Through Corrupt Practice Must Be Excluded, Runner-Up Can Be Declared Winner Without Fresh Poll : Supreme Court; PMLA | Limitation For Appeal Under S.42 Starts From Communication Of Tribunal Order, Not Pronouncement : Supreme Court; Supreme Court Rejects PIL Seeking 'Mixed Democracy Model' Allowing Voters To Directly Choose Prime Minister &amp; Chief Ministers; and 28 more stories.</itunes:summary>
-      <itunes:duration>39:42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-11/brief.mp3" length="19058168" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
