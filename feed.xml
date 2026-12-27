@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 06:50:24 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:24:30 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Sunday 27 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-27/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Sunday, 27 December 2026. In this edition: Whether UP Gangsters Act Continues To Remain In Force After SC's 'Stillborn' Ruling: High Court Refers Question To Larger Bench; Supreme Court Constitution Bench Roundup 2026; “Mental fatigue of officer not a valid ground to violate life &amp; liberty of individual”: MP HC rebukes SDM for seeking solvency certificates instead of bail bonds from accused; Calcutta High Court Uses AI To Reconstruct Crime Scene, Upholds Life Sentences Of Nine Men In 2001 Murder Case; Use Of Word 'Jihadi' Doesn't By Itself Constitute Insult To Muslim Community: Karnataka High Court Quashes FIR Over Facebook Post; Delhi High Court: Article 227 not available against NCDRC’s original-jurisdiction order when statutory appeal remedy is available; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Sunday 27 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Sunday, 27 December 2026. In this edition: Whether UP Gangsters Act Continues To Remain In Force After SC's 'Stillborn' Ruling: High Court Refers Question To Larger Bench; Supreme Court Constitution Bench Roundup 2026; “Mental fatigue of officer not a valid ground to violate life &amp; liberty of individual”: MP HC rebukes SDM for seeking solvency certificates instead of bail bonds from accused; Calcutta High Court Uses AI To Reconstruct Crime Scene, Upholds Life Sentences Of Nine Men In 2001 Murder Case; Use Of Word 'Jihadi' Doesn't By Itself Constitute Insult To Muslim Community: Karnataka High Court Quashes FIR Over Facebook Post; Delhi High Court: Article 227 not available against NCDRC’s original-jurisdiction order when statutory appeal remedy is available; and 28 more stories.</itunes:summary>
+      <itunes:duration>53:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-27/brief.mp3" length="25509371" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Saturday 26 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-26/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>42:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-14/brief.mp3" length="20278609" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Sunday 13 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-13/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Sunday, 13 December 2026. In this edition: 'Foreigner Also Entitled To Fundamental Right To Travel Abroad' : Supreme Court Relaxes Bail Condition Of Singapore Accused; FIR Registration Not Pre-Condition For SFIO Probe: Supreme Court; Supreme Court Reduces POCSO Convict's Sentence From Life Term To 25 Years Considering He Was Aged 21 Years; S 197 CrPC | 6 Tests To Determine If Offence Had Nexus With Public Servant's Official Duty : Supreme Court Explains; Supreme Court 3-judge bench led by Justice MM Sundresh to hear fresh bail pleas by Umar Khalid, Sharjeel Imam; Supreme Court Directs Contractor To Clear 69 Lakh MT Waste At Ghazipur Dumpsite Within 16 Months; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Sunday 13 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Sunday, 13 December 2026. In this edition: 'Foreigner Also Entitled To Fundamental Right To Travel Abroad' : Supreme Court Relaxes Bail Condition Of Singapore Accused; FIR Registration Not Pre-Condition For SFIO Probe: Supreme Court; Supreme Court Reduces POCSO Convict's Sentence From Life Term To 25 Years Considering He Was Aged 21 Years; S 197 CrPC | 6 Tests To Determine If Offence Had Nexus With Public Servant's Official Duty : Supreme Court Explains; Supreme Court 3-judge bench led by Justice MM Sundresh to hear fresh bail pleas by Umar Khalid, Sharjeel Imam; Supreme Court Directs Contractor To Clear 69 Lakh MT Waste At Ghazipur Dumpsite Within 16 Months; and 28 more stories.</itunes:summary>
-      <itunes:duration>25:11</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-13/brief.mp3" length="12091777" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
