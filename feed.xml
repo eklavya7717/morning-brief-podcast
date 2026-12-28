@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 06:24:30 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:41:22 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Monday 28 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-28/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Monday, 28 December 2026. In this edition: Supreme Court December 2026 | Vantara Commission, judicial discipline, food safety, toll and more; Rubel Sheikh 'Encounter' Killing: Calcutta High Court Rejects Second Post-Mortem Plea, Calls Complaint An 'Afterthought'; BREAKING-Punjab &amp; Haryana High Court Quashes Order Allowing Jailed MP Amritpal Singh's Parole To Attend Parliament; J&amp;K&amp;L High Court Upholds Reinstatement Of Prison Warden Discharged Over Alleged Multiple Marriages, Without Enquiry; Vetting Vantara - Supreme Court Observer; Calcutta High Court Calls For State's Reply On Plea Seeking SIT Probe Into Truck Driver Rubel Sheikh's Alleged Police 'Encounter' Death; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Monday 28 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Monday, 28 December 2026. In this edition: Supreme Court December 2026 | Vantara Commission, judicial discipline, food safety, toll and more; Rubel Sheikh 'Encounter' Killing: Calcutta High Court Rejects Second Post-Mortem Plea, Calls Complaint An 'Afterthought'; BREAKING-Punjab &amp; Haryana High Court Quashes Order Allowing Jailed MP Amritpal Singh's Parole To Attend Parliament; J&amp;K&amp;L High Court Upholds Reinstatement Of Prison Warden Discharged Over Alleged Multiple Marriages, Without Enquiry; Vetting Vantara - Supreme Court Observer; Calcutta High Court Calls For State's Reply On Plea Seeking SIT Probe Into Truck Driver Rubel Sheikh's Alleged Police 'Encounter' Death; and 28 more stories.</itunes:summary>
+      <itunes:duration>48:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-28/brief.mp3" length="23120551" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Sunday 27 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-27/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>39:26</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-15/brief.mp3" length="18932017" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Monday 14 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-14/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Monday, 14 December 2026. In this edition: Supreme Court Rejects Anand Mohan's Plea To Extend Time To Surrender In IAS Officer's Murder Case; Supreme Court Sets Aside HC Order Denying Bail To Ex-DIG Harcharan Singh Bhullar, Asks High Court To Decide Afresh; No mercy: Supreme Court slams judge for ordering arrest of man who got bail; Civil Judge Exam : Plea In Supreme Court To Clarify If Practice In SC &amp; HCs Will Qualify For Practice Rule; The Collegium’s Unkept Promise NJAC, the Missing Memorandum of Procedure, and the Legitimacy of Judicial Appointments; Supreme Court sets aside Ghazipur dumpsite tender award; Holds consortium ineligible for concealing blacklisting and failing mandatory RFP conditions; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Monday 14 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Monday, 14 December 2026. In this edition: Supreme Court Rejects Anand Mohan's Plea To Extend Time To Surrender In IAS Officer's Murder Case; Supreme Court Sets Aside HC Order Denying Bail To Ex-DIG Harcharan Singh Bhullar, Asks High Court To Decide Afresh; No mercy: Supreme Court slams judge for ordering arrest of man who got bail; Civil Judge Exam : Plea In Supreme Court To Clarify If Practice In SC &amp; HCs Will Qualify For Practice Rule; The Collegium’s Unkept Promise NJAC, the Missing Memorandum of Procedure, and the Legitimacy of Judicial Appointments; Supreme Court sets aside Ghazipur dumpsite tender award; Holds consortium ineligible for concealing blacklisting and failing mandatory RFP conditions; and 28 more stories.</itunes:summary>
-      <itunes:duration>42:15</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-14/brief.mp3" length="20278609" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

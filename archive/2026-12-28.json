@@ -1,0 +1,774 @@
+[
+{
+"id": "fe12c85d1fe1",
+"source": "sccblog",
+"category": "supreme-court",
+"title": "Supreme Court December 2026 | Vantara Commission, judicial discipline, food safety, toll and more",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "December 2026 witnessed several significant interventions by the Supreme Court of India, spanning criminal law, constitutional governance, public health, taxation, infrastructure and administrative accountability. From constituting a nine-member Commission to examine developments concerning Vantara and laying down directions governing DGP appointments across States, to clarifying the requirements for a dowry death charge and directing a.",
+"url": "https://www.scconline.com/blog/post/2026/12/27/supreme-court-december-2026-explore-key-judgments-and-stories/",
+"priority": 93,
+"topics": [
+"BNS / IPC",
+"Constitution"
+],
+"note": {
+"Facts": "A magistrate ignored the Supreme Court’s direction to release an accused on bail, sending him to judicial custody for six days.",
+"Issue": "Whether a magistrate who willfully disobeys a Supreme Court bail order can be subjected to administrative action and be liable to compensate the aggrieved accused.",
+"Held": "The Court held the magistrate liable for contempt of the highest court, ordered administrative action against him and directed payment of ₹1 lakh compensation to the accused, recoverable from the magistrate’s salary.",
+"Principle": "A judicial officer who willfully contravenes a Supreme Court order commits a breach of judicial discipline and is subject to administrative sanction and civil liability for the consequent wrongful detention of the accused.",
+"Provisions": "not stated.",
+"Exam angle": "Criminal Procedure Code – bail provisions and judicial discipline; could be asked as “whether contempt of Supreme Court directions by a lower-court officer attracts administrative action and compensation under the law”."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Personal, local and constitutional"
+],
+"acts": [
+"BNS / IPC",
+"Constitution"
+],
+"landmark": false,
+"boost": 13
+},
+"date": "2026-12-28"
+},
+{
+"id": "bd050686ec44",
+"source": "livelaw",
+"category": "high-court",
+"title": "Rubel Sheikh 'Encounter' Killing: Calcutta High Court Rejects Second Post-Mortem Plea, Calls Complaint An 'Afterthought'",
+"court": "Calcutta High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Calcutta High Court has rejected an interim plea seeking a second post-mortem examination of truck driver Rubel Sheikh, who died in police firing while in custody.",
+"url": "https://www.livelaw.in/top-stories/rubel-sheikh-encounter-killing-calcutta-high-court-rejects-second-post-mortem-plea-calls-complaint-an-afterthought-564179",
+"priority": 80,
+"topics": [
+"BNS / IPC"
+],
+"note": {
+"Facts": "Rubel Sheikh, a truck driver, was arrested after a road accident on 23 Dec 2026 and remanded to police custody. He died in police “encounter” on 25 Dec 2026; his brothers allege injuries caused by police, claim procedural lapses in custodial death safeguards, and seek an independent inquiry.",
+"Issue": "Whether the High Court can order a second post-mortem examination of Sheikh’s body on the basis of a complaint filed after burial, and whether the court may direct a comprehensive report on the incident.",
+"Held": "The Calcutta High Court rejected the interim prayer for a second post-mortem, holding that the request was an “after-thought” not supported by the original complaint, and therefore could not be entertained under its inherent powers. It directed the West Bengal government to file a detailed report covering the entire episode from arrest to burial.",
+"Principle": "The court’s inherent power under Article 226 cannot be invoked to grant relief that is not pleaded in the original petition; a relief based on a later-filed complaint is impermissible.",
+"Provisions": "Article 226 of the Constitution of India; Articles 14 and 21 (cited by petitioners); no statutory sections or other cases expressly mentioned in the source.",
+"Exam angle": "Questions may test the scope of the High Court’s writ jurisdiction under Article 226—specifically, the requirement that relief must be pleaded in the petition and cannot be based on subsequent “after-thought” complaints. The case also illustrates the constitutional guarantees of equality (Art 14) and life/liberty (Art 21) in custodial death contexts."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-28"
+},
+{
+"id": "5a11596a9f52",
+"source": "livelaw",
+"category": "high-court",
+"title": "BREAKING-Punjab & Haryana High Court Quashes Order Allowing Jailed MP Amritpal Singh's Parole To Attend Parliament",
+"court": "Punjab & Haryana High Court",
+"case_name": null,
+"ratio": null,
+"summary": "Amritpal Singh is an accused in FIR at Police Station Ajnala, Amritsar (Rural). He is lodged in Central Jail, Dibrugarh, Assam. On 26.12.2026, the Additional Sessions Judge, Amritsar, directed the State to take him under police escort from Dibrugarh to Parliament for the sittings from 28.12.2026 to 30.12.2026.",
+"url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-quashes-order-allowing-jailed-mp-amritpal-singh-to-attend-parliament-564180",
+"priority": 80,
+"topics": [
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "Jailed MP Amritpal Singh was ordered by the Amritsar Sessions Judge on 26 Dec 2026 to be escorted from Dibrugarh jail to Parliament for the Lok Sabha Winter Session (28-30 Dec 2026). The same judge had denied a similar parole request in August 2026. The Punjab Government challenged the December order under Section 528 BNSS.",
+"Issue": "Whether attendance at Parliament constitutes a sufficient ground under the Punjab Good Conduct Prisoners (Temporary Release) Act, 1962, or an “emergent circumstance” justifying custody parole for a convicted MP.",
+"Held": "The Punjab and Haryana High Court quashed the December 2026 parole order, holding it legally untenable because no change in circumstances was shown, the judge gave no reasons for departing from his earlier decision, and attendance at Parliament is not an emergent circumstance.",
+"Principle": "Attendance at parliamentary proceedings is not a statutory ground or emergent circumstance for granting custody parole; a presiding officer must cite a change in facts and give reasons when reversing an earlier order.",
+"Provisions": "Section 3(1) Punjab Good Conduct Prisoners (Temporary Release) Act 1962; Section 528 BNSS; Section 307 IPC; Section 483 BNSS; *Asfaq v. State of Rajasthan* (2017); *K. Ananda Nambiar v. Chief Secretary, Government of Madras* (1966); *Suresh Kalmadi* (2011); *Abdul Rashid Sheikh* (Delhi HC 10 Feb 2025).",
+"Exam angle": "Questions may test the applicability of the Punjab Good Conduct Prisoners (Temporary Release) Act, 1962 and Section 528 BNSS in parole matters, asking candidates to frame the issue as “whether attendance at Parliament is an ‘emergent circumstance’ under the Act” and to enumerate the required ingredients for granting custody parole."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-28"
+},
+{
+"id": "e126015c036b",
+"source": "livelaw",
+"category": "high-court",
+"title": "J&K&L High Court Upholds Reinstatement Of Prison Warden Discharged Over Alleged Multiple Marriages, Without Enquiry",
+"court": "Jammu & Kashmir and Ladakh High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Jammu & Kashmir and Ladakh High Court has upheld the setting aside of a prison warden's discharge from service over allegations that he had contracted multiple marriages, holding that the employer had imposed the major penalty without conducting a formal departmental enquiry or observing the minimum requirements of natural justice.",
+"url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-upholds-reinstatement-of-prison-warden-discharged-over-alleged-multiple-marriages-without-regular-enquiry-564177",
+"priority": 78,
+"topics": [
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "Prison warden Jahangir Khan was discharged in 2000 on a preliminary enquiry alleging multiple marriages, without a formal departmental enquiry as directed by the competent authority.",
+"Issue": "Whether the discharge, a major penalty, was valid when the employer failed to conduct a formal enquiry and did not establish the factual basis of the charge under Rule 22(1) of the Jammu & Kashmir Government Employees (Conduct) Rules, 1971.",
+"Held": "The High Court upheld the CAT’s order setting aside the discharge and affirmed only 50 % back-wages, holding the discharge unsustainable for violation of procedural safeguards and natural-justice principles.",
+"Principle": "A government employer may impose a major disciplinary penalty only after a duly conducted formal departmental enquiry that complies with natural-justice requirements; failure to do so renders the penalty void.",
+"Provisions": "Rule 22(1) of the Jammu & Kashmir Government Employees (Conduct) Rules, 1971; no other statutes or cases are cited in the source.",
+"Exam angle": "Service-law question under the Jammu & Kashmir Government Employees (Conduct) Rules, 1971 – focus on the procedural ingredients for a valid disciplinary action (charge-sheet, formal enquiry, hearing) and the impact on back-wage awards."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-28"
+},
+{
+"id": "4edca4340980",
+"source": "scobserver",
+"category": "supreme-court",
+"title": "Vetting Vantara - Supreme Court Observer",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "A clean chit, a sealed report and now a fresh inquiry: the Court’s scrutiny of Vantara is far from over Just about a year ago, Reliance Foundation’s Vantara received a clean chit from the Supreme Court with regard to its acquisition of animals from within India and abroad. Now, on the Court’s last working day.",
+"url": "https://www.scobserver.in/journal/vetting-vantara/",
+"priority": 76,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "ee09629d17af",
+"source": "livelaw",
+"category": "high-court",
+"title": "Calcutta High Court Calls For State's Reply On Plea Seeking SIT Probe Into Truck Driver Rubel Sheikh's Alleged Police 'Encounter' Death",
+"court": "Calcutta High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Calcutta High Court on Sunday held a special sitting to hear a plea seeking an investigation into the alleged encounter killing of truck driver Rubel Sheikh, who died in police firing while in custody following a fatal school van accident in Nadia district.",
+"url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-seeks-states-response-on-plea-seeking-sit-probe-into-truck-driver-rubel-sheikhs-alleged-police-encounter-death-564168",
+"priority": 70,
+"topics": [
+"BNS / IPC",
+"Constitution"
+],
+"note": {
+"Facts": "Truck driver Rubel Sheikh died in police firing while in custody after a fatal school-van accident; his brother filed a petition alleging torture, improper post-mortem and seeking a SIT probe.",
+"Issue": "Whether the Court can order the constitution of a Special Investigation Team before the State files its report on the alleged encounter killing.",
+"Held": "The Court declined to pass any interim order and said the prayer for a SIT can be considered only after the State files its report.",
+"Principle": "A request for a Special Investigation Team may be entertained only after the concerned State submits its report on the matter.",
+"Provisions": "not stated.",
+"Exam angle": "Criminal Procedure Code/Police-encounter jurisprudence – could be asked on the procedural requirement of State report before directing a SIT or on the applicability of NHRC post-mortem guidelines."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Personal, local and constitutional"
+],
+"acts": [
+"BNS / IPC",
+"Constitution"
+],
+"landmark": false,
+"boost": 13
+},
+"date": "2026-12-28"
+},
+{
+"id": "a3a8cb4025f7",
+"source": "livelaw",
+"category": "high-court",
+"title": "Rubel Sheikh 'Encounter' Death: Plea In Calcutta High Court Seeks FIR Against Cops, Independent Probe",
+"court": "Calcutta High Court",
+"case_name": null,
+"ratio": null,
+"summary": "A plea has been filed before the Calcutta High Court seeking registration of an FIR against the police officers involved in the death of truck driver Rubel Sheikh, who was killed in police firing.",
+"url": "https://www.livelaw.in/high-court/calcutta-high-court/rubel-sheikh-encounter-death-plea-in-calcutta-high-court-seeks-fir-against-police-officers-independent-probe-564159",
+"priority": 65,
+"topics": [
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "A plea has been filed before the Calcutta High Court seeking registration of an FIR against the police officers involved in the death of truck driver Rubel Sheikh, who was killed in police firing.",
+"Held": "Bench: Justice Kausik Chanda"
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-28"
+},
+{
+"id": "9a62f55d5c2c",
+"source": "livelaw",
+"category": "high-court",
+"title": "OBC Candidate Who Has Not Availed Quota Benefit Cannot Be Denied Migration To Unreserved Seat On Merit: Allahabad High Court",
+"court": "Allahabad High Court",
+"case_name": null,
+"ratio": "An OBC candidate who has not availed any benefit of reservation cannot be denied migration to an unreserved vacancy merely because of their social category…",
+"summary": "The ruling: An OBC candidate who has not availed any benefit of reservation cannot be denied migration to an unreserved vacancy merely because of their social category….",
+"url": "https://www.livelaw.in/high-court/allahabad-high-court/obc-candidate-quota-benefit-migration-unreserved-seat-allahabad-hc-564163",
+"priority": 59,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "9206e78a4b65",
+"source": "livelaw",
+"category": "high-court",
+"title": "Jammu & Kashmir and Ladakh High Court Weekly Roundup: December 21 – December 27, 2026",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Mohd. Aslam v. Union Territory of J&K & Ors.",
+"url": "https://www.livelaw.in/high-court/jammu-kashmir/jammu-kashmir-and-ladakh-high-court-weekly-roundupdecember-21-december-27-2026-564169",
+"priority": 58,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "50496a523a9d",
+"source": "livelaw",
+"category": "high-court",
+"title": "1999 Land Fraud Case | Allahabad High Court Rejects Anticipatory Bail Plea Of Former IPS Officer Amitabh Thakur",
+"court": "Allahabad High Court",
+"case_name": null,
+"ratio": null,
+"summary": "A bench of Justice Subhash Vidyarthi observed that the allegations concerning the land transaction, Thakur's alleged non-cooperation with the investigation and his criminal antecedents did not make out a case for granting pre-arrest bail.",
+"url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-amitabh-thakur-anticipatory-bail-1999-land-fraud-case-564161",
+"priority": 57,
+"topics": [
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "A bench of Justice Subhash Vidyarthi observed that the allegations concerning the land transaction, Thakur's alleged non-cooperation with the investigation and his criminal antecedents did not make out a case for granting pre-arrest bail.",
+"Held": "Stated to have been established in a preliminary inquiry"
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-28"
+},
+{
+"id": "25164b466bf5",
+"source": "livelaw",
+"category": "high-court",
+"title": "J&K&L High Court Encourages Virtual Hearings Tomorrow Amid Inclement Weather; Asks Courts To Avoid Adverse Orders For Non-Appearance",
+"court": "Jammu & Kashmir and Ladakh High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The High Court of Jammu & Kashmir and Ladakh has directed that virtual hearings be encouraged across courts on December 28, 2026, in view of inclement weather conditions arising out of western.",
+"url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-encourages-virtual-hearings-on-december-28-amid-inclement-weather-asks-courts-to-avoid-adverse-orders-for-non-appearance-564172",
+"priority": 57,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "938559bd2795",
+"source": "livelaw",
+"category": "judiciary",
+"title": "Former Supreme Court Judge Justice Pankaj Mithal Appointed Uttar Pradesh Lokayukta",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Uttar Pradesh Government issued a notification on December 26, 2026, announcing his appointment under Section 3(1) of the Uttar Pradesh Lokayukta and Up-Lokayuktas Act.",
+"url": "https://www.livelaw.in/top-stories/justice-pankaj-mithal-appointed-uttar-pradesh-lokayukta-564160",
+"priority": 47,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "f97e8c2bacf3",
+"source": "sccblog",
+"category": "judiciary",
+"title": "S&R Associates represents Citigroup in three simultaneous open offers by RHI Magnesita for acquisition of stakes in Vesuvius India and Foseco entities",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "S&R Associates is representing Citigroup, manager to the offers, in three simultaneous indirect open offers under the Takeover Code pursuant to the recommended cash and share offer announced by RHI Magnesita N.V. under the UK Takeover Code for the acquisition of Vesuvius plc, a UK-listed global leader in molten metal flow engineering and technology, which.",
+"url": "https://www.scconline.com/blog/post/2026/12/25/sr-associates-citigroup-rhi-magnesita-three-indian-open-offers/",
+"priority": 45,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "f7b4acac89df",
+"source": "sccblog",
+"category": "judiciary",
+"title": "Semicon 2.0 Demands “Innovate in India”, Not Only “Make in India”",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Semiconductors now form the bedrock of the modern economy, powering sectors as varied as telecommunications, defence, healthcare, and artificial intelligence. Yet, India continues to meet an estimated 90—95 per cent of its semiconductor demand through imports, and its substantial engineering talent has largely been deployed in design services for global enterprises, rather than in the.",
+"url": "https://www.scconline.com/blog/post/2026/12/25/semicon-2-0-innovate-in-india-beyond-make-in-india/",
+"priority": 45,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "5d09346226e6",
+"source": "sccblog",
+"category": "judiciary",
+"title": "Shardul Amarchand Mangaldas & Co advises ICICI Prudential Office Yield Optimiser Fund — AIF II in connection with its ₹1,370 crore acquisition of Intellion Square IT Park, Mumbai",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.scconline.com/blog/post/2026/12/26/shardul-amarchand-mangaldas-icici-prudential-intellion-square-acquisition/",
+"priority": 45,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "43be54a01ac0",
+"source": "livelaw",
+"category": "judiciary",
+"title": "Allahabad High Court Calls For Mechanism For Automatic Deletion Of Names Of Deceased, Elevated & Senior Advocates From Cause Lists",
+"court": "Allahabad High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Allahabad High Court has directed its Registry to develop a mechanism for automatically deleting the names of advocates who have died, been elevated to the Bench or designated as Senior Advocates from the cause lists in cases they were previously representing.",
+"url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-deceased-elevated-senior-advocates-cause-list-564162",
+"priority": 45,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "3feeefc6573e",
+"source": "livelaw",
+"category": "high-court",
+"title": "Punjab & Haryana High Court Reserves Order On Govt Plea Challenging MP Amritpal's Parole To Attend Parliament Session",
+"court": "Punjab & Haryana High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Punjab and Haryana High Court on Sunday reserved its order on the Punjab Government's petition against the Amritsar Sessions Court orders that allow jailed Khadoor Sahib MP Amritpal Singh to attend the Winter Session of the Lok Sabha in custody.",
+"url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-reserves-plea-challenging-mp-amritpals-parole-to-attend-parliament-session-564171",
+"priority": 38,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-28"
+},
+{
+"id": "9f4e53270e24",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Death does not frighten me': Hasina vows Dec 28 return; questions on how",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Withno travel paper,not clearon must protect her: how she can cross India-Bangladesh ‘she will not return” Shubhajit RoyRituSarin &DeeptimanTiwary New Delhi, December 26.",
+"url": "tg://-1002114906180/8759#0",
+"priority": 80,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "e05cda1f0482",
+"source": "telegram-pdf",
+"category": "national",
+"title": "BJP-SAD wins Chandi of Punjab polls, AAP faces a rout",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Hina Rohtaki For the AAP, which rules Gurpreet Kaur, with the party Chandigarh, December 26 Punjab, the Chandigarh civic pledging free water, parkingfa- poll outcome came asareversal cilities and other civic amen- BARELY TWO months before of fortunes. In 2021, the party ities to the city's voters. the Punjab Assembly polls, the had got the upper hand, win- Chandigarh AAP chief spo-.",
+"url": "tg://-1002114906180/8759#1",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "46c68f367832",
+"source": "thehindu",
+"category": "national",
+"title": "Congress writes to CJI, flags Madras HC judge’s remarks on reservation",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Letter written by AICC general secretary K.C. Venugopal expresses hope that steps will be taken to curb such statements which he says could damage the credibility of the judicial system.",
+"url": "https://www.thehindu.com/news/national/congress-writes-to-cji-flags-madras-hc-judges-remarks-on-reservation/article71862608.ece/",
+"priority": 76,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "b2dedd3b9642",
+"source": "thehindu",
+"category": "national",
+"title": "Congress divided over Keralam government’s decision to reinstate ADGP M.R. Ajith Kumar; Sudheeran demands rollback",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Adoor Prakash, convener of the Congress-led United Democratic Front (UDF), says he does not wish to comment on the Cabinet decision, but adds that a reconsideration of the Cabinet decision would be advisable.",
+"url": "https://www.thehindu.com/news/national/kerala/congress-divided-over-keralam-governments-decision-to-reinstate-adgp-mr-ajith-kumar-sudheeran-demands-rollback/article71861576.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "da405e43a51b",
+"source": "thehindu",
+"category": "economy",
+"title": "Car sale: Why must seller be at the buyer’s mercy?",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Why should seller’s release from liability depend on an act that the buyer is required to perform but that the seller cannot enforce? I have repeatedly called for a solution to this in these pages.",
+"url": "https://www.thehindu.com/business/car-sale-why-must-seller-be-at-the-buyers-mercy/article71861322.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "fda099361cd3",
+"source": "thehindu",
+"category": "national",
+"title": "Chhattisgarh civic polls: BJP wins 8 mayor-president posts, Congress 6; counting underway",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The results of mayor-president elections in 16 of the 17 urban local bodies spread across 12 districts have been declared so far, while results for the remaining one urban local body and ward corporators are yet to be declared.",
+"url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-civic-polls-bjp-wins-8-mayor-president-posts-congress-6-counting-underway/article71862193.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "5d4c76dc3398",
+"source": "thehindu",
+"category": "national",
+"title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa after chairing a review meeting on the preparations for Makaravilakku.",
+"url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "65a11a59e1cc",
+"source": "thehindu",
+"category": "national",
+"title": "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Mr. Amritpal, the chief of Waris Punjab De, has been held in Assam's Dibrugarh jail since his arrest in April 2023 following the February 2023 attack on the Ajnala police station in Amritsar district.",
+"url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "e7fa1c129811",
+"source": "telegram-pdf",
+"category": "national",
+"title": "American couple held in Rajasthan; groomed, made explicit videos of children: Police",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "minors werelured with promises of lessons:Police Hamza Khan James Brady McKneely and wife Shelby McKneely have been Jaipur,December26 visiting India since 2018:Police THE JAIPUR police on Satur- RELATED REPORT, PAGE 6 day arrested an American.",
+"url": "tg://-1002114906180/8759#2",
+"priority": 74,
+"topics": [
+"Rajasthan laws"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "bcc21ca02a7c",
+"source": "thehindu",
+"category": "national",
+"title": "Election Commission has become a loudspeaker for the ruling BJP: Akhilesh Yadav",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The SP chief claims that a firm connected to the BJP’s poll campaigns and governments has been hired to manage social media communications for the ECI; poll body denies the claim, says same firm has also worked for SP government.",
+"url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "d7949b17f13b",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Tattoo removal scar can't bar CAPF candidate: HC",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Tanusree Bose A division bench of Justices Kolkata, December 26 Tapabrata Chakrabortyand Par- tha Pratim Roysaid recruitment THE CALCUTTA High Court guidelinesdonotimposeanab- has ruledthat ascarleft byare- solutebanontattoosTreatinga moved tattoo cannot, by itself, scarleftbya removed tattoodif- ferently from one caused by an be a ground to declare a candi- date medically unfit forrecruit-.",
+"url": "tg://-1002114906180/8759#4",
+"priority": 72,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "bbb62c431e35",
+"source": "telegram-pdf",
+"category": "national",
+"title": "We Bring The Best Outof You",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "(Online&Offline).",
+"url": "tg://-1002114906180/8759#3",
+"priority": 71,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "b8f1ab125aee",
+"source": "thehindu",
+"category": "international",
+"title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Trump derides the Fed as the U.S.’s biggest threat, urging rate cuts amid inflation and ongoing scrutiny of central-bank independence.",
+"url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece/",
+"priority": 71,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "7acba62f3095",
+"source": "thehindu",
+"category": "editorial",
+"title": "Hazardous dive: On safety regulations in mines in India",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Mining-related disasters in India repeatedly expose the risks associated with inadequate safety measures, weak regulatory oversight and hazardous extraction practices.",
+"url": "https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece/",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "c79aa7fa7237",
+"source": "thehindu",
+"category": "editorial",
+"title": "False flag: On the restrictions on OCI cardholders",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The unmistakable purpose of the recent Immigration and Foreigners (Second Amendment) Order is to intimidate critics and opponents of the present government of India.",
+"url": "https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "4528458f850f",
+"source": "thehindu",
+"category": "editorial",
+"title": "Resist the shift to power-based trading order",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "India, which has always championed a fair, rules-based order, should not become an accomplice in perpetuating a power-based trading order.",
+"url": "https://www.thehindu.com/opinion/op-ed/resist-the-shift-to-power-based-trading-order/article71862559.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+},
+{
+"id": "2ce528e62b43",
+"source": "thehindu",
+"category": "editorial",
+"title": "India’s Gen Z is testing the speed of democracy",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "India’s recent youth protests signify a confrontation between speedy digital mobilisation and the sluggishness of democracy as well as the downturn of the trust in democracy itself.",
+"url": "https://www.thehindu.com/opinion/lead/indias-gen-z-is-testing-the-speed-of-democracy/article71862518.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-28"
+}
+]
