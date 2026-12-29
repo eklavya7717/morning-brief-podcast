@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 06:41:22 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:22:39 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Tuesday 29 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-29/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Tuesday, 29 December 2026. In this edition: TOP LEGAL DEVELOPMENTS THIS WEEK [21-27 Dec 2026] | Satyam Verma’s Bail; Police Misbehaviour; Lord of the Drinks Copyright Infringement; and more; Centre tightens immigration rules: Restrictions on foreigners’ protests, employment and accommodation of illegal migrants notified; NDPS Act | Extending Investigation Period In Absence Of Accused Violates Article 21, Entitles Him To Default Bail: Kerala High Court; West Bengal encounter killings: Calcutta High Court seeks report from DIG (CID); Truck driver encounter killing: Calcutta High Court stays single-judge order; will examine plea for fresh post mortem; Punjab &amp; Haryana High Court Quashes Cheque Bounce Case Over Cheque Allegedly Issued 4 Years After Payee's Death; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Tuesday 29 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Tuesday, 29 December 2026. In this edition: TOP LEGAL DEVELOPMENTS THIS WEEK [21-27 Dec 2026] | Satyam Verma’s Bail; Police Misbehaviour; Lord of the Drinks Copyright Infringement; and more; Centre tightens immigration rules: Restrictions on foreigners’ protests, employment and accommodation of illegal migrants notified; NDPS Act | Extending Investigation Period In Absence Of Accused Violates Article 21, Entitles Him To Default Bail: Kerala High Court; West Bengal encounter killings: Calcutta High Court seeks report from DIG (CID); Truck driver encounter killing: Calcutta High Court stays single-judge order; will examine plea for fresh post mortem; Punjab &amp; Haryana High Court Quashes Cheque Bounce Case Over Cheque Allegedly Issued 4 Years After Payee's Death; and 28 more stories.</itunes:summary>
+      <itunes:duration>46:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-29/brief.mp3" length="22207020" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Monday 28 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-28/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>43:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-16/brief.mp3" length="21099006" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Tuesday 15 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-15/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Tuesday, 15 December 2026. In this edition: Order 23 Rule 3 CPC | Non-Party To Suit With Direct Interest Can Seek Recall Of Compromise Decree : Supreme Court; 'Contradictions In Prosecutrix's Versions' : Supreme Court Acquits Man Convicted For Abetment In 1992 Rape Case; S.321 CrPC | Prosecutor Cannot Seek Withdrawal Of Case Merely On Government's Direction: Supreme Court; Can't Impose Condition That Bail Would Be Cancelled If Magistrate Rejects Police Closure Report Or Takes Cognisance : Supreme Court; Order VII Rule 11 CPC | Plaint Can't Be Rejected Based On Subsequent Developments Not Pleaded In Suit : Supreme Court; “Must Have Done Something Serious, That's Why He Is Inside”: Supreme Court On Plea To List Surendra Gadling's Bail Petition; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Tuesday 15 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Tuesday, 15 December 2026. In this edition: Order 23 Rule 3 CPC | Non-Party To Suit With Direct Interest Can Seek Recall Of Compromise Decree : Supreme Court; 'Contradictions In Prosecutrix's Versions' : Supreme Court Acquits Man Convicted For Abetment In 1992 Rape Case; S.321 CrPC | Prosecutor Cannot Seek Withdrawal Of Case Merely On Government's Direction: Supreme Court; Can't Impose Condition That Bail Would Be Cancelled If Magistrate Rejects Police Closure Report Or Takes Cognisance : Supreme Court; Order VII Rule 11 CPC | Plaint Can't Be Rejected Based On Subsequent Developments Not Pleaded In Suit : Supreme Court; “Must Have Done Something Serious, That's Why He Is Inside”: Supreme Court On Plea To List Surendra Gadling's Bail Petition; and 28 more stories.</itunes:summary>
-      <itunes:duration>39:26</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-15/brief.mp3" length="18932017" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
