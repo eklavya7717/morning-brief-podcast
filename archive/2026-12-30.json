@@ -1,0 +1,821 @@
+[
+{
+"id": "b5b1ef08ca13",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "An advocate has moved the Supreme Court seeking an investigation by the Central Bureau of Investigation(CBI) into the alleged police encounter killings in West Bengal this year.",
+"url": "https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-probe-into-west-bengal-encounter-killings-564326",
+"priority": 95,
+"topics": [
+"BNS / IPC"
+],
+"note": {
+"Facts": "An advocate filed a petition in the Supreme Court seeking a CBI probe into alleged police encounter killings in West Bengal, citing the death of truck driver Rubel Sheikh while in police custody and alleging it to be the seventh such killing in the state.",
+"Issue": "Whether the Supreme Court should order a judicial commission, headed by a former Supreme Court judge, to investigate extrajudicial police killings in West Bengal since May 2026.",
+"Held": "The petition is pending; the Court has not yet ruled on the request for a commission or CBI investigation.",
+"Principle": "The Court may entertain a petition for an independent probe into alleged extrajudicial killings when the matter raises serious concerns about the rule of law and the integrity of the justice system.",
+"Provisions": "not stated."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-30"
+},
+{
+"id": "bd01b95db528",
+"source": "scobserver",
+"category": "supreme-court",
+"title": "In line to become CJI: Making sense of Collegium’s lack of reasoning - Supreme Court Observer",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Home > Analysis > In line to become CJI: Making sense of Collegium’s lack of reasoning Of the 23 Judges senior to Justice A.K. Mishra and those junior to him, who could succeed Justice V.M. Pancholi?",
+"url": "https://www.scobserver.in/journal/in-line-to-become-cji-making-sense-of-collegiums-lack-of-reasoning/",
+"priority": 92,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "The Collegium’s recommendations in 2025-2026 highlighted seniority and regional representation when elevating High Court judges (e.g., Justice Joymalya Bagchi, Justice Ashwani Kumar Mishra) and considered the length of prospective tenure as CJI, noting that only Justice Girish S. Kulkarni could succeed Justice V.M. Pancholi with a longer term than Justice Mishra.",
+"Issue": "Whether the Supreme Court Collegium must disclose its reasoning for judicial elevations and how seniority, merit, regional balance, and anticipated tenure influence the selection of a future Chief Justice.",
+"Held": "The Collegium may choose judges on grounds of seniority, merit, regional representation, and projected tenure, but it is not obliged to publish its reasons; the Third Judges Case (1998) requires recording reasons internally but leaves public disclosure discretionary.",
+"Principle": "The Collegium can depart from strict seniority when “outstanding merit” or regional under-representation exists, and it must record its reasons for selection, though it may withhold them from public view to avoid prejudice to other candidates.",
+"Provisions": "Third Judges Case (1998) – nine-judge Bench; internal requirement to record reasons for choosing a judge; no statutory provision mandating publication of reasons. (No specific sections or articles cited in the source.)"
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-30"
+},
+{
+"id": "63eb9619f42f",
+"source": "scobserver",
+"category": "supreme-court",
+"title": "SCO Review 2026: Constitutional Law - Supreme Court Observer",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.scobserver.in/journal/sco-review-2026-constitutional-law/",
+"priority": 92,
+"topics": [
+"Constitution"
+],
+"note": {},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-30"
+},
+{
+"id": "a844a22d0e0b",
+"source": "livelaw",
+"category": "high-court",
+"title": "Kerala High Court Refuses To Quash POCSO Case Despite Decision Of Accused & Victim To Marry",
+"court": "Kerala High Court",
+"case_name": "Haris v. State of Kerala and Ors",
+"ratio": "The criminal proceedings in the present case cannot be quashed since there are serious allegations made.",
+"summary": "Justice Jobin Sebastian relied on the Division Bench decision in Ummer v. Station House Officer, Kannur and observed that the criminal proceedings in the present case cannot be quashed since there are serious allegations made.",
+"url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pocso-quash-decision-to-marry-564307",
+"priority": 83,
+"topics": [
+"BNSS / CrPC",
+"Probation / JJ / POCSO / DV"
+],
+"note": {
+"Facts": "The sole accused, charged under IPC §§ 376, 354A(1)(i), 363, 506 and POCSO Act §§ 4(1), 3(a), 8, 7, 11(iv) read with § 12, allegedly sexually assaulted a 16-year-old girl and threatened her for nude photographs; the victim and accused later settled and decided to marry, and the victim filed an affidavit supporting quash of the case.",
+"Issue": "Whether a criminal proceeding under the POCSO Act can be quashed on the ground of settlement between the victim and the accused, or on procedural defects such as delay in filing the complaint and absence of the informant’s signature in the FIR.",
+"Held": "The Kerala High Court dismissed the petition and refused to quash the proceedings, holding that settlement does not constitute a ground for quashing where serious allegations exist, and that delay and lack of signature in the FIR are not sufficient grounds for dismissal.",
+"Principle": "A settlement between victim and accused cannot, by itself, justify quashing criminal proceedings for serious offences under the POCSO Act; procedural flaws or reporting delays do not automatically merit termination of the case.",
+"Provisions": "Sections 376, 354A(1)(i), 363, 506 of the Indian Penal Code; Sections 4(1), 3(a), 8, 7, 11(iv) read with Section 12 of the POCSO Act; Division Bench decision in *Ummer v. Station House Officer, Kannur*; reference to Section 154 of the Code of Criminal Procedure (regarding FIR signature).",
+"Exam angle": "POCSO Act – issue framing on whether settlement or procedural irregularities can bar prosecution; ingredients of quash petition under criminal procedure and the legislative object of the Act."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime",
+"Special criminal Acts"
+],
+"acts": [
+"BNSS / CrPC",
+"Probation / JJ / POCSO / DV"
+],
+"landmark": false,
+"boost": 13
+},
+"date": "2026-12-30"
+},
+{
+"id": "cdde14e69922",
+"source": "livelaw",
+"category": "high-court",
+"title": "High Court Should Ordinarily Refrain From Exercising Contempt Jurisdiction For Breach Of Injunction When CPC Remedy Exists: Delhi High Court",
+"court": "Delhi High Court",
+"case_name": "Ankit Gupta & Anr. v. Alka Gupta & Ors",
+"ratio": null,
+"summary": "The Delhi High Court has held that where a specific remedy for breach of an interim injunction is available under Order XXXIX Rule 2A of CPC, the High Court's contempt jurisdiction should be.",
+"url": "https://www.livelaw.in/high-court/delhi-high-court/high-court-should-ordinarily-refrain-from-exercising-contempt-jurisdiction-for-breach-of-injunction-when-cpc-remedy-exists-delhi-high-court-564310",
+"priority": 81,
+"topics": [
+"CPC"
+],
+"note": {
+"Facts": "Petitioners obtained an interim injunction from an Additional District Judge restraining defendants from dealing with a property; they later alleged breach of that injunction and filed a contempt petition under Sections 10 and 12 of the Contempt of Courts Act, despite already having an application pending under Order XXXIX Rule 2A of the CPC.",
+"Issue": "Whether the High Court may entertain a contempt petition for breach of an interim injunction when a specific CPC remedy under Order XXXIX Rule 2A is available and pending.",
+"Held": "The contempt petition was dismissed; the High Court held that contempt jurisdiction may be invoked only in exceptional circumstances when an alternative CPC remedy exists and is pending.",
+"Principle": "Where Order XXXIX Rule 2A CPC provides a specific remedy for breach of an interim injunction, the High Court’s contempt jurisdiction is not excluded but should be exercised only in exceptional cases; the ordinary recourse is the CPC remedy.",
+"Provisions": "Order XXXIX Rule 2A CPC; Sections 10 and 12 of the Contempt of Courts Act, 1971; Article 215 of the Constitution; Shobha Shreshtha v. Jay Randolph Vass & Anr. (2009); Samee Khan v. Bindu Khan (1998).",
+"Exam angle": "Interplay of the Contempt of Courts Act with Order XXXIX Rule 2A CPC – could be asked to frame the issue of “when can a High Court invoke contempt jurisdiction despite the existence of a CPC remedy?” and to list the ingredients for invoking contempt in such contexts."
+},
+"syllabus": {
+"clusters": [
+"Civil procedure"
+],
+"acts": [
+"CPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-30"
+},
+{
+"id": "9f4053bf7a2b",
+"source": "livelaw",
+"category": "high-court",
+"title": "Allahabad High Court Acquits Man Sentenced To Death In 2011 Double Murder Case, Holds Prosecution Failed To Prove Guilt",
+"court": "Allahabad High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Allahabad High Court last week acquitted a man who was sentenced to death in 2019 for the abduction and murder of two persons in 2011. The Court found that the prosecution had failed to establish a complete chain of circumstances pointing exclusively towards his guilt.",
+"url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-acquits-death-row-convict-2011-double-murder-564323",
+"priority": 75,
+"topics": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "In December 2011 two men, Gyan Singh and Rajpal, went missing and were later found dead in a sugarcane field in Muzaffarnagar. Kaleem alias Kalu was convicted in 2019 under IPC 302 and 364-A and the Arms Act Section 25 and sentenced to death, while five co-accused were acquitted.",
+"Issue": "Whether the prosecution proved Kaleem’s guilt beyond reasonable doubt on the basis of the circumstantial evidence and the alleged ransom-call and body-recovery statements.",
+"Held": "The Allahabad High Court acquitted Kaleem, holding that the prosecution failed to establish a complete chain of circumstances exclusively pointing to him; the benefit of doubt applied. The court also upheld the acquittal of the five co-accused.",
+"Principle": "Suspicion, however strong, cannot substitute for proof; a conviction requires proof beyond reasonable doubt, and where the prosecution’s circumstantial evidence is insufficient or inconsistent, the accused is entitled to the benefit of doubt.",
+"Exam angle": "IPC 302 (murder) and 364-A (kidnapping for ransom) – focus on the requirement of proof beyond reasonable doubt and the admissibility/value of circumstantial evidence; also Evidence Act Section 27 – how disclosure statements affect evidentiary value."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNS / IPC",
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-30"
+},
+{
+"id": "2d397a2b0b60",
+"source": "livelaw",
+"category": "high-court",
+"title": "Dispute Over Installation Of Shivaji Maharaj Statue Doesn't Amount To Promoting Enmity Between Groups: Bombay High Court Quashes FIR",
+"court": "Bombay High Court",
+"case_name": null,
+"ratio": null,
+"summary": "Bench: Justice Mahendra Chandwani",
+"url": "https://www.livelaw.in/high-court/bombay-high-court/dispute-over-installation-of-shivaji-maharaj-statue-doesnt-amount-to-promoting-enmity-between-groups-bombay-high-court-quashes-fir-564281",
+"priority": 75,
+"topics": [
+"BNSS / CrPC"
+],
+"note": {
+"Facts": "A farmer protested the administration’s decision not to install a statue of Chhatrapati Shivaji Maharaj and told the police they should “feel ashamed” for stopping the statue.",
+"Issue": "Whether the farmer’s protest and remarks amount to an offence under Sec. 153-A (promoting enmity between groups) or Sec. 505 (public mischief) of the IPC.",
+"Held": "The Bombay High Court quashed the FIR, holding that the protest and remarks do not attract the penal provisions of Sec. 153-A or Sec. 505.",
+"Principle": "A mere protest against a governmental decision and expression of displeasure, without incitement to hostility between groups, does not constitute “promoting enmity” under Sec. 153-A or “public mischief” under Sec. 505.",
+"Provisions": "Sec. 153-A, Sec. 505 of the Indian Penal Code; no case names cited.",
+"Exam angle": "IPC – Sec. 153-A and Sec. 505; could be asked on the scope of “promoting enmity” and “public mischief” – whether speech in a protest qualifies as an offence."
+},
+"syllabus": {
+"clusters": [
+"Evidence and crime"
+],
+"acts": [
+"BNSS / CrPC"
+],
+"landmark": false,
+"boost": 12
+},
+"date": "2026-12-30"
+},
+{
+"id": "7bb5a0a40d62",
+"source": "livelaw",
+"category": "high-court",
+"title": "Man From Affluent Family Can't Escape Maintenance Liability By Creating Façade Of Being Disowned By Parents: Delhi High Court",
+"court": "Delhi High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Delhi High Court has upheld an order directing a man belonging to the MDH Group to pay ₹1.25 lakh as monthly interim maintenance to his wife, observing that he was attempting to create a façade.",
+"url": "https://www.livelaw.in/high-court/delhi-high-court/man-from-affluent-family-cant-escape-maintenance-liability-by-creating-faade-of-being-disowned-by-parents-delhi-high-court-564301",
+"priority": 75,
+"topics": [
+"Hindu / Muslim law"
+],
+"note": {
+"Facts": "A husband from an affluent MDH family claimed he was disowned by his parents and sought to avoid paying interim maintenance to his wife; the wife filed for divorce and interim maintenance under Section 24 of the Hindu Marriage Act.",
+"Issue": "Whether a husband can escape liability for interim maintenance by asserting a façade of being disowned by his affluent parents.",
+"Held": "The Delhi High Court upheld the Family Court’s order directing the husband to pay ₹1.25 lakh per month as interim maintenance.",
+"Principle": "A person belonging to an affluent family cannot be absolved of maintenance liability by merely disassociating himself from his family; the court may infer true financial capacity from the family’s support and lifestyle.",
+"Provisions": "Section 24, Hindu Marriage Act; no other statutes or cases cited.",
+"Exam angle": "Hindu Marriage Act – maintenance under Section 24; could be asked on the scope of the provision, its object (preventing penury and preserving pre-marital living standards), and the test for inferring actual income despite claims of disownment."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Hindu / Muslim law"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-30"
+},
+{
+"id": "25211b6de103",
+"source": "livelaw",
+"category": "supreme-court",
+"title": "Supreme Court Slams Haryana Authorities Over Real Estate Regulatory Lapses, Orders CBI Probe Against 5 Departments",
+"court": "Supreme Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Court observed that \"the officers have merely sought to pass the buck to one another\" and that \"there is no centralised command to ensure coordination. \"",
+"url": "https://www.livelaw.in/top-stories/supreme-court-slams-haryana-authorities-over-real-estate-regulatory-lapses-orders-cbi-probe-against-5-departments-564290",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-30"
+},
+{
+"id": "8c3e23891fb3",
+"source": "livelaw",
+"category": "high-court",
+"title": "Section 138 NI Act | Cheque Dishonour Not An Offence If Entire Amount Paid Before Presentation Of Cheque: Gujarat High Court",
+"court": "Gujarat High Court",
+"case_name": null,
+"ratio": null,
+"summary": "The Gujarat High Court has quashed a cheque dishonour complaint against a company and its director, observing that bank records established that the entire amount covered by the cheques had already.",
+"url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-cheque-bouncing-suppression-online-receipt-564320",
+"priority": 74,
+"topics": [
+"NI Act s.138"
+],
+"note": {
+"Facts": "The complainant filed a criminal complaint under Section 138 of the Negotiable Instruments Act alleging that two cheques (Rs 2,03,300 and Rs 2,00,000) dated 26-02-2018 were returned unpaid on 16-05-2018. Bank records and a GST invoice showed that the amounts covered by the cheques had been paid to the complainant by NEFT/RTGS on 06-03-2018 and 13-03-2018, i.e., before the cheques were presented. The complainant suppressed these facts.",
+"Issue": "Whether a cheque dishonour complaint under Section 138 NI Act can stand when the amount covered by the cheque had already been paid to the complainant before the cheque’s presentation, so that no enforceable debt existed at the time of filing the complaint.",
+"Held": "The Gujarat High Court quashed the complaint, holding that no legally enforceable debt or liability subsisted on the date of presentation or on the date of institution of the complaint; consequently, the essential ingredients of Section 138 were not satisfied.",
+"Principle": "If the amount represented by a cheque is fully paid to the payee before the cheque is presented for encashment, there is no existing debt or liability, and the ingredients of Section 138 NI Act are not met; the complaint must be dismissed.",
+"Provisions": "Section 138, Negotiable Instruments Act; referenced case Rahul v. State of Uttar Pradesh & Anr. (2026 SC).",
+"Exam angle": "Negotiable Instruments Act – Section 138; focus on the requirement of an existing debt/liability at the time of cheque presentation and the effect of prior full payment. Could be asked as “ingredients of Section 138” or “effect of pre-payment on cheque-dishonour liability.”"
+},
+"syllabus": {
+"clusters": [
+"Special criminal Acts"
+],
+"acts": [
+"NI Act s.138"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-30"
+},
+{
+"id": "845fccbc0d27",
+"source": "livelaw",
+"category": "high-court",
+"title": "Grounds Of Preventive Detention Must Be Explained To Illiterate Detenu Even If Supplied In Language They Understand: Orissa High Court",
+"court": "Orissa High Court",
+"case_name": "Geeta Behera v. State of Odisha & Ors",
+"ratio": null,
+"summary": "Orissa High Court judgment in Geeta Behera v. State of Odisha & Ors.",
+"url": "https://www.livelaw.in/high-court/orissa-high-court/orissa-high-court-annuls-preventive-detention-illiterate-lady-564275",
+"priority": 73,
+"topics": [
+"Constitution"
+],
+"note": {
+"Facts": "An illiterate woman was served written grounds of her preventive detention in Odia, which she could not read, and the authorities did not explain them to her.",
+"Issue": "Whether the failure to explain the grounds of preventive detention to an illiterate detainee violates Article 22(5) of the Constitution.",
+"Held": "The Orissa High Court set aside the detention order, holding that the requirement of Article 22(5) is breached when the detainee is not informed of the grounds in a language he/she can understand.",
+"Principle": "Under Article 22(5), the grounds of preventive detention must be communicated to the detainee in a language he/she can comprehend; mere provision of written grounds in a language the detainee cannot read is insufficient.",
+"Provisions": "Article 22(5) of the Constitution; not stated.",
+"Exam angle": "Preventive Detention under the Constitution – test the mandatory compliance with Article 22(5) and the need to explain grounds in a language understood by the detainee."
+},
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-30"
+},
+{
+"id": "3c3c1d4f2732",
+"source": "livelaw",
+"category": "high-court",
+"title": "PIL Moved Before Kerala High Court Challenging Proposal To Reduce Number Of POCSO Courts In State From 55 To 23",
+"court": "Kerala High Court",
+"case_name": "& Anr. v. Union of India and Ors",
+"ratio": null,
+"summary": "When the matter came up today (December 29), the vacation Bench of Justice Mohammed Nias C. P. and Justice C. Jayachandran directed that the High Court of Kerala be impleaded in the PIL and posted the case to January 4 for further consideration. It has also directed that the PIL be numbered.",
+"url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-public-interest-litigation-pocso-courts-reduction-564316",
+"priority": 73,
+"topics": [
+"Probation / JJ / POCSO / DV"
+],
+"note": null,
+"syllabus": {
+"clusters": [
+"Special criminal Acts"
+],
+"acts": [
+"Probation / JJ / POCSO / DV"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-30"
+},
+{
+"id": "2d80590ba532",
+"source": "livelaw",
+"category": "high-court",
+"title": "Quantum Of Child Maintenance Can't Be Determined In Contempt Proceedings When Settlement Doesn't Specify Amount: Delhi High Court",
+"court": "Delhi High Court",
+"case_name": null,
+"ratio": "Where a father has undertaken to bear the educational and medical expenses of his minor child under a matrimonial settlement without specifying the amount or…",
+"summary": "The Delhi High Court has held that where a father has undertaken to bear the educational and medical expenses of his minor child under a matrimonial settlement without specifying the amount or modalities of payment, the quantum of maintenance cannot be determined in contempt proceedings.",
+"url": "https://www.livelaw.in/high-court/delhi-high-court/quantum-of-child-maintenance-cant-be-determined-in-contempt-proceedings-when-settlement-doesnt-specify-amount-delhi-high-court-564297",
+"priority": 73,
+"topics": [
+"Hindu / Muslim law"
+],
+"note": null,
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Hindu / Muslim law"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-30"
+},
+{
+"id": "4208d4aa66d4",
+"source": "livelaw",
+"category": "high-court",
+"title": "Writ Court Can't Exercise Discretionary Powers In Favour Of Person Evading Detention Order: Telangana High Court",
+"court": "Telangana High Court",
+"case_name": null,
+"ratio": null,
+"summary": "Division Bench: Justice Moushumi Bhattacharya, Justice Gadi Praveen Kumar",
+"url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-refuses-entertain-proposed-detenu-challenge-preventive-detention-order-564273",
+"priority": 71,
+"topics": [
+"Constitution"
+],
+"note": null,
+"syllabus": {
+"clusters": [
+"Personal, local and constitutional"
+],
+"acts": [
+"Constitution"
+],
+"landmark": false,
+"boost": 8
+},
+"date": "2026-12-30"
+},
+{
+"id": "959890cf16c8",
+"source": "sccblog",
+"category": "supreme-court",
+"title": "Accessible toilets in every school regardless of disability enrolment; States to show improvement next quarter: SC",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Supreme Court: In a matter concerning the implementation of menstrual hygiene management and sanitat ion facilities in schools, a Division Bench of B. Pardiwala and R. Mahadevan, JJ.",
+"url": "https://www.scconline.com/blog/post/2026/12/29/supreme-court-menstrual-hygiene-facilities-accessible-toilets-schools/",
+"priority": 70,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-30"
+},
+{
+"id": "5f9f516779b9",
+"source": "sccblog",
+"category": "legislation",
+"title": "Lok Sabha introduces National Highways (Amendment) Bill, 2026 to overhaul land acquisition appeals and compensation timelines",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "On 28 December 2026, the National Highways (Amendment) Bill, 2026 was introduced in the Lok Sabha to further amend the National Highways Act, 1956 . The Bill seeks to streamline land acquisition, mandates compensation awards within nine months (extendable by six months), requires payment before taking possession, and replaces arbitration with appellate and High Court.",
+"url": "https://www.scconline.com/blog/post/2026/12/29/national-highways-amendment-bill-2026/",
+"priority": 64,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-30"
+},
+{
+"id": "a92b6ded0fc8",
+"source": "livelaw",
+"category": "high-court",
+"title": "Absence Of Rules Cannot Prevent Courts From Granting 'Total Support' Guardianship To Persons With Disabilities: Delhi High Court",
+"court": "Delhi High Court",
+"case_name": null,
+"ratio": "Courts can grant 'total support' guardianship to persons with disabilities under Section 14 of the Rights of Persons with Disabilities (RPwD) Act, 2016…",
+"summary": "The Delhi High Court has held that Courts can grant 'total support' guardianship to persons with disabilities under Section 14 of the Rights of Persons with Disabilities (RPwD) Act, 2016, even in the absence of rules prescribing the manner in which such support is to be provided.",
+"url": "https://www.livelaw.in/high-court/delhi-high-court/absence-of-rules-cannot-prevent-courts-from-granting-total-support-guardianship-to-persons-with-disabilities-delhi-high-court-564308",
+"priority": 63,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": true,
+"boost": -2
+},
+"date": "2026-12-30"
+},
+{
+"id": "da58ef58c1ed",
+"source": "sccblog",
+"category": "legislation",
+"title": "New vehicle transfer rules from January 2027: Centre introduces six-month ownership deadline and tighter norms for authorised dealers",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "On 11 December 2026, the Ministry of Road Transport and Highways (MoRTH) notified the Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 , further amending the Central Motor Vehicles Rules, 1989 to revise the regulatory framework governing authorised dealers of registered vehicles and procedures for transfer of motor vehicle ownership. The amendment provides for electronic reporting.",
+"url": "https://www.scconline.com/blog/post/2026/12/29/central-motor-vehicles-amendment-rules-2026/",
+"priority": 60,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": {
+"clusters": [],
+"acts": [],
+"landmark": false,
+"boost": -10
+},
+"date": "2026-12-30"
+},
+{
+"id": "8af25bf31d51",
+"source": "telegram-pdf",
+"category": "national",
+"title": "project dies: 'What scientists",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "AfterUPAflip-flop,NDAstandsby,fundingstopsasoppositioninTamilNadu derailsIndia-basedNeutrinoObservatorymeanttoshapeglobalresearchin fundamental particles;search for new site fails;project files closure report Amitabh Sinha New Delhi, December 29 IN THE first New Year ofits first term, less than eight months.",
+"url": "tg://-1002114906180/8778#0",
+"priority": 82,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "283dec148297",
+"source": "telegram-pdf",
+"category": "national",
+"title": "yearn for... will not be built'",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "AfterUPAflip-flop,NDAstandsby,fundingstopsasoppositioninTamilNadu derailsIndia-basedNeutrinoObservatorymeanttoshapeglobalresearchin fundamental particles;search for new site fails;project files closure report.",
+"url": "tg://-1002114906180/8778#1",
+"priority": 79,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "11ae09c6262f",
+"source": "thehindu",
+"category": "national",
+"title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Some verdicts settle disputes; others set judicial precedents whose weight only time can test. Ten consequential rulings from 2026 show how the docket is reshaping Indian law and governance.",
+"url": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "36768d44c8b6",
+"source": "thehindu",
+"category": "national",
+"title": "Plea in Supreme Court for Sabarimala master plan to contain pilgrim surge",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The petition filed by Hindu Dharma Parishad sought a direction to authorities to establish scientifically determined daily carrying capacities and mandatory pilgrim registration systems.",
+"url": "https://www.thehindu.com/news/national/kerala/plea-in-supreme-court-for-sabarimala-master-plan-to-contain-pilgrim-surge/article71869868.ece/",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "25692835b20a",
+"source": "telegram-pdf",
+"category": "national",
+"title": "changes in GI Bill",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Grants perpetual EXPLAINED validity,stricter GIlaw overhaul anti-counterfeit rules,foreign GI The changes will align India's GI law with European recognition standards,clearingthefinal legislative hurdle foran Ravi Dutta Mishra India-EU GI pactcovering 200 products.With perpet-.",
+"url": "tg://-1002114906180/8778#3",
+"priority": 77,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "e0a221deffcc",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Delhi claims cloud-seeding brought showers, Met rains down on its parade",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Alok Singh The India Meteorological De- IMD Director Dr Mrutyun- and rain) has to be proven by Poor) at 7pm on Sundayto 230 ing with the Delhi government &Sophiya Mathew (Poor) 24 hours later. partment (IMD)recorded2mm jay Mohapatrasaid the weather theteam that hasconducted it,。 since November last year ofrainatthe Lodhi Roadstation, (2025). During the winter sea-.",
+"url": "tg://-1002114906180/8778#2",
+"priority": 76,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "789030b42938",
+"source": "thehindu",
+"category": "national",
+"title": "Rajya Sabha clears Bill on protecting GI products against imitation",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Trinamool Congress MP Menaka Guruswamy said that the bill has no provision on quality control and the country’s farmers and producers will lose the premium on GI tag products.",
+"url": "https://www.thehindu.com/news/national/rajya-sabha-clears-bill-on-protecting-gi-products-against-imitation/article71870082.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "e0214a9d636e",
+"source": "thehindu",
+"category": "economy",
+"title": "RBI issues issues amended directions to curb digital frauds",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The Reserve Bank of India (RBI) on Tuesday issued amended directions on Digital Banking Channels Authorisation 2026 for banks offering digital banking services to strictly comply with it’s guidelines on outsourcing of IT services, direction on cyber security, digital payment security control and fraud risk management.",
+"url": "https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "9f11d6f817be",
+"source": "thehindu",
+"category": "national",
+"title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Railway Minister Ashwini Vaishnaw stated that the legislation is a necessary overhaul to strengthen passenger safety, curb sabotage, and establish a legal framework for high-speed rail and emerging transport technologies.",
+"url": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece/",
+"priority": 75,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "a9116ce35792",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Muslim leaders urge governor",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "tal rights. Press Trust of India Jalpur,December29 He alleged that the Bill was passed without adequatediscussionand wider A DFLEGATION of Muslim leaders, in- consultation. cluding Congress MLA Rafeek Khan Rasheed said the delegation wanted the govermor to examine the and Rajasthan Muslim Front president Mohsin Rasheed, urged Governor Ha- community's objections before grant- ribhau Bagadeon Tuesdayto withhold.",
+"url": "tg://-1002114906180/8778#4",
+"priority": 74,
+"topics": [
+"Rajasthan laws"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "9b037ebf15ec",
+"source": "thehindu",
+"category": "economy",
+"title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "While deposit mobilisation gathered pace, credit growth continued to outstrip deposit growth, pushing banks to increasingly rely on certificates of deposit (CDs) to bridge the funding gap.",
+"url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece/",
+"priority": 73,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "f4950d33bb5c",
+"source": "thehindu",
+"category": "international",
+"title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "",
+"url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece/",
+"priority": 71,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "ca6ce9db181b",
+"source": "telegram-pdf",
+"category": "national",
+"title": "To close EU deal, Govt proposes sweeping",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "Grants perpetual EXPLAINED validity,stricter GIlaw overhaul anti-counterfeit rules,foreign GI The changes will align India's GI law with European recognition standards,clearingthefinal legislative hurdle foran Ravi Dutta Mishra India-EU GI pactcovering 200 products.With perpet-.",
+"url": "tg://-1002114906180/8778#6",
+"priority": 68,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "1655e7d954b6",
+"source": "telegram-pdf",
+"category": "national",
+"title": "Money trail in focus, police research body readies SOP to tackle 'orchestrated' protests",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "procedure (SOP) after studying all post-Independlence protests 388movements, especially those after 1974 — including CJP analysing their reasons,finan- cial aspects,finaloutcomes and stir,studied behind-the-scene players, The Indian Expresshas learnt. Mahender Singh Manral Shah had issued the direc- New Delhi, December 29 tion atthetwo-day National Se-.",
+"url": "tg://-1002114906180/8778#5",
+"priority": 67,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "067daa6a6ce2",
+"source": "thehindu",
+"category": "editorial",
+"title": "Coming of age: on the three GST amendment Bills",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "The three Goods and Services Tax (GST) amendment Bills are reforms that offer taxpayers certainty and make GST an even more effective policy indicator.",
+"url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece/",
+"priority": 78,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+},
+{
+"id": "c21927d270e8",
+"source": "thehindu",
+"category": "editorial",
+"title": "Back from the border: on Sheikh Hasina’s bid to return to Bangladesh",
+"court": null,
+"case_name": null,
+"ratio": null,
+"summary": "India must avoid being seen as aiding Sheikh Hasina’s political agenda in Bangladesh.",
+"url": "https://www.thehindu.com/opinion/editorial/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71869020.ece/",
+"priority": 74,
+"topics": [
+"General"
+],
+"note": null,
+"syllabus": null,
+"date": "2026-12-30"
+}
+]

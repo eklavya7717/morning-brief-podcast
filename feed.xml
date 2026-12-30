@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 09:22:39 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:30:25 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Wednesday 30 December 2026</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-30/</link>
+      <guid isPermaLink="false">morning-brief-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Wednesday, 30 December 2026. In this edition: Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings; In line to become CJI: Making sense of Collegium’s lack of reasoning - Supreme Court Observer; SCO Review 2026: Constitutional Law - Supreme Court Observer; Kerala High Court Refuses To Quash POCSO Case Despite Decision Of Accused &amp; Victim To Marry; High Court Should Ordinarily Refrain From Exercising Contempt Jurisdiction For Breach Of Injunction When CPC Remedy Exists: Delhi High Court; Allahabad High Court Acquits Man Sentenced To Death In 2011 Double Murder Case, Holds Prosecution Failed To Prove Guilt; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Wednesday 30 December 2026</itunes:title>
+      <itunes:summary>The Morning Brief for Wednesday, 30 December 2026. In this edition: Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings; In line to become CJI: Making sense of Collegium’s lack of reasoning - Supreme Court Observer; SCO Review 2026: Constitutional Law - Supreme Court Observer; Kerala High Court Refuses To Quash POCSO Case Despite Decision Of Accused &amp; Victim To Marry; High Court Should Ordinarily Refrain From Exercising Contempt Jurisdiction For Breach Of Injunction When CPC Remedy Exists: Delhi High Court; Allahabad High Court Acquits Man Sentenced To Death In 2011 Double Murder Case, Holds Prosecution Failed To Prove Guilt; and 28 more stories.</itunes:summary>
+      <itunes:duration>22:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-30/brief.mp3" length="11009600" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Tuesday 29 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-29/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>39:01</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-17/brief.mp3" length="18731690" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Wednesday 16 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-16/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Wednesday, 16 December 2026. In this edition: 'Not Fit To Sit In Family Court Even For A Day': Supreme Court Criticises Judge For 'Nasty Remarks' On Wife's 'Pious Duties'; Section 105 CrPC Doesn't Mandate Diplomatic Service Of Notice On Foreign Complainant In Criminal Revision Proceedings: Supreme Court; Umar Khalid, Sharjeel Imam Bail Pleas: Supreme Court To Hear Arguments On January 8; Declines To Consider Interim Bail; UP Govt Moves Supreme Court Challenging High Court Judgment Quashing NSA Detention Of Journalist Satyam Verma; Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea To Stall Release Of Netflix Documentary; TET Not Mandatory For Special Educators With RCI Qualifications : Supreme Court; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Wednesday 16 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Wednesday, 16 December 2026. In this edition: 'Not Fit To Sit In Family Court Even For A Day': Supreme Court Criticises Judge For 'Nasty Remarks' On Wife's 'Pious Duties'; Section 105 CrPC Doesn't Mandate Diplomatic Service Of Notice On Foreign Complainant In Criminal Revision Proceedings: Supreme Court; Umar Khalid, Sharjeel Imam Bail Pleas: Supreme Court To Hear Arguments On January 8; Declines To Consider Interim Bail; UP Govt Moves Supreme Court Challenging High Court Judgment Quashing NSA Detention Of Journalist Satyam Verma; Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea To Stall Release Of Netflix Documentary; TET Not Mandatory For Special Educators With RCI Qualifications : Supreme Court; and 28 more stories.</itunes:summary>
-      <itunes:duration>43:57</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-16/brief.mp3" length="21099006" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
