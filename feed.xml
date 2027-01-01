@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 07:18:41 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:35:51 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Friday 01 January 2027</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2027-01-01/</link>
+      <guid isPermaLink="false">morning-brief-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Friday, 01 January 2027. In this edition: Another Year, No Death Penalty Confirmed By Supreme Court; Beyond the Reach of Power Ram Shastry Prabhune and the Constitutional Idea of Judicial Independence; S. 319 CrPC Power Must Be Exercised With Great Caution In Matrimonial Cases To Prevent Harassment Of Relatives: Allahabad High Court; Courts Must Proceed Suo Motu Against Witnesses Giving False Evidence Even If Police Or Prosecutors Fail To Act: AP High Court; 'Inequitable': Allahabad High Court Sets Aside Family Court Order Awarding Over 70% Of Husband's Take-Home Salary As Maintenance; Police Can't Freeze Bank Account Invoking Sections 94, 106 BNSS: Gujarat High Court; and 28 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Friday 01 January 2027</itunes:title>
+      <itunes:summary>The Morning Brief for Friday, 01 January 2027. In this edition: Another Year, No Death Penalty Confirmed By Supreme Court; Beyond the Reach of Power Ram Shastry Prabhune and the Constitutional Idea of Judicial Independence; S. 319 CrPC Power Must Be Exercised With Great Caution In Matrimonial Cases To Prevent Harassment Of Relatives: Allahabad High Court; Courts Must Proceed Suo Motu Against Witnesses Giving False Evidence Even If Police Or Prosecutors Fail To Act: AP High Court; 'Inequitable': Allahabad High Court Sets Aside Family Court Order Awarding Over 70% Of Husband's Take-Home Salary As Maintenance; Police Can't Freeze Bank Account Invoking Sections 94, 106 BNSS: Gujarat High Court; and 28 more stories.</itunes:summary>
+      <itunes:duration>52:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2027-01-01/brief.mp3" length="24965528" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Thursday 31 December 2026</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-31/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>36:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-19/brief.mp3" length="17651052" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Friday 18 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-18/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Friday, 18 December 2026. In this edition: Section 304 Part I IPC Applies When Intention Falls Short Of Murder But Exceeds Mere Knowledge: Supreme Court; Order VII Rule 11 CPC | Defence Materials Can't Be Considered While Deciding Plaint Rejection Application: Supreme Court; “State Did Nothing Despite Threats To Victim's Family”: Supreme Court Rebukes UP Govt, Cancels Murder Accused's Bail; Article 22(2) &amp; BNSS: Bombay High Court Refers Conflict On Production Before 'Nearest Magistrate' Vs 'Jurisdictional Magistrate' To Larger Bench; Umar Khalid's Bail Application Tracker - Supreme Court Observer; RTI Information Related To Investigation Can Be Denied Even After Chargesheet Is Filed : Supreme Court; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Friday 18 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Friday, 18 December 2026. In this edition: Section 304 Part I IPC Applies When Intention Falls Short Of Murder But Exceeds Mere Knowledge: Supreme Court; Order VII Rule 11 CPC | Defence Materials Can't Be Considered While Deciding Plaint Rejection Application: Supreme Court; “State Did Nothing Despite Threats To Victim's Family”: Supreme Court Rebukes UP Govt, Cancels Murder Accused's Bail; Article 22(2) &amp; BNSS: Bombay High Court Refers Conflict On Production Before 'Nearest Magistrate' Vs 'Jurisdictional Magistrate' To Larger Bench; Umar Khalid's Bail Application Tracker - Supreme Court Observer; RTI Information Related To Investigation Can Be Denied Even After Chargesheet Is Filed : Supreme Court; and 28 more stories.</itunes:summary>
-      <itunes:duration>33:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-18/brief.mp3" length="16139768" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
