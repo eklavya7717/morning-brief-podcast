@@ -6,7 +6,7 @@
     <description>A five to six minute daily audio digest of Supreme Court and High Court judgments, new laws, national news and editorials, for law students and judiciary aspirants in India.</description>
     <language>en-IN</language>
     <copyright>Eklavya</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 07:35:51 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:38:30 +0530</lastBuildDate>
     <generator>morning-brief/src/podcast.py</generator>
     <itunes:author>Eklavya</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -22,6 +22,18 @@
       <link>https://eklavya7717.github.io/morning-brief-podcast/</link>
     </image>
     <atom:link href="https://eklavya7717.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eklavya's Morning Brief, Saturday 02 January 2027</title>
+      <link>https://eklavya7717.github.io/morning-brief-podcast/2027-01-02/</link>
+      <guid isPermaLink="false">morning-brief-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:30:00 +0530</pubDate>
+      <description>The Morning Brief for Saturday, 02 January 2027. In this edition: Allahabad High Court Monthly Digest: December 2026 [Citations 1002 - 1100]; Motor Vehicles (Amendment) Bill, 2026 proposes new traffic violation points system, revised licensing, permits, and accident compensation norms; LiveLaw Calcutta High Court Annual Digest, 2026: Part 1 Of 3; Exclusion Of Land From Ceiling Computation Doesn't By Itself Establish Private Ownership: Telangana High Court; 'Neither State Nor AAG Office Willing To Improve': MP High Court Slams Failure To Follow SC Directions On Delayed Appeals; Karnataka State Law University Can't Reject Complaints Of Unfair Marking Solely Because Answer Scripts Were Revalued: High Court; and 26 more stories.</description>
+      <itunes:title>Eklavya's Morning Brief, Saturday 02 January 2027</itunes:title>
+      <itunes:summary>The Morning Brief for Saturday, 02 January 2027. In this edition: Allahabad High Court Monthly Digest: December 2026 [Citations 1002 - 1100]; Motor Vehicles (Amendment) Bill, 2026 proposes new traffic violation points system, revised licensing, permits, and accident compensation norms; LiveLaw Calcutta High Court Annual Digest, 2026: Part 1 Of 3; Exclusion Of Land From Ceiling Computation Doesn't By Itself Establish Private Ownership: Telangana High Court; 'Neither State Nor AAG Office Willing To Improve': MP High Court Slams Failure To Follow SC Directions On Delayed Appeals; Karnataka State Law University Can't Reject Complaints Of Unfair Marking Solely Because Answer Scripts Were Revalued: High Court; and 26 more stories.</itunes:summary>
+      <itunes:duration>41:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2027-01-02/brief.mp3" length="19860891" type="audio/mpeg" />
+    </item>
     <item>
       <title>Eklavya's Morning Brief, Friday 01 January 2027</title>
       <link>https://eklavya7717.github.io/morning-brief-podcast/2027-01-01/</link>
@@ -177,18 +189,6 @@
       <itunes:duration>53:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-20/brief.mp3" length="25596227" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>Eklavya's Morning Brief, Saturday 19 December 2026</title>
-      <link>https://eklavya7717.github.io/morning-brief-podcast/2026-12-19/</link>
-      <guid isPermaLink="false">morning-brief-2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 06:30:00 +0530</pubDate>
-      <description>The Morning Brief for Saturday, 19 December 2026. In this edition: After Mix-Up Of Murder Case Records, Supreme Court Directs MP DGP To Put Checks Against Probe Lapses; Supreme Court Orders Training For Magistrate Who Denied Bail In Defiance Of SC Order; Orders Recovery Of ₹1 Lakh Compensation From Salary; Sambhal Mosque Dispute : Supreme Court Upholds Ex-Parte Survey Order, Asks Trial Court To Hear Objections To Commissioner's Report; Supreme Court Collegium recommends ASG K.M. Nataraj for appointment as Supreme Court Judge; Pawan Khera v. State of Uttar Pradesh; Calcutta HC sets aside convictions in 2001 murder case; notes serious irregularity in trial of minors before Sessions Court; and 28 more stories.</description>
-      <itunes:title>Eklavya's Morning Brief, Saturday 19 December 2026</itunes:title>
-      <itunes:summary>The Morning Brief for Saturday, 19 December 2026. In this edition: After Mix-Up Of Murder Case Records, Supreme Court Directs MP DGP To Put Checks Against Probe Lapses; Supreme Court Orders Training For Magistrate Who Denied Bail In Defiance Of SC Order; Orders Recovery Of ₹1 Lakh Compensation From Salary; Sambhal Mosque Dispute : Supreme Court Upholds Ex-Parte Survey Order, Asks Trial Court To Hear Objections To Commissioner's Report; Supreme Court Collegium recommends ASG K.M. Nataraj for appointment as Supreme Court Judge; Pawan Khera v. State of Uttar Pradesh; Calcutta HC sets aside convictions in 2001 murder case; notes serious irregularity in trial of minors before Sessions Court; and 28 more stories.</itunes:summary>
-      <itunes:duration>36:46</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://github.com/eklavya7717/morning-brief-podcast/releases/download/ed-2026-12-19/brief.mp3" length="17651052" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
